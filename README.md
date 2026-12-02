@@ -102,8 +102,8 @@ Nenhum deploy foi configurado ou realizado.
 Catálogos em `src/textos/landing.en.ts` e `landing.pt-BR.ts`, com a mesma estrutura
 tipada em `tipos.ts`. As mensagens auxiliares também têm versões EN/PT-BR.
 A UI usa `useTextos()` / `usePreparacao()` do contexto em `src/idioma/Idioma.tsx`.
-O idioma começa em inglês, troca sem recarregar a página e acompanha os links
-internos. A escolha não é persistida após recarregar: a entrega sempre abre em EN.
+O idioma começa em inglês e troca sem recarregar a página. A escolha permanece
+na guia atual; uma nova guia ou recarregamento inicia em EN, sem persistência.
 
 Capturas em português podem ser feitas com:
 
@@ -123,3 +123,17 @@ texto para expandir sem saltos ou quebra temporária da navegação.
 As seções 05/06 têm evidências com links diretos, hipóteses de 2035 identificadas,
 memória de custos e uma figura hídrica sintética. Fontes e limites editoriais em
 [docs/FONTES-05-06.md](docs/FONTES-05-06.md).
+
+## Leitura compacta e links
+
+Preço mantém os dados decisivos e a ressalva de economia visíveis; três painéis
+independentes abrem a conta, os argumentos e a escala. Por que 2035 mantém os
+sinais documentados nos cartões e expõe evidências e hipóteses por expansão.
+O exemplo hídrico também pode ser expandido. Todo o conteúdo anterior permanece
+no DOM, sem componentes de revelação dentro dos painéis fechados.
+
+`Detalhes` usa a semântica nativa de `details/summary`, permite múltiplos painéis
+abertos e preserva essa escolha ao trocar o idioma. O movimento de entrada usa
+somente transform e respeita redução. `LinkDestino` abre fontes e outras páginas
+em nova guia, com `noopener noreferrer` e descrição acessível; atalhos dentro da
+mesma página e o salto para conteúdo continuam na guia atual.

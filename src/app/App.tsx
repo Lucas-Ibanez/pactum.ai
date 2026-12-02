@@ -1,5 +1,6 @@
+import { LinkDestino } from "@/landing/ui/navegacao";
 import { useEffect } from "react";
-import { Link, Route, Routes, useLocation } from "react-router";
+import { Route, Routes, useLocation } from "react-router";
 import { IdiomaProvider, useTextos, usePreparacao } from "@/idioma/Idioma";
 import PaginaLanding from "@/landing/PaginaLanding";
 import Cabecalho from "@/landing/Cabecalho";
@@ -55,11 +56,14 @@ function Aplicacao() {
       <div className="faixa">
         <Container className="faixa-conteudo">
           <span>{textos.faixa.aviso}</span>
-          <Link to={textos.faixa.link.href}>{textos.faixa.link.rotulo}</Link>
+          <LinkDestino to={textos.faixa.link.href}>{textos.faixa.link.rotulo}</LinkDestino>
         </Container>
       </div>
       <Cabecalho />
       <main id="conteudo" tabIndex={-1}>
+        <span id="aviso-nova-guia" className="somente-leitor">
+          {preparacao.novaGuia}
+        </span>
         <Routes>
           <Route path="/" element={<PaginaLanding />} />
           <Route path="/demo" element={<PaginaReservada pagina="demo" />} />
@@ -72,21 +76,21 @@ function Aplicacao() {
         <Container>
           <div className="rodape-principal">
             <div>
-              <Link to="/" aria-label={preparacao.inicio}>
+              <LinkDestino to="/" aria-label={preparacao.inicio}>
                 <img
                   src="/marca/pactum-horizontal-color.svg"
                   alt={textos.cabecalho.marca}
                   width="169"
                   height="40"
                 />
-              </Link>
+              </LinkDestino>
               <p>{textos.rodape.assinatura}</p>
             </div>
             <div className="rodape-links">
               {textos.rodape.links.map((link) => (
-                <Link key={link.href} to={link.href}>
+                <LinkDestino key={link.href} to={link.href}>
                   {link.rotulo}
-                </Link>
+                </LinkDestino>
               ))}
             </div>
           </div>

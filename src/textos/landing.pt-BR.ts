@@ -193,6 +193,7 @@ export const textos = {
   },
 
   preco: {
+    leitura: { escala: "Preço em perspectiva" },
     titulo: "Quem paga e quanto.",
     lead: "O dono do campus contrata. Município, fundação e financiador usam o mesmo registro, sem cobrança adicional de acesso no cenário.",
     natureza: "Hipótese econômica · caso Horizonte",
@@ -345,6 +346,7 @@ export const textos = {
   },
 
   porQue2035: {
+    leitura: { evidencias: "Evidência e hipótese para 2035", agua: "Compare os dois períodos" },
     titulo: "Por que agora.",
     lead: "No cenário de 2035, os acordos da expansão de 2026–2030 continuam em operação. A Pactum precisa acompanhar compromissos por anos, reutilizar verificações e preservar o histórico quando o ativo muda de mãos.",
     ponte: {

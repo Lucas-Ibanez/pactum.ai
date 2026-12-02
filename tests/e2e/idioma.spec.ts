@@ -36,12 +36,38 @@ test("inglês inicia ativo; bandeiras trocam toda a página sem alterar a navega
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
   await portugues.click();
-  await page.locator("#passo-01-link").click();
-  await expect(page).toHaveURL(/\/demo\?evento=E00$/);
+  const evento = page.locator("#passo-01-link");
+  // O locator prepara o clique com rolagem antes de pointerdown. Capturamos a
+  // posição da ativação real para detectar deslocamento causado pela navegação.
+  const posicaoAtivacao = await evento.evaluateHandle((el) => {
+    const posicao = { y: Number.NaN };
+    el.addEventListener(
+      "pointerdown",
+      () => {
+        posicao.y = scrollY;
+      },
+      { once: true },
+    );
+    return posicao;
+  });
+  const enderecoOrigem = page.url();
+  const novaGuia = page.waitForEvent("popup");
+  await evento.click();
+  const caso = await novaGuia;
+  await expect(caso).toHaveURL(/\/demo\?evento=E00$/);
+  await expect(caso.locator("html")).toHaveAttribute("lang", "en");
+  await expect(caso.locator("h1")).toHaveText("Campus Horizonte case");
+  expect(await caso.evaluate(() => window.opener)).toBeNull();
+  await expect(page).toHaveURL(enderecoOrigem);
   await expect(page.locator("html")).toHaveAttribute("lang", "pt-BR");
-  await expect(page.locator("h1")).toHaveText("Caso Campus Horizonte");
+  await expect(page.locator("h1")).toHaveText(pt.hero.titulo);
+  const scrollOrigem = await posicaoAtivacao.evaluate((posicao) => posicao.y);
+  expect(Number.isFinite(scrollOrigem)).toBe(true);
+  expect(Math.abs((await page.evaluate(() => scrollY)) - scrollOrigem)).toBeLessThan(2);
+  await posicaoAtivacao.dispose();
+  await caso.close();
   await ingles.click();
-  await expect(page.locator("h1")).toHaveText("Campus Horizonte case");
+  await expect(page.locator("h1")).toHaveText(en.hero.titulo);
   await page.reload();
   await expect(ingles).toHaveAttribute("aria-pressed", "true");
 });

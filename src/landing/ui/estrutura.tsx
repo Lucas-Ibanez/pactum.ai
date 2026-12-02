@@ -1,5 +1,5 @@
 import type { ComponentProps } from "react";
-import { Link } from "react-router";
+import { LinkDestino } from "./navegacao";
 import { PlanoSecao } from "./ritmo";
 
 export function Container({ className = "", ...props }: ComponentProps<"div">) {
@@ -34,9 +34,9 @@ export function Botao({
   ...props
 }: ComponentProps<"a"> & { variante?: "principal" | "secundario" }) {
   return (
-    <Link to={href} className={`botao ${className}`} data-variante={variante} {...props}>
+    <LinkDestino to={href} className={`botao ${className}`} data-variante={variante} {...props}>
       {children}
-    </Link>
+    </LinkDestino>
   );
 }
 

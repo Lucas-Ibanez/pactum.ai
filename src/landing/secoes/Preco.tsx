@@ -1,26 +1,25 @@
 import {
   Botao,
   Container,
-  Escalonar,
+  Detalhes,
+  LinkDestino,
   Medidor,
   Revelar,
   Secao,
   Selo,
-  TracoRolagem,
 } from "@/landing/ui";
 import { useTextos } from "@/idioma/Idioma";
 
 export default function Preco() {
   const textos = useTextos();
   const t = textos.preco;
-
   return (
     <Secao
       id="preco"
       data-secao="preco"
       aria-labelledby="preco-titulo"
       tom="claro"
-      className="preco-argumentado"
+      className="preco-argumentado preco-compacto"
     >
       <Container>
         <Revelar className="secao-cabecalho">
@@ -62,7 +61,6 @@ export default function Preco() {
                         style={{ width: tipo === "sem" ? "100%" : "76%" }}
                       />
                     </Medidor>
-                    <p className="custo-detalhe">{custo.detalhe}</p>
                   </div>
                 );
               })}
@@ -79,12 +77,19 @@ export default function Preco() {
           </Revelar>
         </div>
 
-        <Revelar className="preco-memoria">
-          <details className="memoria-custos">
-            <summary>
-              <span>{t.memoria.titulo}</span>
-              <span aria-hidden="true">+</span>
-            </summary>
+        <Revelar className="preco-ressalva-visivel">
+          <p className="preco-ressalva">{t.quandoNaoVale}</p>
+        </Revelar>
+        <Revelar className="preco-aprofundamento">
+          <Detalhes className="memoria-custos" resumo={<h3>{t.memoria.titulo}</h3>}>
+            <div className="comparacao-premissas">
+              {(["sem", "com"] as const).map((tipo) => (
+                <div key={tipo}>
+                  <h4>{t.comparacao[tipo].rotulo}</h4>
+                  <p>{t.comparacao[tipo].detalhe}</p>
+                </div>
+              ))}
+            </div>
             <div className="memoria-conteudo">
               <div className="memoria-tabela-envoltoria">
                 <table className="memoria-tabela">
@@ -123,74 +128,68 @@ export default function Preco() {
                 </dl>
               </div>
             </div>
-          </details>
-          <p className="preco-ressalva">{t.quandoNaoVale}</p>
-        </Revelar>
-
-        <div className="razoes-preco" aria-labelledby="razoes-preco-titulo">
-          <Revelar className="razoes-preco-abertura">
-            <h3 id="razoes-preco-titulo">{t.razoesTitulo}</h3>
-            <TracoRolagem className="razoes-preco-traco" />
-          </Revelar>
-          <Escalonar className="razoes-preco-grade">
-            {t.razoes.map((razao, index) => (
-              <article className="razao-preco" key={razao.titulo}>
-                <span className="razao-preco-indice" aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h4>{razao.titulo}</h4>
-                <p>{razao.texto}</p>
-                <p className="razao-preco-base">{razao.base}</p>
-                {"fonte" in razao && (
-                  <a className="fonte-evidencia" href={razao.fonte.href}>
-                    {razao.fonte.rotulo}
-                    <span aria-hidden="true">↗</span>
-                  </a>
-                )}
-              </article>
-            ))}
-          </Escalonar>
-        </div>
-
-        <Revelar className="proporcao-preco">
-          <div className="proporcao-indicador">
-            <p className="proporcao-rotulo">{t.proporcao.rotulo}</p>
-            <p className="proporcao-valor">{t.proporcao.valor}</p>
-            <h3>{t.proporcao.titulo}</h3>
-            <Medidor className="proporcao-trilho">
-              <span className="proporcao-fracao" style={{ width: "1.86%" }} />
-            </Medidor>
-          </div>
-          <div className="proporcao-contexto">
-            <p>{t.proporcao.texto}</p>
-            <p className="proporcao-limite">{t.proporcao.limite}</p>
-            <p className="proporcao-governanca">{t.proporcao.governanca}</p>
-            <a className="fonte-evidencia" href={t.proporcao.fonte.href}>
-              {t.proporcao.fonte.rotulo}
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </Revelar>
-
-        <details className="mercado-detalhes">
-          <summary>
-            <span>{t.mercado.titulo}</span>
-            <span aria-hidden="true">+</span>
-          </summary>
-          <div className="mercado-bloco">
-            <div className="mercado-intro">
-              <p className="mercado-nota">{t.mercado.ressalva}</p>
-            </div>
-            <div className="mercado-linhas">
-              {t.mercado.linhas.map((linha) => (
-                <dl className="mercado-linha" key={linha.contratos}>
-                  <dt>{linha.contratos}</dt>
-                  <dd>{linha.receita}</dd>
-                </dl>
+          </Detalhes>
+          <Detalhes
+            className="razoes-detalhes"
+            resumo={<h3 id="razoes-preco-titulo">{t.razoesTitulo}</h3>}
+          >
+            <div className="razoes-preco-grade">
+              {t.razoes.map((razao, index) => (
+                <article className="razao-preco" key={razao.titulo}>
+                  <span className="razao-preco-indice" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h4>{razao.titulo}</h4>
+                  <p>{razao.texto}</p>
+                  <p className="razao-preco-base">{razao.base}</p>
+                  {"fonte" in razao && (
+                    <LinkDestino className="fonte-evidencia" to={razao.fonte.href}>
+                      {razao.fonte.rotulo}
+                      <span aria-hidden="true">↗</span>
+                    </LinkDestino>
+                  )}
+                </article>
               ))}
             </div>
-          </div>
-        </details>
+          </Detalhes>
+          <Detalhes className="escala-detalhes" resumo={<h3>{t.leitura.escala}</h3>}>
+            <div className="proporcao-preco">
+              <div className="proporcao-indicador">
+                <p className="proporcao-rotulo">{t.proporcao.rotulo}</p>
+                <p className="proporcao-valor">{t.proporcao.valor}</p>
+                <h3>{t.proporcao.titulo}</h3>
+                <Medidor className="proporcao-trilho">
+                  <span className="proporcao-fracao" style={{ width: "1.86%" }} />
+                </Medidor>
+              </div>
+              <div className="proporcao-contexto">
+                <p>{t.proporcao.texto}</p>
+                <p className="proporcao-limite">{t.proporcao.limite}</p>
+                <p className="proporcao-governanca">{t.proporcao.governanca}</p>
+                <LinkDestino className="fonte-evidencia" to={t.proporcao.fonte.href}>
+                  {t.proporcao.fonte.rotulo}
+                  <span aria-hidden="true">↗</span>
+                </LinkDestino>
+              </div>
+            </div>
+            <div className="mercado-completo">
+              <h3>{t.mercado.titulo}</h3>
+              <div className="mercado-bloco">
+                <div className="mercado-intro">
+                  <p className="mercado-nota">{t.mercado.ressalva}</p>
+                </div>
+                <div className="mercado-linhas">
+                  {t.mercado.linhas.map((linha) => (
+                    <dl className="mercado-linha" key={linha.contratos}>
+                      <dt>{linha.contratos}</dt>
+                      <dd>{linha.receita}</dd>
+                    </dl>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </Detalhes>
+        </Revelar>
       </Container>
     </Secao>
   );

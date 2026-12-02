@@ -2,6 +2,7 @@
 export const preparacao = {
   idiomas: { rotulo: "Idioma", ingles: "English", portugues: "Português (Brasil)" },
   pular: "Pular para o conteúdo",
+  novaGuia: "Abre em uma nova guia.",
   navegacao: "Navegação principal",
   inicio: "Página inicial",
   voltar: "Voltar ao início",

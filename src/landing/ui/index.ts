@@ -3,3 +3,5 @@ export { Revelar, Escalonar, Flutuar, Paralaxe, BrilhoFundo, movimento } from ".
 export { PainelMenu } from "./movimento";
 export { Medidor } from "./movimento";
 export { FocoRolagem, TracoRolagem } from "./ritmo";
+export { Detalhes } from "./Detalhes";
+export { LinkDestino } from "./navegacao";

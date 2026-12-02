@@ -14,9 +14,15 @@ test("evidências, conta aberta e figura sintética permanecem claras em EN/PT",
   await expect(preco.locator(".economia-percentual")).toContainText("24%");
   await expect(preco.locator(".preco-ressalva")).toContainText("130,000");
   await expect(contexto.locator(".contexto-item")).toHaveCount(4);
+  for (const resumo of await contexto.locator(".contexto-item > summary").all()) {
+    await resumo.click();
+  }
+  await contexto.locator(".janela-cenario > summary").click();
+  await preco.locator(".razoes-detalhes > summary").click();
+  await preco.locator(".escala-detalhes > summary").click();
   await expect(contexto.locator(".contexto-item .fonte-evidencia")).toHaveCount(4);
   await expect(contexto.locator(".contexto-hipotese-rotulo").first()).toHaveText("2035 hypothesis");
-  await expect(contexto.locator(".janela-intro .selo")).toContainText("synthetic data");
+  await expect(contexto.locator(".janela-resumo .selo")).toContainText("synthetic data");
   await expect(contexto.locator('[data-janela="alerta"] .janela-estado')).toContainText("500 m³");
   await expect(contexto.locator(".janela-orcamento")).toHaveAttribute("style", /87\.5%/);
 
@@ -32,7 +38,7 @@ test("evidências, conta aberta e figura sintética permanecem claras em EN/PT",
   await expect(contexto.locator(".contexto-hipotese-rotulo").first()).toHaveText(
     "Hipótese para 2035",
   );
-  await expect(contexto.locator(".janela-intro .selo")).toContainText("dados sintéticos");
+  await expect(contexto.locator(".janela-resumo .selo")).toContainText("dados sintéticos");
   await expect(contexto.locator(".janela-legenda")).toContainText("própria escala");
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });

@@ -99,19 +99,19 @@ a rolagem. A hero conserva composição e animação anteriores.
 
 ## 9. Plano por seção da Pactum
 
-| Seção             | Referência / tom    | Composição                                                    | Movimento / celular                                         |
-| ----------------- | ------------------- | ------------------------------------------------------------- | ----------------------------------------------------------- |
-| Faixa + cabeçalho | 01 / escuro + claro | Ficção, logo oficial, navegação e CTA da copy                 | Sem entrada; reorganizar navegação sem esconder destinos    |
-| Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e duas esteiras de marcas    | Revelar e loop vetorial contínuo; texto primeiro no celular |
-| Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho              | Escalonar; coluna única no celular                          |
-| Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links        | Escalonar; lista vertical no celular                        |
-| Limites           | 02 / escuro         | Título e lead próximos a painel único com quatro limites      | Entrada escalonada; painel e lista empilhados no celular    |
-| Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                 | Escalonar; empilhar                                         |
-| Preço             | 03 / claro          | Preço, comparação detalhável, benefícios e limites econômicos | Barras em escala; cartões e tabela empilhados no celular    |
-| Por que 2035      | 02 / escuro         | Tese, linha de tempo, quatro evidências e teste do cenário    | Revelar em sequência; grade 2×2 vira coluna no celular      |
-| Notícia           | 01 / claro          | Data, título editorial, linha e link                          | Revelar; largura de leitura restrita                        |
-| Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                              | Sem loop; alvo de 44 px                                     |
-| Rodapé            | 03 / claro          | Assinatura, links, nota sintética                             | Sem animação; links em linhas no celular                    |
+| Seção             | Referência / tom    | Composição                                                     | Movimento / celular                                         |
+| ----------------- | ------------------- | -------------------------------------------------------------- | ----------------------------------------------------------- |
+| Faixa + cabeçalho | 01 / escuro + claro | Ficção, logo oficial, navegação e CTA da copy                  | Sem entrada; reorganizar navegação sem esconder destinos    |
+| Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e duas esteiras de marcas     | Revelar e loop vetorial contínuo; texto primeiro no celular |
+| Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho               | Escalonar; coluna única no celular                          |
+| Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links         | Escalonar; lista vertical no celular                        |
+| Limites           | 02 / escuro         | Título e lead próximos a painel único com quatro limites       | Entrada escalonada; painel e lista empilhados no celular    |
+| Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                  | Escalonar; empilhar                                         |
+| Preço             | 03 / claro          | Preço e economia em destaque; premissas em painéis expansíveis | Barras em escala; detalhes e tabela empilhados no celular   |
+| Por que 2035      | 02 / escuro         | Tese, linha de tempo e quatro sinais com detalhes expansíveis  | Revelar em sequência; grade 2×2 vira coluna no celular      |
+| Notícia           | 01 / claro          | Data, título editorial, linha e link                           | Revelar; largura de leitura restrita                        |
+| Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                               | Sem loop; alvo de 44 px                                     |
+| Rodapé            | 03 / claro          | Assinatura, links, nota sintética                              | Sem animação; links em linhas no celular                    |
 
 ## Idiomas e datacenter contínuo
 
@@ -220,6 +220,37 @@ movimento, todo conteúdo e todos os valores aparecem completos e estáticos.
 Fontes próximas das afirmações, foco visível e alvo de toque de pelo menos
 44 px. Em 390/320 px, empilhar componentes e evitar que tabelas ou cifras
 forcem overflow da página. Hierarquia e conteúdo equivalentes em EN/PT-BR.
+
+## Leitura compacta com aprofundamento
+
+Os quadros locais das referências 02 e 03 mostram [observado] grupos contidos
+em superfícies arredondadas e números com hierarquia forte. A estrutura abaixo
+é uma adaptação Pactum para a solicitação de Lucas, não uma cópia dos elementos.
+
+**05 — Preço.** Manter visíveis o título, lead, natureza hipotética, preço de
+US$ 120 mil, implantação de US$ 60 mil, incentivos, comparação de US$ 250 mil
+contra US$ 190 mil, economia de US$ 180 mil/24% e ressalva de quando não há
+economia. Três painéis independentes guardam, integralmente: (1) os detalhes
+da comparação, tabela anual, cinco componentes e premissas da conta; (2) as
+três razões e fontes; (3) a proporção de 1,9%, limites, governança, fonte de
+Nova York e escala de mercado hipotética. Mostrar um resumo reconhecível do
+assunto em cada controle, sem detalhes aninhados nem perda de ressalvas.
+
+**06 — Por que agora.** Tese e ponte de 2026 a 2035 permanecem visíveis. Em
+quatro cartões compactos, mostrar o tipo, métrica, unidade e título; corpo,
+fonte e hipótese correspondente aparecem ao expandir cada cartão. Apresentar
+um painel de água identificável como caso sintético e com destaque ao excesso
+de 500 m³; sua expansão preserva descrição, os dois períodos, barras e legenda
+de escalas. A dependência da tese permanece visível no fim.
+
+Os painéis podem permanecer abertos simultaneamente. Usar detalhes nativos com
+controle claramente nomeado, indicação de estado, foco visível e alvo de ao
+menos 44 px. A entrada dos conteúdos é [inferida]: deslocamento
+discreto de até 8 px, sem animar altura; com redução de movimento, estado final
+imediato. Não usar revelação dependente de viewport dentro de conteúdo fechado.
+Em 320/390 px, preservar leitura e evitar overflow; em desktop, manter grade
+e contraste da marca. Fontes e páginas de destino abrem em nova guia com aviso
+acessível; âncoras da página continuam navegando na guia atual.
 
 ## 10. Decisões para Lucas
 

@@ -157,3 +157,29 @@ sem redução, mais 768/320, incluindo detalhes abertos. Axe sem violações sé
 ou críticas em 1440/390. Capturas em `design/capturas/argumentos-revisao/`.
 O build emite aviso de tamanho do chunk principal (~503 kB,
 ~161 kB gzip), sem erro; a divisão futura do bundle permanece possível.
+
+## Leitura principal e aprofundamento
+
+As seções 05/06 foram reorganizadas sem excluir conteúdo. Comparação de nós de
+texto e destinos com a versão anterior confirmou zero textos ou links ausentes
+nos dois idiomas. Em 1440 px, a altura inicial do preço passou de cerca de 1821
+para 1082 px em EN (−41%) e a seção 06 de 1951 para 1336 px (−32%).
+
+05 mantém preço, implantação, natureza, incentivos, comparação, economia e
+ressalva visíveis; três painéis abrem cálculo, argumentos e escala. 06 mantém
+tese e sinais documentados, com evidência e hipótese expansíveis por cartão,
+além do exemplo hídrico. Todos podem permanecer abertos, inclusive após trocar
+idioma. A expansão não precisa de rede nem de interação com o gráfico.
+
+Links para fontes ou outra página abrem nova guia; os atalhos da própria página
+permanecem nela. O componente compartilhado acrescenta descrição acessível e
+isola a guia de origem. Navegação por teclado e origem mantida são exercitadas
+com popup local/interceptado, sem depender de acesso à fonte externa nos testes.
+
+Validação final: cinco testes unitários e 52 E2E aprovados, tipos/lint/build e
+formatação aprovados. Revisão visual EN/PT em 1440/390, com e sem redução, mais
+320/768: painéis abertos/fechados legíveis e sem overflow. Axe sem violações
+sérias ou críticas com painéis fechados e abertos. O percentual de 1,9% fica
+somente com suas premissas no corpo do painel, evitando leitura sem denominador.
+Evidências locais: `design/capturas/compactacao/` (inventário de preservação) e
+`design/capturas/compactacao-revisao/` (revisão visual).

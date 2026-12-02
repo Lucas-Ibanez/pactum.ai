@@ -23,6 +23,8 @@ acessíveis vêm de `textos.animacoes`.
 
 **Idiomas:** a página inicia em `en` a cada carregamento. O seletor do header usa somente bandeiras EUA/Brasil, com nomes acessíveis e `aria-pressed`. Idioma escolhido permanece na navegação interna; não reiniciar scroll ao trocar. Rotas, IDs e ativos não mudam com o idioma.
 
+**Leitura e links:** as seções 05/06 usam `Detalhes` nativo para aprofundar sem remover conteúdo. Não aninhar `Revelar` dentro de painéis fechados. Preservar o estado de expansão ao trocar idioma (chaves estáveis). Usar `LinkDestino` para fontes e páginas: abre nova guia com descrição acessível e `noopener noreferrer`; âncoras da página continuam na guia atual. A guia original preserva idioma e posição; uma nova guia é novo carregamento e inicia em EN.
+
 **Stack:** Node 24, npm 11, React, TypeScript estrito, Vite, Tailwind CSS 4, React Router e Motion. Versões exatas em package.json e lockfile; instalar com npm ci. Fontes locais. Nenhuma API, segredo ou serviço externo obrigatório.
 
 **Base técnica:** `npm run check` e `npm run test:e2e`. Playwright abre o preview do build. Estado e pendências em README.md e docs/PREPARACAO.md.

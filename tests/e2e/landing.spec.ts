@@ -62,7 +62,11 @@ test("menu, âncora e evento do caso preservam a navegação", async ({ page }) 
   }
   await expect(page).toHaveURL(/\/#preco$/);
   await expect(page.locator("#preco-titulo")).toBeInViewport();
+  const novaGuia = page.waitForEvent("popup");
   await page.locator("#passo-01-link").click();
-  await expect(page).toHaveURL(/\/demo\?evento=E00$/);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campus Horizonte case");
+  const caso = await novaGuia;
+  await expect(caso).toHaveURL(/\/demo\?evento=E00$/);
+  await expect(caso.getByRole("heading", { level: 1 })).toHaveText("Campus Horizonte case");
+  await expect(page).toHaveURL(/\/#preco$/);
+  await caso.close();
 });

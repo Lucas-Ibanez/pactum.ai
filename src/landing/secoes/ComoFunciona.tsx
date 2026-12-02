@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+import { LinkDestino } from "@/landing/ui/navegacao";
 import { Container, Escalonar, FocoRolagem, Revelar, Secao, TracoRolagem } from "@/landing/ui";
 import { CenaProcesso } from "@/landing/animacoes";
 import { useTextos } from "@/idioma/Idioma";
@@ -40,14 +40,14 @@ export default function ComoFunciona() {
                 </div>
                 <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
                 <p>{passo.texto}</p>
-                <Link
+                <LinkDestino
                   className="link-seta"
                   to={passo.link.href}
                   aria-labelledby={`passo-${passo.n}-link passo-${passo.n}-titulo`}
                 >
                   <span id={`passo-${passo.n}-link`}>{passo.link.rotulo}</span>
                   <span aria-hidden="true">↗</span>
-                </Link>
+                </LinkDestino>
               </article>
             ))}
           </Escalonar>

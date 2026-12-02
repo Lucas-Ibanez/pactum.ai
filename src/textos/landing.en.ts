@@ -158,6 +158,7 @@ export const textos = {
     ],
   },
   preco: {
+    leitura: { escala: "Price in perspective" },
     titulo: "Who pays, and how much.",
     lead: "The campus owner pays. The municipality, foundation and lender use the same record, with no additional access fee in this scenario.",
     natureza: "Economic hypothesis · Horizonte case",
@@ -310,6 +311,7 @@ export const textos = {
   },
 
   porQue2035: {
+    leitura: { evidencias: "Evidence & 2035 hypothesis", agua: "Compare the two periods" },
     titulo: "Why now.",
     lead: "In this 2035 scenario, agreements from the 2026–2030 build-out are still in operation. Pactum needs to monitor commitments for years, reuse verification work and preserve history when assets change hands.",
     ponte: {

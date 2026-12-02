@@ -1,5 +1,5 @@
+import { LinkDestino } from "@/landing/ui/navegacao";
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router";
 import { useMotionValueEvent, useScroll } from "motion/react";
 import { useTextos, usePreparacao } from "@/idioma/Idioma";
 import { SeletorIdioma } from "@/idioma/SeletorIdioma";
@@ -35,7 +35,7 @@ export default function Cabecalho() {
         <div className="cabecalho-casca" aria-hidden="true" />
         <div className="cabecalho">
           <div className="marca-cabecalho">
-            <Link to="/" aria-label={preparacao.inicio} onClick={fechar}>
+            <LinkDestino to="/" aria-label={preparacao.inicio} onClick={fechar}>
               <img
                 src={
                   compacto
@@ -46,13 +46,13 @@ export default function Cabecalho() {
                 height="40"
                 alt={textos.cabecalho.marca}
               />
-            </Link>
+            </LinkDestino>
           </div>
           <nav className="navegacao-desktop" aria-label={preparacao.navegacao}>
             {textos.cabecalho.menu.map((link) => (
-              <Link key={link.href} to={destino(link.href)} onClick={fechar}>
+              <LinkDestino key={link.href} to={destino(link.href)} onClick={fechar}>
                 {link.rotulo}
-              </Link>
+              </LinkDestino>
             ))}
           </nav>
           <div className="cabecalho-acoes">
@@ -78,10 +78,10 @@ export default function Cabecalho() {
         <PainelMenu aberto={menuAberto}>
           <nav aria-label={preparacao.navegacao}>
             {textos.cabecalho.menu.map((link) => (
-              <Link key={link.href} to={destino(link.href)} onClick={fechar}>
+              <LinkDestino key={link.href} to={destino(link.href)} onClick={fechar}>
                 {link.rotulo}
                 <span aria-hidden="true">↗</span>
-              </Link>
+              </LinkDestino>
             ))}
             <Botao href={textos.cabecalho.cta.href} onClick={fechar}>
               {textos.cabecalho.cta.rotulo}

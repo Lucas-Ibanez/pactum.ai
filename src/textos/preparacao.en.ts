@@ -7,6 +7,7 @@ export const preparacao = {
     portugues: "Português (Brasil)",
   },
   pular: "Skip to content",
+  novaGuia: "Opens in a new tab.",
   navegacao: "Main navigation",
   inicio: "Home page",
   voltar: "Back to home",

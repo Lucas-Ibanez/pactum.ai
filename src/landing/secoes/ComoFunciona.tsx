@@ -1,20 +1,37 @@
+import { useRef, useState, type KeyboardEvent } from "react";
 import { LinkDestino } from "@/landing/ui/navegacao";
-import {
-  Container,
-  Detalhes,
-  Escalonar,
-  FocoRolagem,
-  Revelar,
-  Secao,
-  Selo,
-  TracoRolagem,
-} from "@/landing/ui";
-import { CenaProcesso } from "@/landing/animacoes";
+import { Container, Detalhes, Revelar, Secao, Selo, TracoRolagem } from "@/landing/ui";
+import { CenaProcesso, DiagramaIA } from "@/landing/animacoes";
 import { useTextos } from "@/idioma/Idioma";
 
 export default function ComoFunciona() {
   const textos = useTextos();
   const t = textos.comoFunciona;
+  const [etapa, setEtapa] = useState(0);
+  const abas = useRef<(HTMLButtonElement | null)[]>([]);
+
+  function navegarEtapas(event: KeyboardEvent<HTMLButtonElement>, indice: number) {
+    let destino: number;
+    switch (event.key) {
+      case "ArrowRight":
+        destino = (indice + 1) % t.passos.length;
+        break;
+      case "ArrowLeft":
+        destino = (indice + t.passos.length - 1) % t.passos.length;
+        break;
+      case "Home":
+        destino = 0;
+        break;
+      case "End":
+        destino = t.passos.length - 1;
+        break;
+      default:
+        return;
+    }
+    event.preventDefault();
+    setEtapa(destino);
+    abas.current[destino]?.focus();
+  }
 
   return (
     <Secao
@@ -31,35 +48,73 @@ export default function ComoFunciona() {
             </span>
             <h2 id="como-funciona-titulo">{t.titulo}</h2>
           </Revelar>
-
-          <FocoRolagem className="processo-visual">
-            <CenaProcesso />
-          </FocoRolagem>
         </div>
 
-        <div className="processo-percurso">
-          <TracoRolagem className="processo-trilho" />
-          <Escalonar className="passos-grid">
-            {t.passos.map((passo) => (
-              <article className="passo-cartao" data-passo={passo.n} key={passo.n}>
-                <div className="passo-conexao" aria-hidden="true">
-                  <span className="passo-porta" />
-                  <span className="passo-numero">{passo.n}</span>
-                  <span className="passo-continuidade" />
-                </div>
-                <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
-                <p>{passo.texto}</p>
-                <LinkDestino
-                  className="link-seta"
-                  to={passo.link.href}
-                  aria-labelledby={`passo-${passo.n}-link passo-${passo.n}-titulo`}
-                >
-                  <span id={`passo-${passo.n}-link`}>{passo.link.rotulo}</span>
-                  <span aria-hidden="true">↗</span>
-                </LinkDestino>
-              </article>
+        <div className="processo-experiencia">
+          <div className="processo-abas" role="tablist" aria-label={t.navegacao}>
+            {t.passos.map((passo, index) => (
+              <button
+                className="processo-aba"
+                key={passo.n}
+                ref={(elemento) => {
+                  abas.current[index] = elemento;
+                }}
+                type="button"
+                role="tab"
+                id={`passo-${passo.n}-aba`}
+                aria-controls={`passo-${passo.n}-painel`}
+                aria-selected={etapa === index}
+                tabIndex={etapa === index ? 0 : -1}
+                onClick={() => setEtapa(index)}
+                onKeyDown={(event) => navegarEtapas(event, index)}
+              >
+                <span className="processo-aba-numero" aria-hidden="true">
+                  {passo.n}
+                </span>
+                <span>{passo.titulo}</span>
+                <span className="processo-aba-seta" aria-hidden="true">
+                  ↗
+                </span>
+              </button>
             ))}
-          </Escalonar>
+          </div>
+
+          <div className="processo-palco" data-etapa={etapa + 1}>
+            <div className="processo-visual">
+              <CenaProcesso etapa={etapa} />
+              <p className="processo-ilustracao">{t.ilustracao}</p>
+            </div>
+
+            <div className="processo-conteudo">
+              {t.passos.map((passo, index) => (
+                <div
+                  className="passo-cartao processo-painel"
+                  data-passo={passo.n}
+                  key={passo.n}
+                  role="tabpanel"
+                  id={`passo-${passo.n}-painel`}
+                  aria-labelledby={`passo-${passo.n}-aba`}
+                  tabIndex={0}
+                  hidden={etapa !== index}
+                >
+                  <div className="processo-painel-indice" aria-hidden="true">
+                    <span>{passo.n}</span>
+                    <span>/ {String(t.passos.length).padStart(2, "0")}</span>
+                  </div>
+                  <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
+                  <p>{passo.texto}</p>
+                  <LinkDestino
+                    className="link-seta"
+                    to={passo.link.href}
+                    aria-labelledby={`passo-${passo.n}-link passo-${passo.n}-titulo`}
+                  >
+                    <span id={`passo-${passo.n}-link`}>{passo.link.rotulo}</span>
+                    <span aria-hidden="true">↗</span>
+                  </LinkDestino>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
 
         <Revelar className="ia-produto-entrada">
@@ -71,17 +126,46 @@ export default function ComoFunciona() {
                 <p>{t.ia.lead}</p>
               </div>
 
-              <div className="ia-percurso">
-                <TracoRolagem className="ia-percurso-traco" />
-                <ol className="ia-fluxo">
-                  {t.ia.fluxo.map((papel) => (
-                    <li key={papel.id} data-ia-papel={papel.id}>
-                      <h4>{papel.titulo}</h4>
-                      <p>{papel.texto}</p>
-                    </li>
-                  ))}
-                </ol>
-              </div>
+              <DiagramaIA />
+            </div>
+
+            <div className="ia-percurso">
+              <TracoRolagem className="ia-percurso-traco" />
+              <ol className="ia-fluxo">
+                {t.ia.fluxo.map((papel) => (
+                  <li key={papel.id} data-ia-papel={papel.id}>
+                    <svg
+                      className="ia-papel-icone"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      {papel.id === "propor" && (
+                        <>
+                          <rect x="5" y="3" width="14" height="18" rx="2" />
+                          <path d="M9 8h6M9 12h6M9 16h3" />
+                        </>
+                      )}
+                      {papel.id === "verificar" && (
+                        <path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 4l-4 16" />
+                      )}
+                      {papel.id === "aprovar" && (
+                        <>
+                          <circle cx="9" cy="7" r="3" />
+                          <path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 5a5 5 0 0 1 3 5v1" />
+                        </>
+                      )}
+                    </svg>
+                    <h4>{papel.titulo}</h4>
+                    <p>{papel.texto}</p>
+                  </li>
+                ))}
+              </ol>
             </div>
 
             <p className="ia-produto-limite">{t.ia.limite}</p>

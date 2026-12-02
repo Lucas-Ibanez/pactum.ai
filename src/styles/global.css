@@ -10,6 +10,7 @@
 @import "./argumentos.css";
 @import "./compacto.css";
 @import "./ia-produto.css";
+@import "./narrativa-acordo.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

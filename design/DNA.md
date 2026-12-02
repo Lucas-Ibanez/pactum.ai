@@ -306,6 +306,45 @@ adicionar loop. Não colocar conteúdo de revelação por viewport dentro do det
 fechado. Redução de movimento apresenta o conteúdo expandido imediatamente;
 o texto continua legível e nenhuma informação depende de movimento.
 
+## Continuidade entre problema e solução
+
+Lucas pediu uma ligação visual mais expressiva entre as seções 01 e 02, com
+atenção especial à explicação da IA. Foram percorridas as páginas completas de
+`decade.com` e `primeiro-ai.com`, com capturas sucessivas durante a rolagem.
+Na Decade, uma moldura visual ampla permanece como âncora enquanto mensagens
+individuais mudam em sequência [observado]; os grandes blocos arredondados
+alternam claro e escuro [observado]. Na Primeiro, a superfície clara sobe sobre
+a anterior [observado] e quatro módulos recebem ênfase sucessiva ao lado de uma
+moldura persistente [observado]. A equipe é apresentada como percurso numerado
+de três etapas [observado]. Traduzir a continuidade e a hierarquia à identidade
+Pactum, sem reproduzir ilustrações, interfaces, marcas ou textos das referências.
+As referências usam fixação prolongada; a adaptação da Pactum não depende dela.
+
+**01 → 02.** [inferido] Uma passagem gráfica larga recebe fragmentos de
+documentos dispersos, que se aproximam e se alinham em uma ficha conceitual.
+Um filete sai do fechamento de Problema e conduz o olhar à abertura e aos passos
+de Como funciona. O desenho não é uma tela real nem indica medição ou estado de
+conformidade. A superfície usa grafite, íris, lilás e neutros Pactum.
+
+**02 — Como funciona.** [inferido] Trocar a grade de quatro cartões concorrentes
+por uma sequência de quatro etapas selecionáveis manualmente, com índice visível,
+uma cena conceitual ampla e texto e link da etapa escolhida. A moldura visual
+mantém sua posição na composição e seus detalhes mudam com a etapa [inferido].
+Os quatro conteúdos
+continuam disponíveis por controles de teclado claramente nomeados. Em celular,
+preservar ordem, legibilidade e acesso às quatro etapas sem exigir descoberta
+de uma barra horizontal oculta. O bloco de IA integra um diagrama editorial que
+mostra cláusula, proposta estruturada, conferência e aprovação humana. Manter
+visíveis a distinção de papéis e os limites da IA; o aprofundamento nativo
+preserva campos, evidências, lacunas, verificações e consulta planejada.
+
+**Movimento.** [inferido] A passagem reage à rolagem com transformações e
+opacidade em elementos decorativos; sem fixação prolongada ou captura de scroll.
+Não deslocar texto para fora da leitura. Não adicionar loops simultâneos: cenas
+conceituais seguem a coordenação existente e param fora da viewport. Com
+redução de movimento, apresentar composição e conteúdo estáticos e completos.
+Em todos os estados, o desenho não intercepta foco nem cliques.
+
 ## 10. Decisões para Lucas
 
 1. Revisar o refinamento com cenas vetoriais e a alternância entre as seções.

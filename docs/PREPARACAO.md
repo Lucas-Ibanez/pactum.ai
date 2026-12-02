@@ -232,3 +232,38 @@ teclado e troca de idioma com painel aberto. Axe sem violações sérias/crític
 no painel expandido. Revisão visual EN/PT em 1440/390 com e sem redução e em
 320/768, aberto/fechado, sem overflow ou achados altos/médios. Capturas locais
 em `design/capturas/ia-revisao/`.
+
+## Continuidade visual 01 → 02
+
+As páginas completas de Decade e Primeiro foram investigadas como referências
+de composição e movimento; as observações estão no DNA. A adaptação usa um mapa
+de fontes, fragmentos que se alinham e uma passagem ligada à rolagem até uma
+ficha conceitual. Não reproduz marcas, interfaces ou a fixação prolongada das
+referências, e não altera a hero ou o header.
+
+Os quatro passos de “Como funciona” passam a ser abas manuais com painel de
+altura estável, ilustrações próprias e conteúdo integral. Setas, Home/End e
+Tab permitem navegação por teclado; a seleção permanece ao trocar idioma.
+Todos os textos e links das etapas continuam montados, com apenas o painel
+selecionado exposto à leitura. Não há avanço automático.
+
+O bloco de IA conserva os três papéis, limites e aprofundamento anterior. Um
+diagrama editorial liga a cláusula aos campos propostos; o celular tem uma
+composição própria para manter os rótulos legíveis. Não são telas reais,
+resultados de processamento ou regras aprovadas. Novas legendas vêm dos
+catálogos EN/PT, sem chamadas a serviços externos.
+
+O movimento decorativo usa transform/opacity; a cena de cada etapa compartilha
+o coordenador existente, que suspende os loops fora da tela e em aba oculta.
+Redução de movimento produz uma composição estática completa. A passagem
+não captura scroll nem foco. Testes novos cobrem teclado, seleção, links,
+altura, idioma, contraste e a resposta da passagem à redução de movimento.
+
+Validação: `npm run check`, formatação e diff limpos. Os 64 cenários E2E foram
+validados: 56 passaram na execução completa e os oito afetados pelo contraste
+das abas passaram após a correção. A revisão independente confirmou em 1440/390
+e EN/PT, com e sem redução, a hierarquia, a altura estável e a leitura dos
+detalhes; a largura de 320 px também não apresentou overflow. Axe sem violações
+sérias/críticas. Capturas em `design/capturas/revisao-narrativa-pagina/` e
+`design/capturas/revisao-narrativa-correcao/`. Permanecem os avisos anteriores
+do bundle acima de 500 kB e da faixa de ficção fora de um landmark semântico.

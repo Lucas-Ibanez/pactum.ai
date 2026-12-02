@@ -146,3 +146,9 @@ compartilha o coordenador de cenas e para fora da tela ou com redução de movim
 rascunho com trechos e lacunas, conferência por código e aprovação pelas partes.
 O aprofundamento inclui consulta prevista ao dossiê com citações e limites de
 acesso. A página não apresenta fornecedores, custos ou testes do MVP como oferta.
+
+As seções 01 e 02 formam um percurso visual: o mapa de evidências converge em
+uma ficha durante a rolagem e conduz aos quatro passos. A navegação é manual,
+com abas acessíveis por teclado e uma ilustração por etapa, sem autoplay ou
+captura de scroll. O diagrama da IA liga a cláusula aos campos propostos;
+os detalhes e limites continuam disponíveis em EN/PT e com redução de movimento.

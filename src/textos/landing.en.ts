@@ -97,9 +97,25 @@ export const textos = {
   },
   comoFunciona: {
     titulo: "From clause to action, with evidence at every step.",
+    navegacao: "Explore the four steps",
+    ilustracao: "Conceptual illustration · proposed product",
+    ponte: {
+      origem: "Scattered sources",
+      destino: "One traceable record",
+      ficha: "Rule draft",
+    },
     ia: {
       rotulo: "AI in the proposed product",
       titulo: "AI prepares a draft you can review.",
+      diagrama: {
+        titulo: "From a clause to a reviewable draft",
+        descricao:
+          "Conceptual diagram: source text is connected to proposed fields. Supporting excerpts, gaps and questions remain visible. This is not a product screen or an approved rule.",
+        origem: "Source clause",
+        destino: "Proposed fields",
+        vinculo: "Excerpts + questions",
+        nota: "Draft · not in force",
+      },
       lead: "Starting from a clause, AI proposes a rule record with supporting excerpts, gaps and questions for review. The draft does not take effect without the parties’ approval.",
       fluxo: [
         {

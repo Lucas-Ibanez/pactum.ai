@@ -7,16 +7,18 @@ import Preco from "./secoes/Preco";
 import PorQue2035 from "./secoes/PorQue2035";
 import Noticia from "./secoes/Noticia";
 import Fechamento from "./secoes/Fechamento";
-import { ConexaoSecoes, SistemaCenas } from "./animacoes";
+import { ConexaoSecoes, PonteEvidencias, SistemaCenas } from "./animacoes";
 
 export default function PaginaLanding() {
   return (
     <SistemaCenas>
       <Hero />
       <ConexaoSecoes />
-      <Problema />
-      <ConexaoSecoes inverter />
-      <ComoFunciona />
+      <div className="narrativa-acordo">
+        <Problema />
+        <PonteEvidencias />
+        <ComoFunciona />
+      </div>
       <ConexaoSecoes />
       <Limites />
       <ConexaoSecoes inverter />

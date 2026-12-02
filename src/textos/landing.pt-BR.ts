@@ -131,9 +131,25 @@ export const textos = {
 
   comoFunciona: {
     titulo: "Da cláusula à ação, com evidência em cada passo.",
+    navegacao: "Explore os quatro passos",
+    ilustracao: "Ilustração conceitual · produto proposto",
+    ponte: {
+      origem: "Fontes dispersas",
+      destino: "Um registro rastreável",
+      ficha: "Proposta de regra",
+    },
     ia: {
       rotulo: "IA no produto proposto",
       titulo: "A IA prepara uma proposta para revisão.",
+      diagrama: {
+        titulo: "Da cláusula a uma proposta revisável",
+        descricao:
+          "Diagrama conceitual: o texto de origem se conecta aos campos propostos. Trechos de apoio, lacunas e perguntas continuam visíveis. Não é uma tela do produto nem uma regra aprovada.",
+        origem: "Cláusula de origem",
+        destino: "Campos propostos",
+        vinculo: "Trechos + perguntas",
+        nota: "Proposta · não vigente",
+      },
       lead: "A partir de uma cláusula, a IA propõe uma ficha de regra com trechos do acordo, lacunas e perguntas para o revisor. A proposta não entra em vigor sem a aprovação das partes.",
       fluxo: [
         {

@@ -3,6 +3,7 @@ import { useId, type ReactNode } from "react";
 import { motion, useTransform, type MotionValue } from "motion/react";
 import { useTextos } from "@/idioma/Idioma";
 import { useRelogioCena } from "./SistemaCenas";
+import { ProcessoIlustrado } from "./ProcessoIlustrado";
 
 type Ponto = readonly [number, number];
 type Fase = { fase: MotionValue<number> };
@@ -298,47 +299,6 @@ function Evidencias({ fase }: Fase) {
   );
 }
 
-function Processo({ fase }: Fase) {
-  const textos = useTextos();
-  return (
-    <>
-      <path d="M90 95H630" className="cena-rota" />
-      {[90, 270, 450, 630].map((x, i) => (
-        <g key={x} transform={`translate(${x} 95)`}>
-          <circle r="43" className="cena-no-externo" />
-          <rect x="-27" y="-29" width="54" height="58" rx="12" className="cena-no" />
-          {i === 0 && <path d="M-14-12H14M-14-2H14M-14 8H4M-14 18H9" className="cena-tinta" />}
-          {i === 1 && (
-            <>
-              <path d="M-16 15V-2M-4 15V-17M8 15V-9M20 15V-22" className="cena-colunas" />
-            </>
-          )}
-          {i === 2 && <path d="M-17 0H17L7-10M17 0 7 10" className="cena-tinta" />}
-          {i === 3 && (
-            <>
-              <rect x="-14" y="-17" width="28" height="34" rx="4" className="cena-papel" />
-              <path d="M-7-7H7M-7 0H7M-7 7H1" className="cena-tinta" />
-            </>
-          )}
-          <text y="71" textAnchor="middle" className="cena-rotulo">
-            {textos.comoFunciona.passos[i].n}
-          </text>
-        </g>
-      ))}
-      <Pacote
-        fase={fase}
-        rota={[
-          [90, 95],
-          [270, 95],
-          [450, 95],
-          [630, 95],
-        ]}
-        documento
-      />
-    </>
-  );
-}
-
 function Comunidade({ fase }: Fase) {
   return (
     <>
@@ -436,10 +396,10 @@ export function CenaEvidencias() {
     </Cena>
   );
 }
-export function CenaProcesso() {
+export function CenaProcesso({ etapa = 0 }: { etapa?: number }) {
   return (
-    <Cena tipo="processo" viewBox="0 0 720 190">
-      {(fase) => <Processo fase={fase} />}
+    <Cena tipo="processo" viewBox="0 0 720 340">
+      {(fase) => <ProcessoIlustrado fase={fase} etapa={etapa} />}
     </Cena>
   );
 }

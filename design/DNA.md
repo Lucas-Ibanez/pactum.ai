@@ -93,8 +93,9 @@ por hover/foco; o campus mantém seu loop nessas interações.
 Cenas seguem ciclos de 14 segundos, animando somente transform e opacity.
 Redução de movimento mantém as ilustrações completas e estáticas; a preferência
 é reativa durante a visita. Sem scroll-jacking. Foco imediato.
-Oito conectores em Motion ligam as seções: um pequeno elemento percorre o traçado
-conforme a rolagem. São decorativos, sem interceptar cliques ou alterar a rolagem.
+Oito passagens em Motion ligam as seções por planos sobrepostos e filetes de
+progresso, sem altura extra. São decorativas, sem interceptar cliques ou alterar
+a rolagem. A hero conserva composição e animação anteriores.
 
 ## 9. Plano por seção da Pactum
 
@@ -104,21 +105,13 @@ conforme a rolagem. São decorativos, sem interceptar cliques ou alterar a rolag
 | Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e duas esteiras de marcas    | Revelar e loop vetorial contínuo; texto primeiro no celular |
 | Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho              | Escalonar; coluna única no celular                          |
 | Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links        | Escalonar; lista vertical no celular                        |
-| Limites           | 02 / escuro         | Lead e quatro limites com separadores                         | Revelar; lista vertical                                     |
+| Limites           | 02 / escuro         | Título e lead próximos a painel único com quatro limites      | Entrada escalonada; painel e lista empilhados no celular    |
 | Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                 | Escalonar; empilhar                                         |
 | Preço             | 03 / claro          | Valor, implantação, comparação, ressalvas; mercado secundário | Sem contador na primeira versão; empilhar comparação        |
 | Por que 2035      | 02 / escuro         | Três mudanças com distinção de fato/projeção/hipótese         | Revelar; ordem linear                                       |
 | Notícia           | 01 / claro          | Data, título editorial, linha e link                          | Revelar; largura de leitura restrita                        |
 | Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                              | Sem loop; alvo de 44 px                                     |
 | Rodapé            | 03 / claro          | Assinatura, links, nota sintética                             | Sem animação; links em linhas no celular                    |
-
-## 10. Decisões para Lucas
-
-1. Revisar o refinamento com cenas vetoriais e a alternância entre as seções.
-2. A ilustração conceitual do campus foi solicitada por Lucas; a integração da demo continua independente.
-3. Revisar a copy comercial existente, ainda rascunho; não foi reescrita nesta preparação.
-4. Disponibilizar demo e materiais editoriais para integração posterior.
-5. Confirmar fontes das afirmações de 2026 e vídeo de processo antes da publicação.
 
 ## Idiomas e datacenter contínuo
 
@@ -131,3 +124,64 @@ A hero mantém animação quando recebe hover ou foco, conforme correção solic
 por Lucas. Suspender somente quando fora de vista, aba oculta ou com preferência
 de redução de movimento. As esteiras e cenas secundárias mantêm seus próprios
 gatilhos de pausa por interação.
+
+## Refinamento de ritmo e conexão
+
+Os nove quadros locais mostram [observado] superfícies arredondadas que
+organizam blocos, alternância de fundos claros e escuros, cartões agrupados em
+grades e hierarquia marcada pela proporção entre título e visual.
+
+A análise inicial usou quadros estáticos; o orquestrador complementou com
+navegação real e capturas em diferentes posições de rolagem em 02/12/2026:
+
+- [Granola](https://www.granola.ai/) [observado]: grade compartilhada, contraste
+  entre grandes superfícies e uma navegação lateral sticky que acompanha a
+  sequência de ilustrações de antes/durante/depois das reuniões.
+- [Ranqia](https://www.ranqia.ai/) [observado]: contorno curvo entre superfícies
+  clara e escura, figuras em painéis arredondados e uma cena sticky junto à
+  narrativa numerada. O header compacto permanece centralizado.
+
+Evidências locais em `design/capturas/referencias-fluidez/`. Essas observações não
+medem duração ou easing das referências; os parâmetros abaixo são da Pactum.
+
+Adaptação à Pactum [inferido]:
+
+- Preservar integralmente a hero e o aspecto e comportamento do cabeçalho;
+  corrigir seu retorno sem salto nem deslocamento brusco de navegação.
+- Usar um ritmo contínuo de superfícies: bordas curvas discretas, planos com
+  leve contraste, filetes e transições sobrepostas junto ao limite das seções.
+  Os conectores não devem criar uma faixa vazia entre conteúdos. Aplicar apenas
+  grafite, íris, lilás e neutros Pactum, mantendo legibilidade e contraste.
+- Em Limites, aproximar título, lead e os quatro itens numa composição compacta;
+  agrupar a lista em painel sutil com divisórias, sem preencher o espaço com
+  métricas ou conteúdo novo. No celular, uma coluna com margens confortáveis.
+- Nas demais seções, reforçar agrupamentos e relações entre os elementos já
+  existentes: cartões com superfícies leves, alinhamentos compartilhados e
+  detalhes gráficos abstratos de evidência. Preço e ressalvas seguem legíveis;
+  não sugerir cumprimento com cor de marca nem simular dados reais.
+- Usar revelações escalonadas e transições reversíveis relacionadas à rolagem,
+  com pequenos deslocamentos, escala ou opacidade em elementos decorativos;
+  não mover textos de modo que dificulte a leitura. Sem pin longo, scroll-jacking
+  ou laços concorrentes. Com redução de movimento, conteúdo e superfícies ficam
+  completos e estáticos. Nenhum detalhe decorativo intercepta foco ou cliques.
+
+Implementação: `PlanoSecao` anima apenas a superfície atrás do conteúdo;
+`FocoRolagem` estende o movimento de rolagem aos visuais das demais seções, como
+solicitado por Lucas, com deslocamento de até 16 px e escala 0,97–1; `TracoRolagem`
+liga grupos existentes. Molas amortecidas suavizam o acompanhamento. Textos não
+recebem paralaxe. Barras de custo se desenham uma vez com os valores finais
+sempre presentes. Não foram acrescentados loops concorrentes ou dependências.
+
+Header: o suporte sticky reserva seu tamanho expandido, a superfície visual
+interpola por `scaleY` e o conteúdo acompanha por `translateY`. A navegação só
+reaparece quando há largura, sempre com contraste completo. Largura, cores,
+limiares 120/48 px e forma da cápsula continuam os mesmos; a transição de largura
+preexistente é preservada para manter a dinâmica pedida por Lucas.
+
+## 10. Decisões para Lucas
+
+1. Revisar o refinamento com cenas vetoriais e a alternância entre as seções.
+2. A ilustração conceitual do campus foi solicitada por Lucas; a integração da demo continua independente.
+3. Revisar a copy comercial existente, ainda rascunho; não foi reescrita nesta preparação.
+4. Disponibilizar demo e materiais editoriais para integração posterior.
+5. Confirmar fontes das afirmações de 2026 e vídeo de processo antes da publicação.

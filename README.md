@@ -110,3 +110,12 @@ Capturas em português podem ser feitas com:
 ```sh
 npm run capture -- http://127.0.0.1:4173/ design/capturas/pt-BR pt-BR
 ```
+
+## Fluidez das seções
+
+A hero mantém sua composição. As seções seguintes usam superfícies conectadas,
+traços de progresso e movimento discreto nos visuais, com rolagem nativa.
+Primitivos compartilhados em `src/landing/ui/ritmo.tsx`; composição e restrições
+em `design/DNA.md`. A redução de movimento torna tudo estático e visível.
+O header tem espaço reservado no fluxo e uma superfície animada separada do
+texto para expandir sem saltos ou quebra temporária da navegação.

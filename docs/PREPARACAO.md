@@ -67,7 +67,7 @@ convergência de documentos, percurso de evidência e participantes do acordo.
 Um coordenador executa apenas a cena mais próxima do centro da viewport; as
 outras ficam estáticas. Cenas secundárias pausam por hover/foco; o campus mantém
 seu loop nessas interações. Sem botão de pausa, conforme pedido de Lucas.
-Oito traçados animados pela rolagem conectam as
+Oito passagens por superfícies e filetes ligados à rolagem conectam as
 seções. Redução de movimento, inclusive alterada durante a visita, mantém as
 cenas estáticas. Nenhuma mídia GIF/vídeo ou biblioteca nova foi adicionada.
 A copy comercial e suas descrições acessíveis têm catálogos EN/PT-BR.
@@ -111,3 +111,23 @@ Validação desta entrega: tipos, lint, cinco testes unitários, build e formata
 aprovados; suíte E2E completa aprovada nas quatro larguras. Revisões técnica e
 visual sem problemas encontrados em EN/PT-BR; larguras de 320 a 1440 sem overflow.
 Capturas locais em `design/capturas/idiomas-en/` e `design/capturas/idiomas-pt/`.
+
+## Refinamento de fluidez
+
+Hero preservada. As outras oito seções têm superfícies próprias, passagens sem
+altura extra e pequenos deslocamentos apenas nos visuais. Limites reúne os
+itens em um painel compacto; Processo e Para quem aproximam cena e conteúdo;
+Preço usa barras com entrada por escala, sem alterar valores ou ressalvas.
+Os cartões de evidências ficam em uma coluna abaixo de 360 px para preservar
+a leitura também em português.
+
+O salto do header tinha duas causas: a navegação voltava antes de haver largura
+e criava uma segunda linha; a altura da cápsula também mudava imediatamente.
+O suporte agora mantém o fluxo estável e a superfície interpola por transform,
+sem deformar o texto. Menu, cores, formato final e limiares foram preservados.
+
+Validação do refinamento: cinco testes unitários e 44 E2E aprovados, tipos/lint,
+build e formatação limpos. Axe sem violações sérias/críticas nas rotas testadas;
+revisão visual EN/PT-BR com e sem redução, em desktop e celular, sem pendências
+altas ou médias após duas rodadas. Reteste específico em 320 px PT-BR e retorno
+do header em 390/1440. Evidências em `design/capturas/fluidez-revisao/`.

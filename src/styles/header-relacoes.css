@@ -1,27 +1,53 @@
 /* Cápsula persistente inspirada na dinâmica observada na Ranqia. */
-.cabecalho-flutuante {
+.cabecalho-suporte {
   position: sticky;
   top: 12px;
   z-index: 50;
   width: calc(100% - 40px);
   max-width: 1200px;
+  height: 82px;
   margin: 16px auto;
-  border: 1px solid var(--p-border);
+  /* Reserva o tamanho expandido: compactar não altera o fluxo da página. */
+}
+.cabecalho-flutuante {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 82px;
+  border: 0;
   border-radius: 18px;
-  background: rgb(246 245 250 / 0.96);
-  backdrop-filter: blur(18px);
-  box-shadow: 0 8px 32px rgb(23 21 34 / 0.035);
+  background: transparent;
   transition:
     max-width 600ms cubic-bezier(0.22, 1, 0.36, 1),
     width 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-radius 600ms ease;
+}
+.cabecalho-casca {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 1px solid var(--p-border);
+  border-radius: inherit;
+  background: rgb(246 245 250 / 0.96);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 8px 32px rgb(23 21 34 / 0.035);
+  transform-origin: center top;
+  transform: scaleY(1);
+  transition:
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1),
     border-radius 600ms ease,
     background-color 250ms ease;
 }
 .cabecalho-flutuante .cabecalho {
+  position: relative;
+  flex-wrap: nowrap;
   width: 100%;
-  min-height: 80px;
+  height: 82px;
+  min-height: 82px;
   padding: 14px 24px;
   gap: 24px;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .marca-cabecalho {
   flex-shrink: 0;
@@ -71,14 +97,17 @@
 .cabecalho-flutuante[data-compacto="true"] {
   max-width: 560px;
   border-radius: 32px;
+}
+.cabecalho-flutuante[data-compacto="true"] .cabecalho-casca {
   border-color: rgb(184 166 255 / 0.22);
+  transform: scaleY(0.8536585366);
   background: rgb(23 21 34 / 0.96);
   box-shadow: 0 12px 40px rgb(23 21 34 / 0.18);
 }
 .cabecalho-flutuante[data-compacto="true"] .cabecalho {
-  min-height: 64px;
   padding: 9px 12px 9px 22px;
   gap: 20px;
+  transform: translateY(-6px);
 }
 .cabecalho-flutuante[data-compacto="true"] .marca-cabecalho img {
   width: 120px;
@@ -136,6 +165,7 @@
   color: white;
 }
 .cabecalho-flutuante[data-compacto="true"] .menu-mobile {
+  top: 80px;
   background: var(--p-brand-graphite);
   border-color: rgb(184 166 255 / 0.25);
 }
@@ -145,6 +175,29 @@
 }
 .pular {
   z-index: 100;
+}
+@media (min-width: 1101px) {
+  /* A navegação não disputa largura com a cápsula durante sua expansão. */
+  .cabecalho-flutuante .navegacao-desktop {
+    position: absolute;
+    left: calc(50% - 94px);
+    transform: translateX(-50%) translateY(0);
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    visibility: visible;
+    transition:
+      transform 180ms ease 350ms,
+      visibility 0s linear 350ms;
+  }
+  .cabecalho-flutuante[data-compacto="true"] .navegacao-desktop {
+    display: flex;
+    transform: translateX(-50%) translateY(4px);
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+      transform 150ms ease,
+      visibility 0s linear;
+  }
 }
 section[id],
 #conteudo {
@@ -257,24 +310,33 @@ section[id],
   }
 }
 @media (max-width: 767px) {
-  .cabecalho-flutuante {
+  .cabecalho-suporte {
     width: calc(100% - 24px);
     margin-block: 12px;
     top: 10px;
+    height: 76px;
+  }
+  .cabecalho-flutuante {
+    height: 76px;
     border-radius: 16px;
   }
   .cabecalho-flutuante .cabecalho {
-    min-height: 72px;
+    height: 76px;
+    min-height: 76px;
     padding: 12px 16px;
   }
   .cabecalho-flutuante .marca-cabecalho img {
     width: 128px;
   }
   .cabecalho-flutuante[data-compacto="true"] {
-    width: calc(100% - 48px);
+    width: calc(100% - 24px);
   }
   .cabecalho-flutuante[data-compacto="true"] .cabecalho {
     padding: 9px 12px 9px 20px;
+    transform: translateY(-3px);
+  }
+  .cabecalho-flutuante[data-compacto="true"] .cabecalho-casca {
+    transform: scaleY(0.9210526316);
   }
   .cabecalho-flutuante .cabecalho-cta {
     display: none;

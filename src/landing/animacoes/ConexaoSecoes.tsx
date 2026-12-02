@@ -1,39 +1,33 @@
 import { useRef } from "react";
-import { motion, useScroll, useTransform } from "motion/react";
+import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import { useMovimentoReduzido } from "@/landing/ui/movimento";
 
-function ponto(progresso: number) {
-  if (progresso < 0.295) return [28, (progresso / 0.295) * 26];
-  if (progresso > 0.705) return [68, 62 + ((progresso - 0.705) / 0.295) * 26];
-  const t = (progresso - 0.295) / 0.41;
-  return [28 + 40 * (3 * t * t - 2 * t * t * t), 26 + 54 * t - 54 * t * t + 36 * t * t * t];
-}
-
+// A passagem ocupa a própria borda dos painéis, sem um intervalo entre capítulos.
 export function ConexaoSecoes({ inverter = false }: { inverter?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   const reduzir = useMovimentoReduzido();
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.9", "end 0.35"] });
-  const x = useTransform(scrollYProgress, (p) => ponto(p)[0]);
-  const y = useTransform(scrollYProgress, (p) => ponto(p)[1]);
-  const opacity = useTransform(scrollYProgress, [0, 0.08, 0.92, 1], [0, 1, 1, 0]);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.95", "start 0.25"] });
+  const progresso = useSpring(scrollYProgress, { stiffness: 140, damping: 30 });
+  const scaleX = useTransform(progresso, [0, 1], [0.84, 1]);
+  const y = useTransform(progresso, [0, 1], [16, 0]);
+  const opacity = useTransform(progresso, [0, 0.4, 1], [0.1, 0.65, 1]);
   return (
-    <div ref={ref} className="conexao-secoes" data-conexao="" aria-hidden="true">
-      <svg
-        viewBox="0 0 96 88"
-        fill="none"
-        style={{ transform: inverter ? "scaleX(-1)" : undefined }}
-      >
-        <path d="M28 0V26C28 44 68 44 68 62V88" className="conexao-trilho" />
-        <motion.rect
-          x="-3.5"
-          y="-3.5"
-          width="7"
-          height="7"
-          rx="2"
-          className="conexao-pacote"
-          style={{ x: reduzir ? 48 : x, y: reduzir ? 44 : y, opacity: reduzir ? 1 : opacity }}
+    <div
+      ref={ref}
+      className="passagem-secoes"
+      data-conexao=""
+      data-inverter={inverter}
+      aria-hidden="true"
+    >
+      <motion.div
+        className="passagem-folha passagem-folha-fundo"
+        style={{ scaleX: reduzir ? 1 : scaleX, y: reduzir ? 0 : y, opacity: reduzir ? 1 : opacity }}
+      />
+      <div className="passagem-filete">
+        <motion.span
+          style={{ scaleX: reduzir ? 1 : progresso, transformOrigin: inverter ? "right" : "left" }}
         />
-      </svg>
+      </div>
     </div>
   );
 }

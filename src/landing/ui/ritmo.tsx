@@ -1,0 +1,61 @@
+import { useRef, type ReactNode } from "react";
+import { motion, useScroll, useSpring, useTransform } from "motion/react";
+import { useMovimentoReduzido } from "./movimento";
+
+// Pequenos deslocamentos nos visuais: a rolagem permanece nativa e o texto estável.
+export function FocoRolagem({
+  children,
+  className = "",
+  intensidade = 16,
+}: {
+  children: ReactNode;
+  className?: string;
+  intensidade?: number;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const reduzir = useMovimentoReduzido();
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
+  const progresso = useSpring(scrollYProgress, { stiffness: 160, damping: 32 });
+  const y = useTransform(progresso, [0, 0.35, 0.7, 1], [intensidade, 0, 0, -intensidade / 2]);
+  const scale = useTransform(progresso, [0, 0.35, 1], [0.97, 1, 1]);
+  return (
+    <motion.div
+      ref={ref}
+      className={className}
+      data-foco-rolagem=""
+      style={{ y: reduzir ? 0 : y, scale: reduzir ? 1 : scale }}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
+export function TracoRolagem({ className = "" }: { className?: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const reduzir = useMovimentoReduzido();
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.92", "start 0.3"] });
+  const progresso = useSpring(scrollYProgress, { stiffness: 160, damping: 32 });
+  return (
+    <div ref={ref} className={`traco-rolagem ${className}`} aria-hidden="true">
+      <motion.span data-traco-preenchimento="" style={{ scaleX: reduzir ? 1 : progresso }} />
+    </div>
+  );
+}
+
+export function PlanoSecao() {
+  const ref = useRef<HTMLDivElement>(null);
+  const reduzir = useMovimentoReduzido();
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "start 0.35"] });
+  const progresso = useSpring(scrollYProgress, { stiffness: 160, damping: 32 });
+  const y = useTransform(progresso, [0, 1], [20, 0]);
+  const scaleX = useTransform(progresso, [0, 1], [0.985, 1]);
+  return (
+    <motion.div
+      ref={ref}
+      className="plano-secao"
+      data-plano-secao=""
+      aria-hidden="true"
+      style={{ y: reduzir ? 0 : y, scaleX: reduzir ? 1 : scaleX }}
+    />
+  );
+}

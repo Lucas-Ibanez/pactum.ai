@@ -1,0 +1,835 @@
+/* Superfícies e vínculos da narrativa; a hero conserva sua composição. */
+.secao[data-narrativa] {
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
+  padding-block: 88px;
+}
+.secao[data-narrativa] > .container-pactum {
+  position: relative;
+}
+.plano-secao {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: var(--p-canvas);
+  transform-origin: center top;
+}
+[data-tom="escuro"] > .plano-secao {
+  background:
+    radial-gradient(ellipse at 6% 0, rgb(91 70 178 / 0.16), transparent 55%),
+    var(--p-brand-graphite);
+}
+#como-funciona > .plano-secao,
+#preco > .plano-secao {
+  background: var(--p-surface);
+}
+.passagem-secoes {
+  position: relative;
+  z-index: 2;
+  height: 0;
+  pointer-events: none;
+}
+.passagem-folha {
+  position: absolute;
+  bottom: -18px;
+  left: 32px;
+  right: 32px;
+  height: 32px;
+  border: 1px solid var(--p-border);
+  border-bottom: 0;
+  border-radius: 16px 16px 0 0;
+  opacity: 0.6;
+}
+.passagem-filete {
+  position: relative;
+  top: 0;
+  width: min(1200px, calc(100% - 80px));
+  height: 1px;
+  margin-inline: auto;
+  background: rgb(184 166 255 / 0.12);
+}
+.passagem-filete > span {
+  display: block;
+  height: 100%;
+  background: var(--p-accent);
+}
+.traco-rolagem {
+  position: relative;
+  height: 1px;
+  background: var(--p-border);
+  overflow: hidden;
+}
+.traco-rolagem > span {
+  display: block;
+  height: 100%;
+  background: var(--p-primary);
+  transform-origin: left;
+}
+[data-tom="escuro"] .traco-rolagem {
+  background: rgb(184 166 255 / 0.16);
+}
+[data-tom="escuro"] .traco-rolagem > span {
+  background: var(--p-accent);
+}
+[data-narrativa] .secao-indice {
+  gap: 10px;
+  align-items: center;
+}
+[data-narrativa] .secao-indice::after {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+/* Fragmentos que convergem para uma mesma evidência. */
+.problema-layout {
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 64px;
+}
+.problema-intro h2 {
+  max-width: 21ch;
+}
+.problema-cena .cena-evidencias {
+  max-width: 360px;
+  margin-top: 12px;
+}
+.problema-colagem {
+  position: relative;
+  min-width: 0;
+  padding: 24px 0;
+}
+.pecas-vinculos {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  stroke: var(--p-control-border);
+  stroke-width: 1;
+}
+.pecas-vinculos circle {
+  fill: var(--p-selection);
+  stroke: var(--p-primary);
+}
+.problema-colagem .pecas-grid {
+  position: relative;
+  gap: 24px;
+}
+.problema-colagem .peca-cartao {
+  position: relative;
+  min-height: 208px;
+  box-shadow: 0 12px 28px rgb(23 21 34 / 0.035);
+}
+.peca-porta {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: var(--p-canvas);
+  border: 1px solid var(--p-control-border);
+  border-radius: 50%;
+  right: -4px;
+  top: 50%;
+}
+.peca-cartao:nth-child(even) .peca-porta {
+  right: auto;
+  left: -4px;
+}
+.problema-fecho {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: none;
+  margin-top: 24px;
+  padding: 28px 32px;
+  border: 1px solid var(--p-border);
+  border-radius: 12px;
+  background: var(--p-surface);
+}
+.problema-fecho > p {
+  max-width: 57ch;
+}
+.problema-fecho-traco {
+  position: absolute;
+  top: -1px;
+  left: 16px;
+  right: 16px;
+}
+.problema-fecho-marca {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  transform: rotate(-8deg);
+}
+.problema-fecho-marca > span {
+  background: var(--p-selection);
+  border: 1px solid var(--p-primary);
+  border-radius: 3px;
+}
+.problema-fecho-marca > span:last-child {
+  background: var(--p-primary);
+}
+
+/* Uma cena e quatro etapas, reunidas num único percurso. */
+.secao.como-funciona {
+  padding-top: 72px !important;
+}
+.processo-abertura {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 32px;
+}
+.processo-intro {
+  margin: 0;
+}
+.processo-intro h2 {
+  max-width: 21ch;
+}
+.processo-visual {
+  min-width: 0;
+}
+.processo-visual .cena-processo {
+  margin: 0;
+  border: 0;
+  padding: 8px 0;
+  background: transparent;
+}
+.processo-percurso {
+  position: relative;
+}
+.processo-trilho {
+  margin-bottom: 24px;
+}
+.passos-grid {
+  gap: 16px;
+}
+.passos-grid > div {
+  height: 100%;
+}
+.passo-cartao {
+  height: 100%;
+  min-height: 300px;
+  padding: 24px;
+  border: 1px solid var(--p-border);
+  border-radius: 12px;
+  background: var(--p-canvas);
+}
+.passo-cartao[data-passo="02"] {
+  background: var(--p-surface-subtle);
+}
+.passo-conexao {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.passo-conexao .passo-numero {
+  margin: 0;
+}
+.passo-porta {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--p-primary);
+  background: var(--p-selection);
+}
+.passo-continuidade {
+  height: 1px;
+  background: var(--p-border);
+  flex: 1;
+}
+.passo-cartao .link-seta {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+/* Os limites são um painel de leitura, não uma grande área desocupada. */
+.secao.limites {
+  padding-block: 64px;
+}
+.limites-layout {
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 64px;
+  align-items: center;
+}
+.limites h2 {
+  max-width: 16ch;
+}
+.limites .lead {
+  max-width: 34ch;
+  margin-bottom: 0;
+}
+.limites-painel {
+  position: relative;
+  padding: 8px 28px;
+  border: 1px solid rgb(184 166 255 / 0.18);
+  border-radius: 16px;
+  background: rgb(184 166 255 / 0.035);
+}
+.limites-traco {
+  position: absolute;
+  top: -1px;
+  left: 24px;
+  right: 24px;
+}
+.limites-lista {
+  padding: 0;
+}
+.limite-item {
+  padding-block: 26px;
+  gap: 16px;
+}
+.limites-lista > div:first-child .limite-item {
+  border-top: 0;
+}
+.limites-lista > div:last-child .limite-item {
+  border-bottom: 0;
+}
+.limite-item p {
+  flex: 1;
+  font-size: 17px;
+  line-height: 26px;
+}
+.limite-referencia {
+  font-size: 11px;
+  color: var(--p-accent);
+  opacity: 0.7;
+}
+.limites-diagrama {
+  margin-top: 28px;
+  width: 220px;
+}
+.limites-documentos {
+  position: relative;
+  height: 88px;
+}
+.limites-documento {
+  position: absolute;
+  width: 56px;
+  height: 70px;
+  border-radius: 7px;
+  border: 1px solid rgb(184 166 255 / 0.35);
+  background: var(--p-brand-graphite);
+}
+.limites-documento-fundo {
+  left: 8px;
+  top: 4px;
+  transform: rotate(-10deg);
+}
+.limites-documento-frente {
+  left: 32px;
+  top: 12px;
+  padding: 20px 12px;
+  display: grid;
+  gap: 7px;
+  background: var(--p-primary-hover);
+  transform: rotate(6deg);
+}
+.limites-documento-frente > span {
+  height: 1px;
+  background: var(--p-accent);
+  opacity: 0.65;
+}
+.limites-documento-frente > span:last-child {
+  width: 65%;
+}
+.limites-vinculo {
+  position: absolute;
+  top: 46px;
+  left: 94px;
+  right: 0;
+  height: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgb(184 166 255 / 0.25);
+}
+.limites-vinculo > span {
+  width: 6px;
+  height: 6px;
+  background: var(--p-brand-graphite);
+  border: 1px solid var(--p-accent);
+  border-radius: 50%;
+}
+
+/* Os participantes do acordo permanecem no mesmo plano. */
+.papeis-abertura {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.papeis-intro {
+  margin: 0;
+}
+.papeis-cena {
+  min-width: 0;
+}
+.papeis-cena .cena-comunidade {
+  margin: 0;
+  max-width: none;
+}
+.papeis-conjunto {
+  position: relative;
+}
+.papeis-traco {
+  margin-bottom: 24px;
+}
+.papeis-grid {
+  gap: 20px;
+}
+.papeis-grid > div {
+  height: 100%;
+}
+.papeis-grid .papel-cartao {
+  padding: 32px;
+  overflow: visible;
+}
+.papel-ancora {
+  position: absolute;
+  top: -29px;
+  left: 32px;
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--p-primary);
+  border-radius: 50%;
+  background: var(--p-canvas);
+}
+.papel-ancora::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 20px;
+  top: 8px;
+  left: 2px;
+  background: var(--p-border);
+}
+.papel-rotulo {
+  margin-bottom: 28px;
+}
+.papel-cartao h3 {
+  max-width: 24ch;
+}
+
+/* A comparação se desenha sem esconder valores ou ressalvas. */
+.secao#preco {
+  padding-top: 72px !important;
+}
+.plano-cartao {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--p-brand-graphite);
+}
+.plano-cartao::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 320px;
+  height: 320px;
+  right: -180px;
+  bottom: -120px;
+  border: 1px solid rgb(184 166 255 / 0.22);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 40px rgb(184 166 255 / 0.035),
+    0 0 0 80px rgb(184 166 255 / 0.025);
+}
+.plano-cartao .botao {
+  background: var(--p-primary);
+  color: white;
+}
+.plano-cartao .botao:hover {
+  background: var(--p-primary-hover);
+}
+.comparacao-cartao {
+  background: var(--p-canvas);
+}
+.custo-trilho .medidor-preenchimento {
+  background: transparent;
+}
+.mercado-traco {
+  position: absolute;
+  top: -1px;
+  left: 16px;
+  right: 16px;
+}
+.mercado-bloco {
+  position: relative;
+  margin-top: 24px;
+  padding: 28px 32px;
+  gap: 48px;
+  border: 1px solid var(--p-border);
+  border-radius: 12px;
+  background: var(--p-canvas);
+}
+.mercado-linhas {
+  gap: 24px;
+}
+.mercado-linha {
+  padding-left: 24px;
+  border-left: 1px solid var(--p-border);
+}
+
+/* Contexto, notícia e conclusão compartilham o mesmo traçado. */
+.contexto-linhas {
+  gap: 20px;
+}
+.contexto-item {
+  padding: 28px;
+  border: 1px solid rgb(184 166 255 / 0.2);
+  border-radius: 12px;
+  background: rgb(184 166 255 / 0.035);
+}
+.contexto-item::before {
+  top: -5px;
+  left: 28px;
+  border: 1px solid var(--p-accent);
+  background: var(--p-brand-graphite);
+  width: 9px;
+  height: 9px;
+}
+.contexto-texto {
+  min-height: 152px;
+}
+.contexto-tipo {
+  max-width: 100%;
+}
+.contexto-base {
+  margin-top: 20px;
+}
+.contexto-traco {
+  margin-bottom: 24px;
+}
+.noticia-layout {
+  padding: 40px;
+  gap: 56px;
+  grid-template-columns: 0.65fr 1.35fr;
+  border: 1px solid var(--p-border);
+  border-radius: 16px;
+  background: var(--p-surface);
+}
+.noticia-data {
+  position: relative;
+  min-width: 0;
+}
+.noticia-folio {
+  color: var(--p-primary);
+}
+.noticia-traco {
+  margin-top: 24px;
+  width: 100%;
+}
+.noticia-conteudo h2 {
+  max-width: 27ch;
+}
+.fechamento > .plano-secao {
+  background:
+    radial-gradient(ellipse at 100% 100%, rgb(91 70 178 / 0.25), transparent 70%),
+    var(--p-brand-graphite);
+}
+.fechamento-traco {
+  max-width: 160px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 1279px) {
+  .problema-layout,
+  .limites-layout {
+    gap: 40px;
+  }
+  .processo-abertura,
+  .papeis-abertura {
+    gap: 32px;
+  }
+  .passo-cartao {
+    padding: 20px;
+  }
+  .papeis-grid .papel-cartao {
+    padding: 24px;
+  }
+  .contexto-item {
+    padding: 24px;
+  }
+}
+@media (max-width: 1023px) {
+  .secao[data-narrativa] {
+    padding-block: 72px;
+  }
+  .problema-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .problema-colagem .pecas-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .problema-colagem .pecas-grid > div {
+    margin: 0;
+  }
+  .problema-colagem .peca-cartao {
+    display: block;
+    min-height: 0;
+    padding: 20px;
+  }
+  .problema-colagem .peca-cabecalho {
+    margin-bottom: 12px;
+  }
+  .pecas-vinculos,
+  .peca-porta {
+    display: none;
+  }
+  .processo-abertura,
+  .papeis-abertura {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 24px;
+  }
+  .processo-visual .cena-rotulo {
+    font-size: 23px;
+  }
+  .passos-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .passo-cartao {
+    min-height: 272px;
+  }
+  .limites-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 32px;
+  }
+  .limites-painel {
+    padding-inline: 20px;
+  }
+  .limite-item {
+    gap: 12px;
+    padding-block: 24px;
+  }
+  .limite-item p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .limite-referencia {
+    display: none;
+  }
+  .papeis-grid {
+    gap: 12px;
+  }
+  .papeis-grid .papel-cartao {
+    padding: 24px 20px;
+  }
+  .contexto-texto {
+    min-height: 0;
+  }
+  .contexto-linhas {
+    grid-template-columns: 1fr;
+  }
+  .contexto-item {
+    display: block;
+  }
+  .contexto-item > .contexto-tipo {
+    margin-bottom: 20px;
+  }
+  .contexto-item .contexto-base {
+    margin-left: 0;
+  }
+  .noticia-layout {
+    grid-template-columns: 0.65fr 1.35fr;
+    padding: 32px;
+    gap: 32px;
+  }
+}
+@media (max-width: 767px) {
+  .secao[data-narrativa] {
+    padding-block: 56px;
+  }
+  .secao.como-funciona,
+  .secao#preco {
+    padding-top: 56px !important;
+  }
+  .passagem-folha {
+    left: 20px;
+    right: 20px;
+    height: 24px;
+    bottom: -14px;
+    border-radius: 12px 12px 0 0;
+  }
+  .passagem-filete {
+    width: calc(100% - 56px);
+  }
+  .problema-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .problema-cena .cena-evidencias {
+    max-width: 300px;
+    margin: 8px auto 0;
+  }
+  .problema-colagem {
+    padding: 12px 0;
+  }
+  .problema-colagem .pecas-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .problema-colagem .peca-cartao {
+    height: 100%;
+    padding: 20px 16px;
+    overflow-wrap: anywhere;
+  }
+  .problema-colagem .peca-cartao h3 {
+    font-size: 17px;
+    line-height: 24px;
+  }
+  .problema-fecho {
+    gap: 16px;
+    margin-top: 20px;
+    padding: 24px 20px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .problema-fecho-marca {
+    width: 28px;
+    height: 28px;
+    gap: 4px;
+  }
+  .processo-abertura,
+  .papeis-abertura {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .processo-visual .cena-processo {
+    padding: 8px 0;
+  }
+  .processo-visual .cena-rotulo {
+    font-size: 25px;
+  }
+  .processo-trilho {
+    margin-bottom: 20px;
+  }
+  .passos-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .passo-cartao {
+    display: flex;
+    min-height: 0;
+    padding: 24px;
+  }
+  .passo-conexao {
+    margin-bottom: 16px;
+  }
+  .passo-cartao > p {
+    min-height: 0;
+  }
+  .passo-cartao .link-seta {
+    padding-top: 20px;
+  }
+  .limites-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .limites h2 {
+    max-width: 20ch;
+  }
+  .limites-diagrama {
+    width: 176px;
+    margin-top: 20px;
+  }
+  .limites-documentos {
+    height: 68px;
+    transform: scale(0.8);
+    transform-origin: left top;
+  }
+  .limites-painel {
+    padding: 4px 20px;
+    border-radius: 12px;
+  }
+  .limite-item {
+    padding-block: 22px;
+  }
+  .limite-sinal {
+    width: 24px;
+    height: 24px;
+  }
+  .papeis-cena {
+    max-width: 440px;
+    width: 100%;
+    margin-inline: auto;
+  }
+  .papeis-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .papeis-grid .papel-cartao {
+    padding: 28px 24px;
+  }
+  .papel-ancora {
+    top: -5px;
+    left: 24px;
+  }
+  .papel-ancora::after {
+    top: -16px;
+    height: 14px;
+  }
+  .papel-rotulo {
+    margin-bottom: 20px;
+  }
+  .mercado-bloco {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 24px;
+  }
+  .mercado-linhas {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .mercado-linha {
+    padding-left: 16px;
+  }
+  .contexto-item {
+    padding: 24px;
+  }
+  .contexto-item .contexto-base {
+    padding-left: 0;
+  }
+  .noticia-layout {
+    width: calc(100% - 40px);
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px 24px;
+  }
+  .noticia-data {
+    display: block;
+  }
+  .noticia-data .secao-indice {
+    display: inline-flex;
+    margin-right: 16px;
+  }
+  .noticia-folio {
+    display: none;
+  }
+  .noticia-traco {
+    margin-top: 16px;
+  }
+  .fechamento-traco {
+    max-width: 96px;
+    margin-bottom: 24px;
+  }
+}
+@media (max-width: 359px) {
+  .problema-colagem .pecas-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

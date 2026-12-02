@@ -1,5 +1,6 @@
 import type { ComponentProps } from "react";
 import { Link } from "react-router";
+import { PlanoSecao } from "./ritmo";
 
 export function Container({ className = "", ...props }: ComponentProps<"div">) {
   return <div className={`container-pactum ${className}`} {...props} />;
@@ -8,9 +9,21 @@ export function Container({ className = "", ...props }: ComponentProps<"div">) {
 export function Secao({
   tom = "claro",
   className = "",
+  children,
   ...props
-}: ComponentProps<"section"> & { tom?: "claro" | "escuro" }) {
-  return <section className={`secao ${className}`} data-tom={tom} {...props} />;
+}: ComponentProps<"section"> & { tom?: "claro" | "escuro"; "data-secao"?: string }) {
+  const narrativa = Boolean(props["data-secao"] && props["data-secao"] !== "inicio");
+  return (
+    <section
+      className={`secao ${className}`}
+      data-tom={tom}
+      data-narrativa={narrativa || undefined}
+      {...props}
+    >
+      {narrativa && <PlanoSecao />}
+      {children}
+    </section>
+  );
 }
 
 export function Botao({

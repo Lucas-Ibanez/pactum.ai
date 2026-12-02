@@ -6,6 +6,7 @@
 @import "./cenas.css";
 @import "./header-relacoes.css";
 @import "./idioma.css";
+@import "./fluidez.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

@@ -1,5 +1,5 @@
 import { useTextos } from "@/idioma/Idioma";
-import { Botao, Container, Revelar, Secao } from "@/landing/ui";
+import { Botao, Container, FocoRolagem, Revelar, Secao, TracoRolagem } from "@/landing/ui";
 
 export default function Fechamento() {
   const textos = useTextos();
@@ -13,9 +13,12 @@ export default function Fechamento() {
       className="fechamento"
     >
       <div className="fechamento-marca" aria-hidden="true">
-        <img src="/marca/pactum-symbol-reverse.svg" width="400" height="400" alt="" />
+        <FocoRolagem intensidade={12}>
+          <img src="/marca/pactum-symbol-reverse.svg" width="400" height="400" alt="" />
+        </FocoRolagem>
       </div>
       <Container>
+        <TracoRolagem className="fechamento-traco" />
         <Revelar className="fechamento-conteudo">
           <p className="sobretitulo">{textos.hero.rotuloCaso}</p>
           <h2 id="fechamento-titulo">{t.titulo}</h2>

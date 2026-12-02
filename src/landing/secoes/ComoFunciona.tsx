@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { Container, Escalonar, Revelar, Secao } from "@/landing/ui";
+import { Container, Escalonar, FocoRolagem, Revelar, Secao, TracoRolagem } from "@/landing/ui";
 import { CenaProcesso } from "@/landing/animacoes";
 import { useTextos } from "@/idioma/Idioma";
 
@@ -15,34 +15,43 @@ export default function ComoFunciona() {
       className="como-funciona"
     >
       <Container>
-        <Revelar className="secao-cabecalho">
-          <span className="secao-indice" aria-hidden="true">
-            02
-          </span>
-          <h2 id="como-funciona-titulo">{t.titulo}</h2>
-        </Revelar>
+        <div className="processo-abertura">
+          <Revelar className="secao-cabecalho processo-intro">
+            <span className="secao-indice" aria-hidden="true">
+              02
+            </span>
+            <h2 id="como-funciona-titulo">{t.titulo}</h2>
+          </Revelar>
 
-        <CenaProcesso />
+          <FocoRolagem className="processo-visual">
+            <CenaProcesso />
+          </FocoRolagem>
+        </div>
 
-        <Escalonar className="passos-grid">
-          {t.passos.map((passo) => (
-            <article className="passo-cartao" data-passo={passo.n} key={passo.n}>
-              <span className="passo-numero" aria-hidden="true">
-                {passo.n}
-              </span>
-              <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
-              <p>{passo.texto}</p>
-              <Link
-                className="link-seta"
-                to={passo.link.href}
-                aria-labelledby={`passo-${passo.n}-link passo-${passo.n}-titulo`}
-              >
-                <span id={`passo-${passo.n}-link`}>{passo.link.rotulo}</span>
-                <span aria-hidden="true">↗</span>
-              </Link>
-            </article>
-          ))}
-        </Escalonar>
+        <div className="processo-percurso">
+          <TracoRolagem className="processo-trilho" />
+          <Escalonar className="passos-grid">
+            {t.passos.map((passo) => (
+              <article className="passo-cartao" data-passo={passo.n} key={passo.n}>
+                <div className="passo-conexao" aria-hidden="true">
+                  <span className="passo-porta" />
+                  <span className="passo-numero">{passo.n}</span>
+                  <span className="passo-continuidade" />
+                </div>
+                <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
+                <p>{passo.texto}</p>
+                <Link
+                  className="link-seta"
+                  to={passo.link.href}
+                  aria-labelledby={`passo-${passo.n}-link passo-${passo.n}-titulo`}
+                >
+                  <span id={`passo-${passo.n}-link`}>{passo.link.rotulo}</span>
+                  <span aria-hidden="true">↗</span>
+                </Link>
+              </article>
+            ))}
+          </Escalonar>
+        </div>
       </Container>
     </Secao>
   );

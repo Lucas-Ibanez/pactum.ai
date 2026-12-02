@@ -1,4 +1,4 @@
-import { Botao, Container, Escalonar, Revelar, Secao } from "@/landing/ui";
+import { Botao, Container, Escalonar, Medidor, Revelar, Secao, TracoRolagem } from "@/landing/ui";
 import { useTextos } from "@/idioma/Idioma";
 
 export default function Preco() {
@@ -38,12 +38,12 @@ export default function Preco() {
                       <p>{custo.rotulo}</p>
                       <p className="custo-valor">{custo.valor}</p>
                     </div>
-                    <div className="custo-trilho" aria-hidden="true">
+                    <Medidor className="custo-trilho">
                       <div
                         className="custo-barra"
                         style={{ width: tipo === "sem" ? "100%" : "76%" }}
                       />
-                    </div>
+                    </Medidor>
                     <p className="custo-detalhe">{custo.detalhe}</p>
                   </div>
                 );
@@ -54,6 +54,7 @@ export default function Preco() {
         </div>
 
         <Revelar className="mercado-bloco">
+          <TracoRolagem className="mercado-traco" />
           <div className="mercado-intro">
             <h3>{t.mercado.titulo}</h3>
             <p className="mercado-nota">{t.mercado.ressalva}</p>

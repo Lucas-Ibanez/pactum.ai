@@ -30,62 +30,65 @@ export default function Cabecalho() {
   const fechar = () => setMenuAberto(false);
   const destino = (href: string) => (href.startsWith("#") ? `/${href}` : href);
   return (
-    <header className="cabecalho-envoltoria cabecalho-flutuante" data-compacto={compacto}>
-      <div className="cabecalho">
-        <div className="marca-cabecalho">
-          <Link to="/" aria-label={preparacao.inicio} onClick={fechar}>
-            <img
-              src={
-                compacto
-                  ? "/marca/pactum-horizontal-reverse.svg"
-                  : "/marca/pactum-horizontal-color.svg"
-              }
-              width="169"
-              height="40"
-              alt={textos.cabecalho.marca}
-            />
-          </Link>
-        </div>
-        <nav className="navegacao-desktop" aria-label={preparacao.navegacao}>
-          {textos.cabecalho.menu.map((link) => (
-            <Link key={link.href} to={destino(link.href)} onClick={fechar}>
-              {link.rotulo}
+    <div className="cabecalho-suporte">
+      <header className="cabecalho-envoltoria cabecalho-flutuante" data-compacto={compacto}>
+        <div className="cabecalho-casca" aria-hidden="true" />
+        <div className="cabecalho">
+          <div className="marca-cabecalho">
+            <Link to="/" aria-label={preparacao.inicio} onClick={fechar}>
+              <img
+                src={
+                  compacto
+                    ? "/marca/pactum-horizontal-reverse.svg"
+                    : "/marca/pactum-horizontal-color.svg"
+                }
+                width="169"
+                height="40"
+                alt={textos.cabecalho.marca}
+              />
             </Link>
-          ))}
-        </nav>
-        <div className="cabecalho-acoes">
-          <SeletorIdioma />
-          <Botao className="cabecalho-cta" href={textos.cabecalho.cta.href} onClick={fechar}>
-            {textos.cabecalho.cta.rotulo}
-            <span aria-hidden="true">↗</span>
-          </Botao>
-          <button
-            ref={botaoMenu}
-            type="button"
-            className="botao-menu"
-            aria-label={preparacao.navegacao}
-            aria-expanded={menuAberto}
-            aria-controls={menuAberto ? "menu-mobile" : undefined}
-            onClick={() => setMenuAberto(!menuAberto)}
-          >
-            <span aria-hidden="true" />
-            <span aria-hidden="true" />
-          </button>
-        </div>
-      </div>
-      <PainelMenu aberto={menuAberto}>
-        <nav aria-label={preparacao.navegacao}>
-          {textos.cabecalho.menu.map((link) => (
-            <Link key={link.href} to={destino(link.href)} onClick={fechar}>
-              {link.rotulo}
+          </div>
+          <nav className="navegacao-desktop" aria-label={preparacao.navegacao}>
+            {textos.cabecalho.menu.map((link) => (
+              <Link key={link.href} to={destino(link.href)} onClick={fechar}>
+                {link.rotulo}
+              </Link>
+            ))}
+          </nav>
+          <div className="cabecalho-acoes">
+            <SeletorIdioma />
+            <Botao className="cabecalho-cta" href={textos.cabecalho.cta.href} onClick={fechar}>
+              {textos.cabecalho.cta.rotulo}
               <span aria-hidden="true">↗</span>
-            </Link>
-          ))}
-          <Botao href={textos.cabecalho.cta.href} onClick={fechar}>
-            {textos.cabecalho.cta.rotulo}
-          </Botao>
-        </nav>
-      </PainelMenu>
-    </header>
+            </Botao>
+            <button
+              ref={botaoMenu}
+              type="button"
+              className="botao-menu"
+              aria-label={preparacao.navegacao}
+              aria-expanded={menuAberto}
+              aria-controls={menuAberto ? "menu-mobile" : undefined}
+              onClick={() => setMenuAberto(!menuAberto)}
+            >
+              <span aria-hidden="true" />
+              <span aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+        <PainelMenu aberto={menuAberto}>
+          <nav aria-label={preparacao.navegacao}>
+            {textos.cabecalho.menu.map((link) => (
+              <Link key={link.href} to={destino(link.href)} onClick={fechar}>
+                {link.rotulo}
+                <span aria-hidden="true">↗</span>
+              </Link>
+            ))}
+            <Botao href={textos.cabecalho.cta.href} onClick={fechar}>
+              {textos.cabecalho.cta.rotulo}
+            </Botao>
+          </nav>
+        </PainelMenu>
+      </header>
+    </div>
   );
 }

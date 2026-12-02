@@ -67,8 +67,11 @@ Quatro cartões para os passos; três para os papéis. Comparação de custo em 
 colunas, empilhadas no celular, com ressalvas sempre visíveis.
 Faixa de ficção em todas as rotas, sem botão de fechar. Menu só ganha âncoras
 quando as seções existirem. Laura pertence à jornada da demo, não à decoração.
-O hero pode usar apenas cartões com dados de textos.hero.cartoes ou captura real
-da demo; não inventar funcionalidades nem provas sociais.
+Por pedido de Lucas, o hero agora usa uma cena vetorial isométrica conceitual de
+um mini-datacenter, água, comunidade e acordo. Os dados W1/F1/T1 permanecem em
+uma faixa abaixo da cena. A ilustração não representa uma tela do produto nem
+uma medição em tempo real. Não inventar funcionalidades ou provas sociais.
+Problema, Como funciona e Para quem usam cenas conectadas na mesma linguagem.
 
 ## 8. Movimento
 
@@ -82,29 +85,35 @@ da demo; não inventar funcionalidades nem provas sociais.
 | BrilhoFundo  | Seção escura      | translateX discreto        | Ciclo 16 s  | easeInOut     | [inferido] |
 
 Aplicar motion-system. Durações são parâmetros propostos, não medições dos vídeos.
-No máximo um efeito contínuo por viewport. Redução de movimento desliga entradas,
-oscilação e paralaxe e exibe o estado final. Sem scroll-jacking. Foco imediato.
+No máximo uma composição em loop por viewport, selecionada pela proximidade ao
+centro. As demais ficam estáticas. O relógio de cada cena para fora de vista.
+O controle de pausa fica no fluxo abaixo da cena ativa e vale para todos os loops.
+Cenas seguem ciclos de 14 segundos, animando somente transform e opacity.
+Redução de movimento mantém as ilustrações completas e estáticas; a preferência
+é reativa durante a visita. Sem scroll-jacking. Foco imediato.
+Oito conectores em Motion ligam as seções: um pequeno elemento percorre o traçado
+conforme a rolagem. São decorativos, sem interceptar cliques ou alterar a rolagem.
 
 ## 9. Plano por seção da Pactum
 
-| Seção             | Referência / tom    | Composição                                                    | Movimento / celular                                        |
-| ----------------- | ------------------- | ------------------------------------------------------------- | ---------------------------------------------------------- |
-| Faixa + cabeçalho | 01 / escuro + claro | Ficção, logo oficial, navegação e CTA da copy                 | Sem entrada; reorganizar navegação sem esconder destinos   |
-| Hero              | 02 + 03 / escuro    | Texto à esquerda, cartões W1/F1/T1 à direita                  | Revelar; um cartão pode flutuar; texto primeiro no celular |
-| Problema          | 03 / claro          | Quatro peças 2×2 e fecho abaixo                               | Escalonar; coluna única no celular                         |
-| Como funciona     | 03 / claro          | Quatro passos 01–04 e links de eventos                        | Escalonar; lista vertical no celular                       |
-| Limites           | 02 / escuro         | Lead e quatro limites com separadores                         | Revelar; lista vertical                                    |
-| Para quem         | 03 / claro          | Três cartões com papel, título e explicação                   | Escalonar; empilhar                                        |
-| Preço             | 03 / claro          | Valor, implantação, comparação, ressalvas; mercado secundário | Sem contador na primeira versão; empilhar comparação       |
-| Por que 2035      | 02 / escuro         | Três mudanças com distinção de fato/projeção/hipótese         | Revelar; ordem linear                                      |
-| Notícia           | 01 / claro          | Data, título editorial, linha e link                          | Revelar; largura de leitura restrita                       |
-| Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                              | Sem loop; alvo de 44 px                                    |
-| Rodapé            | 03 / claro          | Assinatura, links, nota sintética                             | Sem animação; links em linhas no celular                   |
+| Seção             | Referência / tom    | Composição                                                    | Movimento / celular                                         |
+| ----------------- | ------------------- | ------------------------------------------------------------- | ----------------------------------------------------------- |
+| Faixa + cabeçalho | 01 / escuro + claro | Ficção, logo oficial, navegação e CTA da copy                 | Sem entrada; reorganizar navegação sem esconder destinos    |
+| Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e faixa de dados W1/F1/T1    | Revelar e loop vetorial pausável; texto primeiro no celular |
+| Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho              | Escalonar; coluna única no celular                          |
+| Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links        | Escalonar; lista vertical no celular                        |
+| Limites           | 02 / escuro         | Lead e quatro limites com separadores                         | Revelar; lista vertical                                     |
+| Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                 | Escalonar; empilhar                                         |
+| Preço             | 03 / claro          | Valor, implantação, comparação, ressalvas; mercado secundário | Sem contador na primeira versão; empilhar comparação        |
+| Por que 2035      | 02 / escuro         | Três mudanças com distinção de fato/projeção/hipótese         | Revelar; ordem linear                                       |
+| Notícia           | 01 / claro          | Data, título editorial, linha e link                          | Revelar; largura de leitura restrita                        |
+| Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                              | Sem loop; alvo de 44 px                                     |
+| Rodapé            | 03 / claro          | Assinatura, links, nota sintética                             | Sem animação; links em linhas no celular                    |
 
 ## 10. Decisões para Lucas
 
-1. Revisar alternância claro/escuro e hero dividido antes da construção das seções.
-2. Manter cartões do cenário até receber a demo; depois selecionar captura real.
+1. Revisar o refinamento com cenas vetoriais e a alternância entre as seções.
+2. A ilustração conceitual do campus foi solicitada por Lucas; a integração da demo continua independente.
 3. Revisar a copy comercial existente, ainda rascunho; não foi reescrita nesta preparação.
 4. Disponibilizar demo e materiais editoriais para integração posterior.
 5. Confirmar fontes das afirmações de 2026 e vídeo de processo antes da publicação.

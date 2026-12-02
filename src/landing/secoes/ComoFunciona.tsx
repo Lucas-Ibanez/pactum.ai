@@ -1,4 +1,5 @@
 import { Container, Escalonar, Revelar, Secao } from "@/landing/ui";
+import { CenaProcesso } from "@/landing/animacoes";
 import { textos } from "@/textos/landing.pt-BR";
 
 export default function ComoFunciona() {
@@ -19,17 +20,14 @@ export default function ComoFunciona() {
           <h2 id="como-funciona-titulo">{t.titulo}</h2>
         </Revelar>
 
+        <CenaProcesso />
+
         <Escalonar className="passos-grid">
           {t.passos.map((passo) => (
             <article className="passo-cartao" data-passo={passo.n} key={passo.n}>
               <span className="passo-numero" aria-hidden="true">
                 {passo.n}
               </span>
-              <div className="passo-diagrama" aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </div>
               <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
               <p>{passo.texto}</p>
               <a

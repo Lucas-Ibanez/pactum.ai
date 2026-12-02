@@ -3,6 +3,7 @@
 @import "../../design/branding/tokens/pactum.tokens.css";
 @import "../../design/branding/styles/tailwind-v4.theme.css";
 @import "./landing.css";
+@import "./cenas.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

@@ -1,4 +1,5 @@
 import { Container, Escalonar, Revelar, Secao } from "@/landing/ui";
+import { CenaEvidencias } from "@/landing/animacoes";
 import { textos } from "@/textos/landing.pt-BR";
 
 export default function Problema() {
@@ -20,6 +21,7 @@ export default function Problema() {
             </span>
             <h2 id="problema-titulo">{t.titulo}</h2>
             <p className="lead">{t.lead}</p>
+            <CenaEvidencias />
           </Revelar>
 
           <Escalonar className="pecas-grid">

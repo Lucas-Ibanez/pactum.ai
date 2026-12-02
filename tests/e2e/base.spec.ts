@@ -25,26 +25,23 @@ test("rotas diretas, recursos locais e acessibilidade da base", async ({ page, b
       await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
     ).toBe(true);
     if (rota === "/") {
-      for (const secao of await page.locator("[data-secao]").all()) {
-        await secao.scrollIntoViewIfNeeded();
-        await page.waitForTimeout(800);
-      }
-      const invisiveis = await page
-        .locator("[data-revelar]")
-        .evaluateAll(
-          (items) => items.filter((item) => getComputedStyle(item).opacity !== "1").length,
-        );
-      expect(invisiveis).toBe(0);
-      const medidoresVazios = await page
-        .locator("[data-medidor-preenchimento]")
-        .evaluateAll(
-          (items) =>
-            items.filter(
-              (item) =>
-                item.getBoundingClientRect().width < (item as HTMLElement).offsetWidth * 0.99,
-            ).length,
-        );
-      expect(medidoresVazios).toBe(0);
+      await expect(page.locator("[data-revelar]").first()).toHaveCSS("opacity", "1");
+      // Percorre também o miolo das seções maiores que a viewport.
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += innerHeight * 0.6) {
+          window.scrollTo(0, y);
+          await new Promise((resolve) => setTimeout(resolve, 120));
+        }
+      });
+      await expect
+        .poll(() =>
+          page
+            .locator("[data-revelar]")
+            .evaluateAll(
+              (items) => items.filter((item) => getComputedStyle(item).opacity !== "1").length,
+            ),
+        )
+        .toBe(0);
       await page.evaluate(() => window.scrollTo(0, 0));
     }
     const resultado = await new AxeBuilder({ page }).analyze();

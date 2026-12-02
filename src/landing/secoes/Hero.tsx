@@ -1,25 +1,16 @@
 import { textos } from "@/textos/landing.pt-BR";
-import {
-  Botao,
-  Container,
-  Flutuar,
-  Medidor,
-  MolduraProduto,
-  Paralaxe,
-  Revelar,
-  Secao,
-} from "@/landing/ui";
+import { Botao, Container, Revelar, Secao } from "@/landing/ui";
+import { CenaCampus } from "@/landing/animacoes";
 
 export default function Hero() {
   const t = textos.hero;
-  const [agua, aporte, transferencia] = t.cartoes;
   return (
     <Secao
       id="inicio"
       data-secao="inicio"
       aria-labelledby="hero-titulo"
       tom="escuro"
-      className="hero"
+      className="hero hero-ecossistema"
     >
       <div className="hero-atmosfera" aria-hidden="true" />
       <Container className="hero-layout">
@@ -49,81 +40,35 @@ export default function Hero() {
           </Revelar>
         </div>
         <Revelar delay={0.15} className="hero-visual">
-          <Paralaxe>
-            <MolduraProduto className="caso-moldura">
-              <figcaption className="caso-legenda">
-                <img src="/marca/pactum-symbol-color.svg" alt="" width="24" height="24" />
-                <span>{t.rotuloCaso}</span>
-                <span className="caso-pontos" aria-hidden="true">
-                  •••
-                </span>
-              </figcaption>
-              <div className="caso-corpo">
-                <article className="evidencia-agua">
-                  <div className="evidencia-topo">
-                    <span className="codigo">{agua.id}</span>
-                    <span className="estado estado-alerta">
-                      <span aria-hidden="true">△</span>
-                      {agua.estado}
-                    </span>
-                  </div>
-                  <h2>{agua.titulo}</h2>
-                  <p className="evidencia-valor">{agua.valor}</p>
-                  <div className="agua-visual" aria-hidden="true">
-                    <Medidor className="agua-nivel" />
-                    <div className="agua-limite" />
-                    <div className="agua-grade" />
-                  </div>
-                  <p className="evidencia-detalhe">{agua.detalhe}</p>
-                </article>
-                <div className="evidencias-secundarias">
-                  <Flutuar>
-                    <article className="evidencia-aporte">
-                      <div className="evidencia-topo">
-                        <span className="codigo">{aporte.id}</span>
-                        <span className="estado estado-alerta">
-                          <span aria-hidden="true">◷</span>
-                          {aporte.estado}
-                        </span>
-                      </div>
-                      <h2>{aporte.titulo}</h2>
-                      <p className="evidencia-valor">{aporte.valor}</p>
-                      <div className="aporte-medidor" aria-hidden="true">
-                        <Medidor className="aporte-nivel" />
-                      </div>
-                      <p className="evidencia-detalhe">{aporte.detalhe}</p>
-                    </article>
-                  </Flutuar>
-                  <article className="evidencia-transferencia">
-                    <div className="evidencia-topo">
-                      <span className="codigo">{transferencia.id}</span>
-                      <span className="estado estado-neutro">
-                        <span aria-hidden="true">◷</span>
-                        {transferencia.estado}
-                      </span>
-                    </div>
-                    <h2>{transferencia.titulo}</h2>
-                    <p className="transferencia-valor">
-                      {transferencia.valor}
-                      <span aria-hidden="true">↗</span>
-                    </p>
-                    <p className="evidencia-detalhe">{transferencia.detalhe}</p>
-                  </article>
-                </div>
-              </div>
-            </MolduraProduto>
-          </Paralaxe>
+          <figure className="campus-figura">
+            <CenaCampus />
+            <figcaption>
+              <span className="campus-legenda-linha" aria-hidden="true" />
+              {t.rotuloCaso}
+            </figcaption>
+          </figure>
         </Revelar>
       </Container>
       <Container>
-        <div className="hero-base" aria-hidden="true">
-          <span>W1</span>
-          <i />
-          <span>F1</span>
-          <i />
-          <span>T1</span>
-          <div className="hero-base-linha" />
-          <span>2035</span>
+        <div className="hero-evidencias">
+          {t.cartoes.map((cartao) => (
+            <article className="hero-evidencia" key={cartao.id}>
+              <div className="hero-evidencia-topo">
+                <span className="codigo">{cartao.id}</span>
+                <h2>{cartao.titulo}</h2>
+              </div>
+              <div className="hero-evidencia-valor">
+                <p>{cartao.valor}</p>
+                <span
+                  className={`estado ${cartao.id === "T1" ? "estado-neutro" : "estado-alerta"}`}
+                >
+                  <span aria-hidden="true">{cartao.id === "W1" ? "△" : "◷"}</span>
+                  {cartao.estado}
+                </span>
+              </div>
+              <p className="hero-evidencia-detalhe">{cartao.detalhe}</p>
+            </article>
+          ))}
         </div>
       </Container>
     </Secao>

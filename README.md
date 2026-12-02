@@ -5,7 +5,9 @@ Compass 2026 de Lucas Ibanez. Apresenta o acompanhamento de acordos entre campi
 de data center e comunidades e conduz ao caso demonstrativo Campus Horizonte.
 
 A primeira versão da landing está implementada com nove seções, navegação
-responsiva e animações Motion.
+responsiva e animações Motion. A hero tem um mini-datacenter vetorial animado;
+cenas de evidências, processo e comunidade estendem a mesma linguagem pelas seções.
+Os loops podem ser pausados e respeitam redução de movimento.
 O motor da demo não foi incluído no material recebido.
 
 ## Executar
@@ -68,6 +70,7 @@ public/marca/           SVGs oficiais utilizados pela aplicação
 src/app/                rotas e estrutura compartilhada
 src/landing/ui/         primitivos de estrutura e movimento
 src/landing/secoes/     as nove seções da landing
+src/landing/animacoes/  cenas vetoriais, coordenação dos loops e conexões
 src/styles/             Tailwind, fontes e tokens locais
 src/textos/             copy comercial e mensagens de preparação separadas
 tests/                  testes de rotas e navegador

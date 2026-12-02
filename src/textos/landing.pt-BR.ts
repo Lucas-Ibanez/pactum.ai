@@ -3,6 +3,33 @@
 // Números: cenário fictício, US$ constantes de 2026 (roteiro consolidado v2, §11 e §18).
 
 export const textos = {
+  animacoes: {
+    pausar: "Pausar animações",
+    retomar: "Retomar animações",
+    campus: {
+      titulo: "Um campus conectado ao seu entorno",
+      descricao:
+        "Ilustração conceitual de um datacenter ligado à água, à comunidade e aos documentos do acordo. Os percursos animados representam essas conexões, não medições em tempo real.",
+      agua: "Água",
+      comunidade: "Comunidade",
+      acordo: "Acordo",
+    },
+    evidencias: {
+      titulo: "As peças se encontram",
+      descricao:
+        "Quatro documentos de origens distintas se conectam em uma trilha de evidência compartilhada.",
+    },
+    processo: {
+      titulo: "Um percurso contínuo, da cláusula à ação",
+      descricao:
+        "Uma evidência percorre os quatro passos: especificar, acompanhar, encaminhar e preservar.",
+    },
+    comunidade: {
+      titulo: "Três lados, um mesmo acordo",
+      descricao:
+        "O campus, o responsável pelos compromissos e os representantes da comunidade se conectam ao mesmo registro. A animação representa a circulação de informação, sem indicar aprovação ou cumprimento.",
+    },
+  },
   faixa: {
     aviso: "Empresa fictícia · Case Norte Compass 2026 · Lucas Ibanez",
     link: { rotulo: "Bastidores do case", href: "/bastidores" },

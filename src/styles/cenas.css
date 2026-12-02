@@ -1,0 +1,540 @@
+/* Cenas vetoriais: a mesma linguagem de conexão do campus aos acordos. */
+.cena-animada {
+  position: relative;
+  width: 100%;
+  contain: layout;
+}
+.cena-animada > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.cena-animada svg {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cena-chao {
+  fill: var(--p-surface-subtle);
+}
+.cena-sombra {
+  fill: var(--p-brand-graphite);
+  opacity: 0.12;
+}
+.cena-grade {
+  fill: none;
+  stroke: var(--p-accent);
+  stroke-width: 1;
+  opacity: 0.17;
+}
+.iso-caixa {
+  stroke: var(--p-primary);
+  stroke-width: 0.8;
+}
+.iso-teto {
+  fill: var(--p-canvas);
+}
+.iso-frente {
+  fill: var(--p-surface);
+}
+.iso-lado {
+  fill: var(--p-border);
+}
+.iso-campus .iso-teto {
+  fill: var(--p-accent);
+}
+.iso-campus .iso-frente {
+  fill: var(--p-primary);
+}
+.iso-campus .iso-lado {
+  fill: var(--p-primary-hover);
+}
+.iso-plataforma {
+  stroke: var(--p-accent);
+  stroke-width: 0.8;
+}
+.iso-plataforma .iso-teto {
+  fill: var(--p-surface-subtle);
+}
+.iso-plataforma .iso-frente {
+  fill: var(--p-border);
+}
+.iso-plataforma .iso-lado {
+  fill: var(--p-control-border);
+}
+.iso-equipamento .iso-teto {
+  fill: var(--p-surface);
+}
+.iso-equipamento .iso-frente {
+  fill: var(--p-border);
+}
+.iso-equipamento .iso-lado {
+  fill: var(--p-accent);
+}
+.iso-secundaria .iso-teto {
+  fill: var(--p-accent);
+}
+.iso-secundaria .iso-frente {
+  fill: var(--p-primary);
+}
+.iso-secundaria .iso-lado {
+  fill: var(--p-primary-hover);
+}
+.cena-rota,
+.cena-rota-externa {
+  fill: none;
+  stroke: var(--p-control-border);
+  stroke-width: 1.5;
+}
+.cena-rota-externa {
+  stroke-dasharray: 3 7;
+  opacity: 0.4;
+}
+.cena-pacote {
+  fill: var(--p-primary);
+}
+.cena-pacote-halo {
+  fill: var(--p-accent);
+  opacity: 0.25;
+}
+.cena-papel {
+  fill: var(--p-surface);
+  stroke: var(--p-primary);
+  stroke-width: 1.3;
+}
+.cena-papel-fundo {
+  fill: var(--p-accent);
+  stroke: var(--p-primary);
+  stroke-width: 1;
+}
+.cena-tinta {
+  fill: none;
+  stroke: var(--p-primary);
+  stroke-width: 1.8;
+}
+.cena-ventoinha-base {
+  fill: var(--p-canvas);
+  stroke: var(--p-primary);
+  stroke-width: 1;
+}
+.cena-ventoinha-pa {
+  fill: var(--p-primary);
+}
+.cena-ventoinha-eixo {
+  fill: var(--p-brand-graphite);
+}
+.cena-rack {
+  fill: var(--p-brand-graphite);
+  stroke: var(--p-accent);
+  stroke-width: 0.7;
+}
+.cena-rack-linha {
+  fill: none;
+  stroke: var(--p-accent);
+  stroke-width: 1;
+  opacity: 0.65;
+}
+.cena-led {
+  fill: var(--p-accent);
+}
+.cena-vidro {
+  fill: var(--p-brand-graphite);
+  stroke: var(--p-accent);
+  stroke-width: 1;
+}
+.cena-vidro-linha {
+  stroke: var(--p-accent);
+  stroke-width: 1;
+}
+.cena-faixa-predio {
+  fill: none;
+  stroke: var(--p-accent);
+  stroke-width: 1;
+}
+.cena-cabo-teto {
+  fill: none;
+  stroke: var(--p-primary);
+  stroke-width: 1;
+}
+.cena-reservatorio {
+  fill: var(--p-border);
+  stroke: var(--p-primary);
+  stroke-width: 1;
+}
+.cena-agua-topo {
+  fill: var(--p-surface);
+  stroke: var(--p-primary);
+  stroke-width: 1;
+}
+.cena-agua {
+  fill: var(--p-accent);
+}
+.cena-agua-linha {
+  fill: none;
+  stroke: var(--p-control-border);
+  stroke-width: 1;
+}
+.cena-arvore {
+  fill: var(--p-accent);
+  stroke: var(--p-primary);
+  stroke-width: 1;
+}
+.cena-tronco {
+  fill: none;
+  stroke: var(--p-control-border);
+  stroke-width: 2;
+}
+.cena-comunidade-linha {
+  fill: none;
+  stroke: var(--p-primary);
+  stroke-width: 1.5;
+}
+.cena-rotulo {
+  font-family: var(--p-font-sans);
+  font-size: 18px;
+  font-weight: 400;
+  fill: var(--p-text-muted);
+  letter-spacing: 0;
+}
+.cena-no {
+  fill: var(--p-surface);
+  stroke: var(--p-primary);
+  stroke-width: 1.3;
+}
+.cena-no-externo {
+  fill: var(--p-selection);
+  stroke: var(--p-border);
+  stroke-width: 1;
+}
+.cena-colunas {
+  fill: none;
+  stroke: var(--p-primary);
+  stroke-width: 5;
+}
+.hero-ecossistema {
+  padding-top: 72px;
+}
+.hero-ecossistema .hero-layout {
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 24px;
+}
+.campus-figura {
+  margin: 0;
+  position: relative;
+}
+.cena-campus {
+  margin-inline: -32px;
+  width: calc(100% + 64px);
+}
+.cena-campus .cena-chao {
+  fill: var(--p-accent);
+  opacity: 0.035;
+}
+.cena-campus .cena-rota {
+  stroke: var(--p-accent);
+}
+.cena-campus .cena-rota-externa {
+  stroke: var(--p-accent);
+}
+.cena-campus .cena-pacote {
+  fill: var(--p-accent);
+}
+.cena-campus .cena-rotulo {
+  fill: var(--p-border);
+  font-size: 18px;
+}
+.campus-figura figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--p-accent);
+  font-size: 12px;
+  line-height: 18px;
+  margin-top: 4px;
+  text-align: center;
+}
+.campus-legenda-linha {
+  width: 24px;
+  height: 1px;
+  background: var(--p-accent);
+  flex: 0 0 auto;
+}
+.hero-evidencias {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 32px;
+  border-top: 1px solid rgb(184 166 255 / 0.18);
+  margin-top: 64px;
+  margin-bottom: 8px;
+}
+.hero-evidencia {
+  min-width: 0;
+}
+.hero-evidencia + .hero-evidencia {
+  border-left: 1px solid rgb(184 166 255 / 0.18);
+  padding-left: 24px;
+}
+.hero-evidencia-topo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.hero-evidencia-topo .codigo {
+  color: var(--p-accent);
+}
+.hero-evidencia-topo h2 {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--p-border);
+}
+.hero-evidencia-valor {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-evidencia-valor > p {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+.hero-evidencia-detalhe {
+  color: var(--p-accent);
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 18px;
+}
+.cena-evidencias {
+  max-width: 440px;
+  margin-top: 24px;
+}
+.cena-processo {
+  margin: -12px 0 36px;
+  border: 1px solid var(--p-border);
+  border-radius: 16px;
+  background: var(--p-surface);
+  padding: 0 32px;
+}
+.passo-cartao {
+  min-height: 240px;
+}
+.cena-processo .cena-rota {
+  stroke-dasharray: 3 6;
+}
+.cena-comunidade {
+  max-width: 700px;
+  margin: -24px auto 32px;
+}
+.papeis-grid .papel-cartao {
+  padding-top: 32px;
+}
+.conexao-secoes {
+  position: relative;
+  z-index: 2;
+  width: 96px;
+  height: 88px;
+  margin: -44px auto;
+  pointer-events: none;
+}
+.conexao-secoes svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.conexao-trilho {
+  stroke: var(--p-control-border);
+  stroke-width: 1;
+  opacity: 0.45;
+}
+.conexao-pacote {
+  fill: var(--p-accent);
+  stroke: var(--p-primary);
+  stroke-width: 0.75;
+}
+.cena-comandos {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 44px;
+  margin-top: 4px;
+}
+.hero-ecossistema .controle-cenas {
+  background: transparent;
+  color: var(--p-accent);
+  border-color: rgb(184 166 255 / 0.3);
+}
+.hero-ecossistema .controle-cenas:focus-visible {
+  outline-color: var(--p-accent);
+}
+.controle-cenas {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 16px;
+  background: var(--p-surface);
+  color: var(--p-text);
+  font: 500 12px/20px var(--p-font-sans);
+  border: 1px solid var(--p-border);
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: none;
+}
+.controle-cenas:hover {
+  background: var(--p-surface-subtle);
+}
+.hero-ecossistema .controle-cenas:hover {
+  background: var(--p-primary-hover);
+  color: white;
+}
+.controle-cenas[aria-pressed="true"] {
+  border-color: var(--p-primary);
+}
+
+@media (max-width: 1279px) {
+  .hero-ecossistema .hero-layout {
+    gap: 24px;
+  }
+  .hero-evidencia-valor > p {
+    font-size: 22px;
+  }
+  .hero-evidencia-topo {
+    align-items: flex-start;
+  }
+  .cena-campus {
+    width: calc(100% + 48px);
+    margin-inline: -24px;
+  }
+}
+@media (max-width: 1023px) {
+  .hero-ecossistema .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .hero-ecossistema .hero-visual {
+    max-width: 580px;
+  }
+  .cena-campus {
+    width: 100%;
+    margin-inline: 0;
+  }
+  .hero-evidencias {
+    gap: 16px;
+    margin-top: 48px;
+  }
+  .hero-evidencia + .hero-evidencia {
+    padding-left: 16px;
+  }
+  .hero-evidencia-topo {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .hero-evidencia-valor {
+    gap: 8px;
+  }
+  .cena-evidencias {
+    max-width: 400px;
+    margin-inline: auto;
+  }
+  .cena-processo {
+    padding-inline: 16px;
+  }
+  .cena-comunidade {
+    max-width: 580px;
+  }
+}
+@media (max-width: 767px) {
+  .hero-ecossistema {
+    padding-top: 48px;
+  }
+  .hero-ecossistema .hero-layout {
+    gap: 16px;
+  }
+  .campus-figura figcaption {
+    font-size: 11px;
+    line-height: 18px;
+    max-width: 32ch;
+    margin: 0 auto;
+    gap: 8px;
+  }
+  .campus-legenda-linha {
+    width: 16px;
+  }
+  .cena-campus {
+    width: calc(100% + 24px);
+    margin-inline: -12px;
+  }
+  .cena-campus .cena-rotulo {
+    font-size: 23px;
+  }
+  .hero-evidencias {
+    grid-template-columns: 1fr;
+    margin-top: 32px;
+    padding-top: 24px;
+    gap: 20px;
+  }
+  .hero-evidencia + .hero-evidencia {
+    border-left: 0;
+    padding-left: 0;
+    padding-top: 20px;
+    border-top: 1px solid rgb(184 166 255 / 0.15);
+  }
+  .hero-evidencia-topo {
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .hero-evidencia-valor {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .hero-evidencia-valor > p {
+    font-size: 23px;
+  }
+  .hero-evidencia-topo h2 {
+    font-size: 13px;
+  }
+  .hero-evidencia-detalhe {
+    margin-top: 8px;
+  }
+  .cena-evidencias {
+    margin: 16px auto 0;
+  }
+  .cena-processo {
+    margin: -8px 0 32px;
+    padding: 16px 0;
+  }
+  .cena-processo .cena-rotulo {
+    font-size: 23px;
+  }
+  .passo-cartao {
+    display: flex;
+  }
+  .passo-numero {
+    margin-bottom: 12px;
+  }
+  .cena-comunidade {
+    margin: -16px auto 24px;
+  }
+  .conexao-secoes {
+    width: 80px;
+    height: 72px;
+    margin-block: -36px;
+  }
+  .controle-cenas {
+    min-height: 44px;
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}

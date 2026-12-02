@@ -13,7 +13,7 @@ function assinarReducao(atualizar: () => void) {
 
 // A versão instalada do hook do Motion lê a preferência apenas na montagem.
 // Esta assinatura também reage a mudanças do sistema durante a visita.
-function useMovimentoReduzido() {
+export function useMovimentoReduzido() {
   return useSyncExternalStore(assinarReducao, lerReducao, reducaoServidor);
 }
 

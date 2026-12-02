@@ -15,6 +15,12 @@
 - `src/textos/preparacao.pt-BR.ts` — mensagens da preparação, acessibilidade e rotas reservadas. Não usar para contornar a fonte de copy comercial.
 - `design/DNA.md` — direção de trabalho implementada mediante autorização de Lucas para construir. A revisão visual final continua pendente.
 
+**Cenas animadas:** autorizadas por Lucas como ilustrações conceituais, sem simular
+interfaces ou medições reais. SVG + Motion em `src/landing/animacoes/`, com
+`SistemaCenas` limitando a execução a uma cena por viewport. Preservar controle
+de pausa no fluxo, suspensão fora da tela e redução de movimento. Descrições
+acessíveis e controles vêm de `textos.animacoes`.
+
 **Stack:** Node 24, npm 11, React, TypeScript estrito, Vite, Tailwind CSS 4, React Router e Motion. Versões exatas em package.json e lockfile; instalar com npm ci. Fontes locais. Nenhuma API, segredo ou serviço externo obrigatório.
 
 **Base técnica:** `npm run check` e `npm run test:e2e`. Playwright abre o preview do build. Estado e pendências em README.md e docs/PREPARACAO.md.

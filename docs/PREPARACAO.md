@@ -53,16 +53,24 @@ Os testes E2E exercitam as larguras 390, 768, 1280 e 1440. Cobrem navegação po
 âncoras, menu móvel, Escape, parâmetros de eventos, recursos locais, overflow,
 axe e visibilidade dos conteúdos após as entradas ao rolar. Há verificações com
 redução de movimento em todas as larguras para os primitivos usados. As capturas
-padrão cobrem 1440/390 com e sem redução de movimento.
+padrão cobrem 1440/390 com e sem redução de movimento. Os testes também verificam
+que os loops executam, pausam, retomam e param fora de vista, sem duas cenas
+simultâneas em execução.
 
 ## Primeira versão visual
 
 Nove seções: Hero, Problema, ComoFunciona, Limites, ParaQuem, Preco, PorQue2035,
 Noticia e Fechamento. Paleta e fontes oficiais preservadas. Visual de cenário
 em HTML/CSS com os dados existentes, sem telas falsas ou imagens externas.
-Entradas e barras com Motion, paralaxe limitada ao hero e um cartão flutuante,
-pausado fora da viewport. Efeitos desligam com redução de movimento.
-A copy comercial não foi alterada. Nenhuma imagem gerada foi necessária.
+Entradas com Motion e quatro cenas vetoriais animadas: campus isométrico,
+convergência de documentos, percurso de evidência e participantes do acordo.
+Um coordenador executa apenas a cena mais próxima do centro da viewport; as
+outras ficam estáticas. Pausa/retomada global em um controle no fluxo de cada
+cena, sem sobreposição de texto. Oito traçados animados pela rolagem conectam as
+seções. Redução de movimento, inclusive alterada durante a visita, mantém as
+cenas estáticas. Nenhuma mídia GIF/vídeo ou biblioteca nova foi adicionada.
+A copy comercial foi preservada; descrições acessíveis das cenas e rótulos de pausa
+foram acrescentados em textos.animacoes. As ilustrações são SVGs nativos do projeto.
 
 ## Integração futura da demo
 

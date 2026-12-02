@@ -12,13 +12,6 @@ test("as nove seções são legíveis de imediato com redução de movimento", a
         .evaluateAll((items) => items.every((item) => getComputedStyle(item).opacity === "1")),
     )
     .toBe(true);
-  for (const seletor of ["[data-flutuar]", "[data-paralaxe]", "[data-medidor]"]) {
-    for (const elemento of await page.locator(seletor).all()) {
-      const antes = await elemento.evaluate((el) => getComputedStyle(el).transform);
-      await page.waitForTimeout(100);
-      expect(await elemento.evaluate((el) => getComputedStyle(el).transform)).toBe(antes);
-    }
-  }
   const quebradas = await page
     .locator('a[href^="#"], a[href^="/#"]')
     .evaluateAll((links) =>

@@ -1,1 +1,90 @@
-# pactum.ai
+# Pactum · landing page
+
+Página pública de uma empresa fictícia ambientada em 2035, parte do Case Norte
+Compass 2026 de Lucas Ibanez. Apresenta o acompanhamento de acordos entre campi
+de data center e comunidades e conduz ao caso demonstrativo Campus Horizonte.
+
+A primeira versão da landing está implementada com nove seções, navegação
+responsiva e animações Motion.
+O motor da demo não foi incluído no material recebido.
+
+## Executar
+
+Requisitos: Node.js 24 e npm 11. Não é necessário configurar `.env` ou credenciais.
+
+```sh
+npm ci
+npx playwright install chromium
+npm run dev
+```
+
+Abrir o endereço indicado pelo Vite, normalmente `http://127.0.0.1:5173`.
+
+## Tecnologias
+
+| Tecnologia                      | Papel                                               |
+| ------------------------------- | --------------------------------------------------- |
+| React + TypeScript estrito      | Componentes e contratos de UI                       |
+| Vite                            | Desenvolvimento e build estático                    |
+| Tailwind CSS 4 + CSS da marca   | Tokens, layout e responsividade                     |
+| React Router                    | Rotas e integração futura da demo                   |
+| Motion 14.14.0 (`motion/react`) | Primitivos de movimento com redução respeitada      |
+| Vitest + Testing Library        | Verificação de rotas e comportamento                |
+| Playwright + axe                | Navegação real, recursos, acessibilidade e capturas |
+| Oxlint + Prettier               | Lint e formatação                                   |
+
+Todas as versões estão fixadas em `package.json` e `package-lock.json`.
+As fontes IBM Plex são locais. Sem backend, banco, analytics ou CMS necessários
+para esta fase. Configuração baseada nas integrações oficiais de
+[Vite](https://vite.dev/guide/),
+[Tailwind com Vite](https://tailwindcss.com/docs/installation/using-vite) e
+[React Router](https://reactrouter.com/start/declarative/installation).
+
+## Comandos
+
+| Comando                                     | Resultado                                                                         |
+| ------------------------------------------- | --------------------------------------------------------------------------------- |
+| `npm run dev`                               | Servidor local com atualização automática                                         |
+| `npm run check`                             | Tipos, lint, testes unitários e build                                             |
+| `npm run test:e2e`                          | Testa o build nas larguras 390, 768, 1280 e 1440; redução de movimento no celular |
+| `npm run test:watch`                        | Testes unitários durante o desenvolvimento                                        |
+| `npm run preview`                           | Serve `dist/` em `http://127.0.0.1:4173`                                          |
+| `npm run capture -- http://127.0.0.1:4173/` | Capturas 1440/390, com e sem redução de movimento                                 |
+| `npm run format`                            | Formata arquivos textuais, preservando os assets originais                        |
+
+Antes dos testes E2E, executar `npm run build`. O Playwright inicia o preview.
+Para capturas, manter `npm run preview` ativo em outro terminal.
+A CI repete as verificações em Linux, mas ainda não foi executada remotamente.
+
+## Estrutura
+
+```text
+.agents/skills/          regras da marca, seções, movimento e revisão
+.codex/                 configuração e quatro papéis de agentes
+.github/workflows/      verificações automáticas
+design/                 DNA proposto, marca, personagem e referências
+docs/                   estado técnico e materiais ainda necessários
+public/marca/           SVGs oficiais utilizados pela aplicação
+src/app/                rotas e estrutura compartilhada
+src/landing/ui/         primitivos de estrutura e movimento
+src/landing/secoes/     as nove seções da landing
+src/styles/             Tailwind, fontes e tokens locais
+src/textos/             copy comercial e mensagens de preparação separadas
+tests/                  testes de rotas e navegador
+```
+
+Rotas: `/`, `/demo` (aceita `?evento=E06`), `/2035`, `/bastidores` e fallback
+de página não encontrada. A demo, a notícia e os bastidores apresentam reservas
+explícitas enquanto aguardam seus materiais. Não existe replay simulado.
+
+## Próximas etapas
+
+Revisar o resultado visual e integrar os materiais externos. A direção está no
+[DNA visual](design/DNA.md), com instruções em [AGENTS.md](AGENTS.md). Consulte
+[o estado da preparação](docs/PREPARACAO.md) e [os prompts atualizados](PROMPTS.md).
+
+O build atual usa `noindex,nofollow`: ainda é uma versão de desenvolvimento. Antes da publicação, integrar
+a demo, completar o editorial e suas fontes, definir URL pública e metadados,
+decidir pré-renderização do conteúdo para SEO e configurar fallback de SPA no
+host (URLs diretas devem servir `index.html`; assets ausentes devem retornar 404).
+Nenhum deploy foi configurado ou realizado.

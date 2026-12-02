@@ -1,0 +1,9 @@
+node_modules/
+dist/
+package-lock.json
+design/branding/
+design/analista/
+design/capturas/
+test-results/
+playwright-report/
+.agents/skills/**/SKILL.md

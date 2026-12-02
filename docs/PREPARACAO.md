@@ -1,0 +1,81 @@
+# Estado do projeto
+
+Atualizado em 01/12/2026. A base e a primeira versão das nove seções da landing
+estão implementadas. A demo e os materiais editoriais completos seguem externos.
+
+## Resolvido
+
+- Manifesto npm, versões exatas, lockfile, Node 24 e instalação reproduzível.
+- React, TypeScript estrito, alias `@/`, Vite, Tailwind 4 e Motion.
+- Tokens conectados ao kit original; fontes WOFF2 locais com licenças preservadas.
+- SVGs oficiais de marca em `public/marca/`; originais em `design/branding/`.
+- Rotas e estrutura mínima com aviso de ficção, salto para conteúdo e foco visível.
+- Secao, Container, Botao, Selo, MolduraProduto, Revelar, Escalonar, Flutuar,
+  Paralaxe e BrilhoFundo. A página usa MotionConfig com reducedMotion=user.
+- Testes unitários e E2E, axe, script de capturas, lint e CI.
+- DNA preenchido como proposta a partir dos quadros das três referências.
+- Notas das referências e correção do caminho da personagem na documentação.
+
+## Decisões adotadas
+
+- Aplicação estática, sem servidor de negócio: o caso demonstrativo será integrado
+  depois, mantendo o motor isolado. Não há motivo atual para banco, login ou CMS.
+- Estado local de React basta nesta fase; nenhuma biblioteca global de estado.
+- Não usar biblioteca de componentes que substitua os tokens da marca, scroll-jacking,
+  fontes remotas, pixels de rastreamento ou imagens externas.
+- Navegação comercial e âncoras estão integradas às nove seções. O menu móvel fecha
+  ao escolher um destino ou pressionar Escape.
+- Copy comercial original preservada. Mensagens temporárias estão em
+  `src/textos/preparacao.pt-BR.ts`, sem alegações novas sobre o produto.
+- As configurações de agentes já existentes foram preservadas; os modelos seguem
+  a seleção do kit. Sua disponibilidade depende da instalação do Codex.
+
+## Materiais e decisões externos ao ambiente
+
+| Item                                          | Situação real                                                       | Quando necessário                            |
+| --------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------- |
+| Revisão visual por Lucas                      | Implementação autorizada; revisão do resultado pendente             | Próxima revisão de design                    |
+| Copy comercial                                | Rascunho existente preservado                                       | Revisão editorial antes da publicação        |
+| Motor, dados e testes da demo                 | Ausentes neste repositório                                          | Integração em /demo e capturas reais         |
+| Roteiro consolidado v2 e contrato API-JORNADA | Citados pelo kit, não fornecidos                                    | Validar cenário e falas da personagem        |
+| Notícia completa de 2035                      | Há só título e linha na copy                                        | Preencher rota editorial                     |
+| Fontes das afirmações e custos                | Copy menciona Lancaster, IEA e estudo; faltam referências completas | Checagem factual e página /bastidores#fontes |
+| Vídeo do processo                             | Não fornecido                                                       | /bastidores#video                            |
+| URLs/créditos das referências                 | Não fornecidos                                                      | Documentar atribuição da pesquisa visual     |
+| Domínio e hospedagem                          | Não definidos                                                       | Metadados, SEO, fallback SPA e publicação    |
+
+Estes itens não impedem trabalhar localmente; não foram substituídos por conteúdo
+inventado. Preencher quando os respectivos materiais estiverem disponíveis.
+
+## Alcance da validação atual
+
+Os testes E2E exercitam as larguras 390, 768, 1280 e 1440. Cobrem navegação por
+âncoras, menu móvel, Escape, parâmetros de eventos, recursos locais, overflow,
+axe e visibilidade dos conteúdos após as entradas ao rolar. Há verificações com
+redução de movimento em todas as larguras para os primitivos usados. As capturas
+padrão cobrem 1440/390 com e sem redução de movimento.
+
+## Primeira versão visual
+
+Nove seções: Hero, Problema, ComoFunciona, Limites, ParaQuem, Preco, PorQue2035,
+Noticia e Fechamento. Paleta e fontes oficiais preservadas. Visual de cenário
+em HTML/CSS com os dados existentes, sem telas falsas ou imagens externas.
+Entradas e barras com Motion, paralaxe limitada ao hero e um cartão flutuante,
+pausado fora da viewport. Efeitos desligam com redução de movimento.
+A copy comercial não foi alterada. Nenhuma imagem gerada foi necessária.
+
+## Integração futura da demo
+
+A rota `/demo` deve entregar o replay real sem perder a query `evento`. Substituir
+a tela de reserva em `src/app/App.tsx`, preferencialmente com importação lazy do
+aplicativo de replay. Receber `src/dominio/`, `src/replay/`, `dados/` e seus testes
+como unidade; não recriar o motor a partir dos cartões da landing.
+
+## Publicação
+
+A versão de desenvolvimento mantém noindex por intenção. Antes de publicar, retirar esse
+marcador somente com conteúdo final, adicionar descrição social e URL canônica
+reais, decidir pré-renderização para mecanismos de busca e testar refresh de
+todas as rotas no host escolhido. Não criar robots, sitemap ou links sociais
+com domínio presumido. Os vídeos e as imagens originais de design não são
+copiados para dist; somente os recursos usados pelo aplicativo são entregues.

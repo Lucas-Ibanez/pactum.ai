@@ -1,0 +1,31 @@
+import { Botao, Container, Revelar, Secao } from "@/landing/ui";
+import { textos } from "@/textos/landing.pt-BR";
+
+export default function Noticia() {
+  const t = textos.noticia;
+
+  return (
+    <Secao id="noticia" data-secao="noticia" aria-labelledby="noticia-titulo" tom="claro">
+      <Container className="noticia-layout">
+        <Revelar className="noticia-data">
+          <span className="secao-indice" aria-hidden="true">
+            07
+          </span>
+          <p>{t.data}</p>
+          <span className="noticia-folio" aria-hidden="true">
+            2035
+          </span>
+        </Revelar>
+
+        <Revelar className="noticia-conteudo" delay={0.07}>
+          <h2 id="noticia-titulo">{t.titulo}</h2>
+          <p className="lead">{t.linha}</p>
+          <Botao href={t.link.href} variante="secundario" className="noticia-link">
+            {t.link.rotulo}
+            <span aria-hidden="true">↗</span>
+          </Botao>
+        </Revelar>
+      </Container>
+    </Secao>
+  );
+}

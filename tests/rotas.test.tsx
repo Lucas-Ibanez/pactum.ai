@@ -2,8 +2,8 @@ import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { describe, expect, it } from "vitest";
 import { App } from "@/app/App";
-import { textos } from "@/textos/landing.pt-BR";
-import { preparacao } from "@/textos/preparacao.pt-BR";
+import { textos } from "@/textos/landing.en";
+import { preparacao } from "@/textos/preparacao.en";
 
 describe("contrato de navegação", () => {
   it.each([

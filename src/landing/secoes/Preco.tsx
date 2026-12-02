@@ -1,7 +1,8 @@
 import { Botao, Container, Escalonar, Revelar, Secao } from "@/landing/ui";
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 
 export default function Preco() {
+  const textos = useTextos();
   const t = textos.preco;
 
   return (

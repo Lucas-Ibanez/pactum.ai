@@ -44,7 +44,7 @@ test("ativar redução de movimento revela também o conteúdo ainda fora da tel
 
 test("menu, âncora e evento do caso preservam a navegação", async ({ page }) => {
   await page.goto("/");
-  const menu = page.getByRole("button", { name: "Navegação principal" });
+  const menu = page.getByRole("button", { name: "Main navigation" });
   if (await menu.isVisible()) {
     await menu.click();
     await expect(menu).toHaveAttribute("aria-expanded", "true");
@@ -52,17 +52,17 @@ test("menu, âncora e evento do caso preservam a navegação", async ({ page }) 
     await expect(menu).toBeFocused();
     await expect(menu).toHaveAttribute("aria-expanded", "false");
     await menu.click();
-    await page.locator("#menu-mobile").getByRole("link", { name: "Preço", exact: true }).click();
+    await page.locator("#menu-mobile").getByRole("link", { name: "Pricing", exact: true }).click();
     await expect(menu).toHaveAttribute("aria-expanded", "false");
   } else {
     await page
       .locator(".navegacao-desktop")
-      .getByRole("link", { name: "Preço", exact: true })
+      .getByRole("link", { name: "Pricing", exact: true })
       .click();
   }
   await expect(page).toHaveURL(/\/#preco$/);
   await expect(page.locator("#preco-titulo")).toBeInViewport();
   await page.locator("#passo-01-link").click();
   await expect(page).toHaveURL(/\/demo\?evento=E00$/);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Caso Campus Horizonte");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Campus Horizonte case");
 });

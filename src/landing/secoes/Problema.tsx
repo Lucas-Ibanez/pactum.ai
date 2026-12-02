@@ -1,8 +1,9 @@
 import { Container, Escalonar, Revelar, Secao } from "@/landing/ui";
 import { CenaEvidencias } from "@/landing/animacoes";
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 
 export default function Problema() {
+  const textos = useTextos();
   const t = textos.problema;
 
   return (

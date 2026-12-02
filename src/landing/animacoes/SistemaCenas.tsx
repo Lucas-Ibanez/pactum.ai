@@ -9,13 +9,10 @@ import {
 } from "react";
 import { animate, useMotionValue } from "motion/react";
 import { useMovimentoReduzido } from "@/landing/ui/movimento";
-import { textos } from "@/textos/landing.pt-BR";
 
 type Sistema = {
   ativa: string | null;
-  pausado: boolean;
   registrar: (id: string, elemento: HTMLElement) => () => void;
-  alternarPausa: () => void;
 };
 const Contexto = createContext<Sistema | null>(null);
 
@@ -24,8 +21,6 @@ export function SistemaCenas({ children }: { children: ReactNode }) {
   const quadro = useRef(0);
   const montado = useRef(false);
   const [ativa, setAtiva] = useState<string | null>(null);
-  const [pausado, setPausado] = useState(false);
-  const alternarPausa = useCallback(() => setPausado((anterior) => !anterior), []);
 
   const atualizar = useCallback(() => {
     if (!montado.current) return;
@@ -63,61 +58,41 @@ export function SistemaCenas({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     montado.current = true;
+    const atualizarVisibilidade = () => {
+      // A aba oculta pode suspender o rAF antes de o callback interromper o loop.
+      if (document.hidden) {
+        cancelAnimationFrame(quadro.current);
+        setAtiva(null);
+      } else {
+        atualizar();
+      }
+    };
     window.addEventListener("scroll", atualizar, { passive: true });
     window.addEventListener("resize", atualizar);
-    document.addEventListener("visibilitychange", atualizar);
+    document.addEventListener("visibilitychange", atualizarVisibilidade);
     atualizar();
     return () => {
       montado.current = false;
       window.removeEventListener("scroll", atualizar);
       window.removeEventListener("resize", atualizar);
-      document.removeEventListener("visibilitychange", atualizar);
+      document.removeEventListener("visibilitychange", atualizarVisibilidade);
       cancelAnimationFrame(quadro.current);
     };
   }, [atualizar]);
 
-  return (
-    <Contexto.Provider value={{ ativa, pausado, registrar, alternarPausa }}>
-      {children}
-    </Contexto.Provider>
-  );
+  return <Contexto.Provider value={{ ativa, registrar }}>{children}</Contexto.Provider>;
 }
 
-export function ControleCena({ id }: { id: string }) {
-  const sistema = useContext(Contexto);
-  const reduzir = useMovimentoReduzido();
-  const t = textos.animacoes;
-  return (
-    <div className="cena-comandos">
-      {!reduzir && sistema?.ativa === id && (
-        <button
-          type="button"
-          className="controle-cenas"
-          aria-pressed={sistema.pausado}
-          onClick={sistema.alternarPausa}
-        >
-          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16">
-            {sistema.pausado ? (
-              <path d="M4 2 13 8 4 14Z" fill="currentColor" />
-            ) : (
-              <path d="M4 2V14M12 2V14" stroke="currentColor" strokeWidth="3" />
-            )}
-          </svg>
-          {sistema.pausado ? t.retomar : t.pausar}
-        </button>
-      )}
-    </div>
-  );
-}
-
-export function useRelogioCena(id: string) {
+export function useRelogioCena(id: string, continua = false) {
   const sistema = useContext(Contexto);
   if (!sistema) throw new Error("As cenas precisam de SistemaCenas.");
   const ref = useRef<HTMLDivElement>(null);
   const fase = useMotionValue(0.15);
   const reduzir = useMovimentoReduzido();
-  const { ativa, pausado, registrar } = sistema;
-  const executando = ativa === id && !pausado && !reduzir;
+  const { ativa, registrar } = sistema;
+  const [hover, setHover] = useState(false);
+  const [foco, setFoco] = useState(false);
+  const executando = ativa === id && (continua || (!hover && !foco)) && !reduzir;
   useEffect(() => {
     if (ref.current) return registrar(id, ref.current);
   }, [id, registrar]);
@@ -130,5 +105,16 @@ export function useRelogioCena(id: string) {
     });
     return () => controle.stop();
   }, [executando, fase]);
-  return { ref, fase, executando, reduzir };
+  return {
+    ref,
+    fase,
+    executando,
+    reduzir,
+    interacao: {
+      onMouseEnter: () => setHover(true),
+      onMouseLeave: () => setHover(false),
+      onFocus: () => setFoco(true),
+      onBlur: () => setFoco(false),
+    },
+  };
 }

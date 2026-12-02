@@ -1,7 +1,8 @@
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 import { Container, Escalonar, Revelar, Secao } from "@/landing/ui";
 
 export default function Limites() {
+  const textos = useTextos();
   const t = textos.limites;
   return (
     <Secao

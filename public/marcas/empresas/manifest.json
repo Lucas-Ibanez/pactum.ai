@@ -1,0 +1,151 @@
+{
+  "contexto": "Marcas usadas somente no cenário fictício de 2035; não comprovam parceria, investimento ou endosso real.",
+  "obtidoEm": "2026-12-02",
+  "marcas": [
+    {
+      "nome": "NVIDIA",
+      "arquivo": "nvidia.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/nvidia.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 98",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Google",
+      "arquivo": "google.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 168",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "OpenAI",
+      "arquivo": "openai.svg",
+      "fonte": "https://cdn.openai.com/brand/openai-logos.zip",
+      "repositorio": "OpenAI — pacote oficial de marca",
+      "viewBox": "0 0 1212 542",
+      "tipo": "wordmark",
+      "notas": "Wordmark oficial preto vigente, sem Blossom, extraído do pacote oficial sem modificar geometria.",
+      "arquivoNoPacote": "OpenAI-logos/SVGs/OAI_OpenAI_Wordmark_Black.svg"
+    },
+    {
+      "nome": "Apple",
+      "arquivo": "apple.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/apple.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 256 315",
+      "tipo": "simbolo",
+      "notas": "Símbolo Apple oficial, sem palavra."
+    },
+    {
+      "nome": "Microsoft",
+      "arquivo": "microsoft.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/microsoft.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 110",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Amazon",
+      "arquivo": "amazon.svg",
+      "fonte": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+      "repositorio": "Wikimedia Commons",
+      "viewBox": "0 0 603 182",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS. viewBox adicionado com as dimensões originais 603×182, sem alterar geometria."
+    },
+    {
+      "nome": "Meta",
+      "arquivo": "meta.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/meta.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 104",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Broadcom",
+      "arquivo": "broadcom.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/broadcom.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 73",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "TSMC",
+      "arquivo": "tsmc.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/tsmc.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 256 202",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Samsung",
+      "arquivo": "samsung.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/samsung.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 79",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Tencent",
+      "arquivo": "tencent.svg",
+      "fonte": "https://cdn.worldvectorlogo.com/logos/tencent.svg",
+      "repositorio": "Worldvectorlogo",
+      "viewBox": "4.245 3.085 1013.926 129.245",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Oracle",
+      "arquivo": "oracle.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/oracle.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 67",
+      "tipo": "wordmark",
+      "notas": "Ativo vetorial existente; geometria preservada. Cor original mantida para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "Micron",
+      "arquivo": "micron.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/micron.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 110",
+      "tipo": "wordmark",
+      "notas": "Geometria preservada; cor original para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "AMD",
+      "arquivo": "amd.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/amd.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 123",
+      "tipo": "wordmark",
+      "notas": "Geometria preservada; cor original para tratamento monocromático por CSS."
+    },
+    {
+      "nome": "ASML",
+      "arquivo": "asml.svg",
+      "fonte": "https://www.asml.com/images/icons/asml-logo.svg",
+      "repositorio": "ASML — site oficial",
+      "viewBox": "0 0 108 30",
+      "tipo": "wordmark",
+      "notas": "Símbolo SVG oficial #logo extraído como SVG independente, preservando todos os paths e o viewBox."
+    },
+    {
+      "nome": "SK Hynix",
+      "arquivo": "sk-hynix.svg",
+      "fonte": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/sk-hynix.svg",
+      "repositorio": "SVG Logos (gilbarbara/logos)",
+      "viewBox": "0 0 512 269",
+      "tipo": "wordmark",
+      "notas": "Geometria preservada; cor original para tratamento monocromático por CSS."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # DNA visual da landing Pactum
 
-**Status:** direção de trabalho implementada em 01/12/2026, após autorização de Lucas para iniciar a construção seguindo as referências e a identidade Pactum. Revisão do resultado visual pendente.
+**Status:** direção de trabalho implementada após autorização de Lucas. Revisão técnica visual EN/PT-BR concluída em 02/12/2026, em desktop e celular, com e sem redução de movimento.
 **Aprovação visual final por Lucas:** pendente.
 
 Base: quadros locais dos três vídeos, amostrados em 20%, 50% e 80% da duração.
@@ -68,9 +68,10 @@ colunas, empilhadas no celular, com ressalvas sempre visíveis.
 Faixa de ficção em todas as rotas, sem botão de fechar. Menu só ganha âncoras
 quando as seções existirem. Laura pertence à jornada da demo, não à decoração.
 Por pedido de Lucas, o hero agora usa uma cena vetorial isométrica conceitual de
-um mini-datacenter, água, comunidade e acordo. Os dados W1/F1/T1 permanecem em
-uma faixa abaixo da cena. A ilustração não representa uma tela do produto nem
-uma medição em tempo real. Não inventar funcionalidades ou provas sociais.
+um mini-datacenter, água, comunidade e acordo. A antiga faixa W1/F1/T1 deu lugar
+a duas esteiras de marcas monocromáticas: empresas e investidores do cenário
+fictício, com essa condição explícita. A ilustração não representa uma tela do
+produto nem uma medição em tempo real. Não apresentar relações como fatos reais.
 Problema, Como funciona e Para quem usam cenas conectadas na mesma linguagem.
 
 ## 8. Movimento
@@ -87,7 +88,8 @@ Problema, Como funciona e Para quem usam cenas conectadas na mesma linguagem.
 Aplicar motion-system. Durações são parâmetros propostos, não medições dos vídeos.
 No máximo uma composição em loop por viewport, selecionada pela proximidade ao
 centro. As demais ficam estáticas. O relógio de cada cena para fora de vista.
-O controle de pausa fica no fluxo abaixo da cena ativa e vale para todos os loops.
+Sem botão de pausa, conforme pedido de Lucas. Cenas secundárias e esteiras pausam
+por hover/foco; o campus mantém seu loop nessas interações.
 Cenas seguem ciclos de 14 segundos, animando somente transform e opacity.
 Redução de movimento mantém as ilustrações completas e estáticas; a preferência
 é reativa durante a visita. Sem scroll-jacking. Foco imediato.
@@ -99,7 +101,7 @@ conforme a rolagem. São decorativos, sem interceptar cliques ou alterar a rolag
 | Seção             | Referência / tom    | Composição                                                    | Movimento / celular                                         |
 | ----------------- | ------------------- | ------------------------------------------------------------- | ----------------------------------------------------------- |
 | Faixa + cabeçalho | 01 / escuro + claro | Ficção, logo oficial, navegação e CTA da copy                 | Sem entrada; reorganizar navegação sem esconder destinos    |
-| Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e faixa de dados W1/F1/T1    | Revelar e loop vetorial pausável; texto primeiro no celular |
+| Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e duas esteiras de marcas    | Revelar e loop vetorial contínuo; texto primeiro no celular |
 | Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho              | Escalonar; coluna única no celular                          |
 | Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links        | Escalonar; lista vertical no celular                        |
 | Limites           | 02 / escuro         | Lead e quatro limites com separadores                         | Revelar; lista vertical                                     |
@@ -117,3 +119,15 @@ conforme a rolagem. São decorativos, sem interceptar cliques ou alterar a rolag
 3. Revisar a copy comercial existente, ainda rascunho; não foi reescrita nesta preparação.
 4. Disponibilizar demo e materiais editoriais para integração posterior.
 5. Confirmar fontes das afirmações de 2026 e vídeo de processo antes da publicação.
+
+## Idiomas e datacenter contínuo
+
+Inglês é o idioma inicial oficial da entrega; PT-BR continua disponível. Preservar
+as mesmas classes, espaçamentos e composição nas duas versões. O seletor no
+header é segmentado e usa apenas bandeiras EUA/Brasil; nomes acessíveis e estado
+selecionado são obrigatórios. Cópia EN é concisa para manter proporções próximas.
+
+A hero mantém animação quando recebe hover ou foco, conforme correção solicitada
+por Lucas. Suspender somente quando fora de vista, aba oculta ou com preferência
+de redução de movimento. As esteiras e cenas secundárias mantêm seus próprios
+gatilhos de pausa por interação.

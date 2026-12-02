@@ -1,8 +1,9 @@
 import { Container, Escalonar, Revelar, Secao, Selo } from "@/landing/ui";
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 import { CenaComunidade } from "@/landing/animacoes";
 
 export default function ParaQuem() {
+  const textos = useTextos();
   const t = textos.paraQuem;
 
   return (

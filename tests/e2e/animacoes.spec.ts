@@ -1,7 +1,6 @@
 import { expect, test } from "@playwright/test";
-import AxeBuilder from "@axe-core/playwright";
 
-test("cenas animam, pausam globalmente e param fora da viewport", async ({ page }) => {
+test("campus mantém movimento sob ponteiro/foco e para fora da viewport", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
   const campus = page.locator('[data-cena="campus"]');
@@ -12,23 +11,17 @@ test("cenas animam, pausam globalmente e param fora da viewport", async ({ page 
   const primeiro = await ler();
   await expect.poll(ler).not.toBe(primeiro);
   expect(await page.locator('[data-cena-ativa="true"]').count()).toBe(1);
-  await page.getByRole("button", { name: "Pausar animações" }).hover();
-  const contrasteHover = await new AxeBuilder({ page })
-    .include(".campus-figura .controle-cenas")
-    .withRules(["color-contrast"])
-    .analyze();
-  expect(contrasteHover.violations).toEqual([]);
-  const controle = await page.getByRole("button", { name: "Pausar animações" }).boundingBox();
-  const legenda = await page.locator(".campus-figura figcaption").boundingBox();
-  expect(controle!.y + controle!.height).toBeLessThanOrEqual(legenda!.y);
-
-  await page.getByRole("button", { name: "Pausar animações" }).click();
-  await expect(campus).toHaveAttribute("data-cena-ativa", "false");
-  const pausado = await ler();
-  await page.waitForTimeout(250);
-  expect(await ler()).toBe(pausado);
-  await page.getByRole("button", { name: "Retomar animações" }).click();
-  await expect.poll(ler).not.toBe(pausado);
+  await expect(page.getByRole("button", { name: "Pause animations" })).toHaveCount(0);
+  await campus.hover();
+  await expect(campus).toHaveAttribute("data-cena-ativa", "true");
+  const sobPonteiro = await ler();
+  await expect.poll(ler).not.toBe(sobPonteiro);
+  await campus.focus();
+  await expect(campus).toHaveAttribute("data-cena-ativa", "true");
+  const sobFoco = await ler();
+  await expect.poll(ler).not.toBe(sobFoco);
+  await campus.evaluate((el) => (el as HTMLElement).blur());
+  await page.mouse.move(0, 0);
 
   const evidencias = page.locator('[data-cena="evidencias"]');
   await evidencias.scrollIntoViewIfNeeded();
@@ -46,7 +39,7 @@ test("cenas ficam estáticas com redução de movimento, inclusive ao mudar a pr
   await page.goto("/");
   await expect(page.locator("[data-cena]")).toHaveCount(4);
   await expect(page.locator('[data-cena-ativa="true"]')).toHaveCount(0);
-  await expect(page.getByRole("button", { name: "Pausar animações" })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Pause animations" })).toHaveCount(0);
   const campus = page.locator('[data-cena="campus"]');
   await campus.scrollIntoViewIfNeeded();
   const pacote = campus.locator("[data-pacote]").first();

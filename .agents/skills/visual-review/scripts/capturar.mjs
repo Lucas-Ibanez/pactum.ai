@@ -1,11 +1,13 @@
 // Captura a landing em desktop e celular, com e sem redução de movimento.
-// Uso: node .agents/skills/visual-review/scripts/capturar.mjs [url] [pasta-saida]
+// Uso: node .agents/skills/visual-review/scripts/capturar.mjs [url] [pasta-saida] [en|pt-BR]
 import { mkdir } from "node:fs/promises";
 import { chromium } from "@playwright/test";
 
 const base = process.argv[2] ?? "http://localhost:4173/";
 const carimbo = new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-");
 const saida = process.argv[3] ?? `design/capturas/${carimbo}`;
+const idioma = process.argv[4] ?? "en";
+if (!["en", "pt-BR"].includes(idioma)) throw new Error("Idioma inválido: use en ou pt-BR.");
 
 const telas = [
   { nome: "desktop", width: 1440, height: 900 },
@@ -31,6 +33,7 @@ try {
       });
       const pagina = await contexto.newPage();
       await pagina.goto(base, { waitUntil: "networkidle" });
+      if (idioma === "pt-BR") await pagina.locator('[data-idioma="pt-BR"]').click();
 
       // Rola devagar para disparar as entradas ao rolar.
       await pagina.evaluate(async () => {

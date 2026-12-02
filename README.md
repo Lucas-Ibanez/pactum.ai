@@ -7,7 +7,10 @@ de data center e comunidades e conduz ao caso demonstrativo Campus Horizonte.
 A primeira versão da landing está implementada com nove seções, navegação
 responsiva e animações Motion. A hero tem um mini-datacenter vetorial animado;
 cenas de evidências, processo e comunidade estendem a mesma linguagem pelas seções.
-Os loops podem ser pausados e respeitam redução de movimento.
+As cenas secundárias pausam por interação; todos os loops respeitam redução de movimento.
+O inglês é o idioma inicial da entrega, com PT-BR disponível pelo seletor de
+bandeiras no header. O datacenter mantém animação com hover/foco; redução de
+movimento e suspensão fora da tela continuam respeitadas.
 O motor da demo não foi incluído no material recebido.
 
 ## Executar
@@ -67,7 +70,9 @@ A CI repete as verificações em Linux, mas ainda não foi executada remotamente
 design/                 DNA proposto, marca, personagem e referências
 docs/                   estado técnico e materiais ainda necessários
 public/marca/           SVGs oficiais utilizados pela aplicação
+public/marcas/          marcas ilustrativas do cenário e fontes dos arquivos
 src/app/                rotas e estrutura compartilhada
+src/idioma/             contexto EN/PT-BR e seletor por bandeiras
 src/landing/ui/         primitivos de estrutura e movimento
 src/landing/secoes/     as nove seções da landing
 src/landing/animacoes/  cenas vetoriais, coordenação dos loops e conexões
@@ -91,3 +96,17 @@ a demo, completar o editorial e suas fontes, definir URL pública e metadados,
 decidir pré-renderização do conteúdo para SEO e configurar fallback de SPA no
 host (URLs diretas devem servir `index.html`; assets ausentes devem retornar 404).
 Nenhum deploy foi configurado ou realizado.
+
+## Idiomas e animação da hero
+
+Catálogos em `src/textos/landing.en.ts` e `landing.pt-BR.ts`, com a mesma estrutura
+tipada em `tipos.ts`. As mensagens auxiliares também têm versões EN/PT-BR.
+A UI usa `useTextos()` / `usePreparacao()` do contexto em `src/idioma/Idioma.tsx`.
+O idioma começa em inglês, troca sem recarregar a página e acompanha os links
+internos. A escolha não é persistida após recarregar: a entrega sempre abre em EN.
+
+Capturas em português podem ser feitas com:
+
+```sh
+npm run capture -- http://127.0.0.1:4173/ design/capturas/pt-BR pt-BR
+```

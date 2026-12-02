@@ -1,0 +1,87 @@
+{
+  "contexto": "Marcas exibidas somente como parte explícita do cenário fictício da Pactum; não constituem comprovação de investimento real.",
+  "obtidoEm": "2026-12-02",
+  "marcas": [
+    {
+      "nome": "Norte Ventures",
+      "arquivo": "norte-ventures.png",
+      "fonte": "https://www.norte.ventures/api/media/file/norte.png",
+      "observacoes": "Wordmark PNG completo original, identificado no catálogo público de mídia do site oficial (arquivo norte.png,1484×213). Não redesenhado nem recortado.",
+      "bytes": 57158,
+      "width": 1484,
+      "height": 213
+    },
+    {
+      "nome": "Y Combinator",
+      "arquivo": "y-combinator.svg",
+      "fonte": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ycombinator.svg",
+      "observacoes": "Símbolo monocromático do catálogo Simple Icons; recorte do Y preservado como geometria, adequado a filtragem monocromática.",
+      "bytes": 280,
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "nome": "Sequoia Capital",
+      "arquivo": "sequoia.svg",
+      "fonte": "https://sequoiacap.com/",
+      "observacoes": "Wordmark SVG oficial do template inline, viewBox0 0 180 24.043, extraído do DOM renderizado. Geometria preservada.",
+      "bytes": 3678,
+      "viewBox": "0 0 180 24.043"
+    },
+    {
+      "nome": "Andreessen Horowitz",
+      "arquivo": "a16z.svg",
+      "fonte": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/01/AndreessenHorowitzLogo.svg",
+      "observacoes": "Arquivo oficial indicado no metadado de identidade de a16z.com; classes internas do arquivo preservadas.",
+      "bytes": 6176,
+      "viewBox": "0 0 733.88 260.74"
+    },
+    {
+      "nome": "Accel",
+      "arquivo": "accel.svg",
+      "fonte": "https://www.accel.com/",
+      "observacoes": "SVG inline oficial do cabeçalho.",
+      "bytes": 4159,
+      "viewBox": "0 0 1288 413"
+    },
+    {
+      "nome": "General Catalyst",
+      "arquivo": "general-catalyst.svg",
+      "fonte": "https://cdn.prod.website-files.com/69df4e62ff62d7b5568fc58b/69e8832670eb5345d6b87a6d_GC_Wordmark_Black_RGB.svg",
+      "observacoes": "Wordmark oficial referenciado no site generalcatalyst.com.",
+      "bytes": 5119,
+      "viewBox": "0 0 312 40"
+    },
+    {
+      "nome": "Lightspeed Venture Partners",
+      "arquivo": "lightspeed.svg",
+      "fonte": "https://lsvp.com/",
+      "observacoes": "SVG inline oficial do cabeçalho.",
+      "bytes": 3894,
+      "viewBox": "0 0 2905 525"
+    },
+    {
+      "nome": "Bessemer Venture Partners",
+      "arquivo": "bessemer.svg",
+      "fonte": "https://www.bvp.com/",
+      "observacoes": "Wordmark oficial do cabeçalho, preservado sem o símbolo separado.",
+      "bytes": 11334,
+      "viewBox": "42 0 167 40"
+    },
+    {
+      "nome": "Founders Fund",
+      "arquivo": "founders-fund.svg",
+      "fonte": "https://foundersfund.com/wp-content/themes/foundersfund-2016/dist/images/logo-ff-2015.svg",
+      "observacoes": "Arquivo oficial referenciado no CSS do site foundersfund.com.",
+      "bytes": 4009,
+      "viewBox": "-444 500 134 14"
+    },
+    {
+      "nome": "Kleiner Perkins",
+      "arquivo": "kleiner-perkins.svg",
+      "fonte": "https://www.kleinerperkins.com/",
+      "observacoes": "SVG inline oficial do cabeçalho. Preenchimento herdado do site resolvido para currentColor, mantendo todos os paths.",
+      "bytes": 3694,
+      "viewBox": "0 0 208 19"
+    }
+  ]
+}

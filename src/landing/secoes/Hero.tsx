@@ -1,8 +1,10 @@
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 import { Botao, Container, Revelar, Secao } from "@/landing/ui";
 import { CenaCampus } from "@/landing/animacoes";
+import { EsteiraLogos } from "@/landing/animacoes/EsteiraLogos";
 
 export default function Hero() {
+  const textos = useTextos();
   const t = textos.hero;
   return (
     <Secao
@@ -50,25 +52,20 @@ export default function Hero() {
         </Revelar>
       </Container>
       <Container>
-        <div className="hero-evidencias">
-          {t.cartoes.map((cartao) => (
-            <article className="hero-evidencia" key={cartao.id}>
-              <div className="hero-evidencia-topo">
-                <span className="codigo">{cartao.id}</span>
-                <h2>{cartao.titulo}</h2>
-              </div>
-              <div className="hero-evidencia-valor">
-                <p>{cartao.valor}</p>
-                <span
-                  className={`estado ${cartao.id === "T1" ? "estado-neutro" : "estado-alerta"}`}
-                >
-                  <span aria-hidden="true">{cartao.id === "W1" ? "△" : "◷"}</span>
-                  {cartao.estado}
-                </span>
-              </div>
-              <p className="hero-evidencia-detalhe">{cartao.detalhe}</p>
-            </article>
-          ))}
+        <div className="hero-relacoes" aria-description={textos.relacoes.descricao}>
+          <EsteiraLogos
+            titulo={textos.relacoes.empresasTitulo}
+            descricao={textos.relacoes.contexto}
+            marcas={textos.relacoes.empresas}
+            pasta="empresas"
+          />
+          <EsteiraLogos
+            titulo={textos.relacoes.investidoresTitulo}
+            descricao={textos.relacoes.contexto}
+            marcas={textos.relacoes.investidores}
+            pasta="investidores"
+            inverter
+          />
         </div>
       </Container>
     </Secao>

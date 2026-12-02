@@ -3,6 +3,43 @@
 // Números: cenário fictício, US$ constantes de 2026 (roteiro consolidado v2, §11 e §18).
 
 export const textos = {
+  relacoes: {
+    empresasTitulo: "Empresas parceiras",
+    investidoresTitulo: "Investidores",
+    contexto: "Cenário fictício · 2035",
+    descricao:
+      "Relações ilustrativas do case. Não representam contratos, investimentos ou endossos reais.",
+    empresas: [
+      { nome: "NVIDIA", arquivo: "nvidia.svg" },
+      { nome: "Google", arquivo: "google.svg" },
+      { nome: "OpenAI", arquivo: "openai.svg" },
+      { nome: "Apple", arquivo: "apple.svg" },
+      { nome: "Microsoft", arquivo: "microsoft.svg" },
+      { nome: "Amazon", arquivo: "amazon.svg" },
+      { nome: "Meta", arquivo: "meta.svg" },
+      { nome: "TSMC", arquivo: "tsmc.svg" },
+      { nome: "Broadcom", arquivo: "broadcom.svg" },
+      { nome: "Samsung", arquivo: "samsung.svg" },
+      { nome: "SK Hynix", arquivo: "sk-hynix.svg" },
+      { nome: "Micron", arquivo: "micron.svg" },
+      { nome: "AMD", arquivo: "amd.svg" },
+      { nome: "ASML", arquivo: "asml.svg" },
+      { nome: "Tencent", arquivo: "tencent.svg" },
+      { nome: "Oracle", arquivo: "oracle.svg" },
+    ],
+    investidores: [
+      { nome: "Norte Ventures", arquivo: "norte-ventures.png" },
+      { nome: "Y Combinator", arquivo: "y-combinator.svg" },
+      { nome: "Sequoia Capital", arquivo: "sequoia.svg" },
+      { nome: "Andreessen Horowitz", arquivo: "a16z.svg" },
+      { nome: "Accel", arquivo: "accel.svg" },
+      { nome: "General Catalyst", arquivo: "general-catalyst.svg" },
+      { nome: "Lightspeed Venture Partners", arquivo: "lightspeed.svg" },
+      { nome: "Bessemer Venture Partners", arquivo: "bessemer.svg" },
+      { nome: "Founders Fund", arquivo: "founders-fund.svg" },
+      { nome: "Kleiner Perkins", arquivo: "kleiner-perkins.svg" },
+    ],
+  },
   animacoes: {
     pausar: "Pausar animações",
     retomar: "Retomar animações",

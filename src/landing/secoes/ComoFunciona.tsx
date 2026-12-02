@@ -1,8 +1,10 @@
+import { Link } from "react-router";
 import { Container, Escalonar, Revelar, Secao } from "@/landing/ui";
 import { CenaProcesso } from "@/landing/animacoes";
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 
 export default function ComoFunciona() {
+  const textos = useTextos();
   const t = textos.comoFunciona;
 
   return (
@@ -30,14 +32,14 @@ export default function ComoFunciona() {
               </span>
               <h3 id={`passo-${passo.n}-titulo`}>{passo.titulo}</h3>
               <p>{passo.texto}</p>
-              <a
+              <Link
                 className="link-seta"
-                href={passo.link.href}
+                to={passo.link.href}
                 aria-labelledby={`passo-${passo.n}-link passo-${passo.n}-titulo`}
               >
                 <span id={`passo-${passo.n}-link`}>{passo.link.rotulo}</span>
                 <span aria-hidden="true">↗</span>
-              </a>
+              </Link>
             </article>
           ))}
         </Escalonar>

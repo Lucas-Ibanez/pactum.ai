@@ -19,7 +19,7 @@ test("rotas diretas, recursos locais e acessibilidade da base", async ({ page, b
     await page.goto(rota);
     await expect(page.locator("h1")).toBeVisible();
     await expect(
-      page.getByText("Empresa fictícia · Case Norte Compass 2026 · Lucas Ibanez", { exact: true }),
+      page.getByText("Fictional company · Norte Compass Case 2026 · Lucas Ibanez", { exact: true }),
     ).toBeVisible();
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
@@ -51,16 +51,16 @@ test("rotas diretas, recursos locais e acessibilidade da base", async ({ page, b
   }
   await page.goto("/");
   const marca = await page
-    .getByRole("link", { name: "Página inicial", exact: true })
+    .getByRole("link", { name: "Home page", exact: true })
     .first()
     .boundingBox();
   expect(marca?.height).toBeGreaterThanOrEqual(44);
   await page.keyboard.press("Tab");
-  await expect(page.getByRole("link", { name: "Pular para o conteúdo" })).toBeFocused();
+  await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(page.locator("main")).toBeFocused();
   await expect(
-    page.getByRole("link", { name: "Explorar o caso Campus Horizonte" }).first(),
+    page.getByRole("link", { name: "Explore the Campus Horizonte case" }).first(),
   ).toBeVisible();
   expect(falhas).toEqual([]);
   expect(externas).toEqual([]);

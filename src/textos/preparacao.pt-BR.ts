@@ -1,5 +1,6 @@
 // Texto exclusivo do ambiente de preparação; a copy comercial permanece em landing.pt-BR.ts.
 export const preparacao = {
+  idiomas: { rotulo: "Idioma", ingles: "English", portugues: "Português (Brasil)" },
   pular: "Pular para o conteúdo",
   navegacao: "Navegação principal",
   inicio: "Página inicial",

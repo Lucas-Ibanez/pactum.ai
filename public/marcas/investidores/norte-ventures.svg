@@ -1,0 +1,46 @@
+<svg
+   version="1.1"
+   id="svg1"
+   width="1014.0267"
+   height="971.8667"
+   viewBox="0 0 1014.0267 971.8667"
+   sodipodi:docname="seta norte.eps"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="1014.0267"
+       height="971.8667"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="g1"
+     inkscape:groupmode="layer"
+     inkscape:label="1">
+    <g
+       id="group-R5">
+      <path
+         id="path2"
+         d="M 7605.21,7289.01 6170.3,6791.61 6573.47,6458.82 2451.03,1490.29 568.809,3048.35 H 0 V 0 H 555.102 V 2339.19 L 2523.81,709.582 l 4477.7,5396.028 374.25,-308.87 229.45,1492.27"
+         style="fill:#efd026;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(0.13333333,0,0,-0.13333333,0,971.86667)" />
+    </g>
+  </g>
+</svg>

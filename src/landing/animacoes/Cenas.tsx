@@ -1,7 +1,8 @@
+/* oxlint-disable jsx-a11y/no-noninteractive-tabindex -- O foco na região ilustrada interrompe o loop para quem navega por teclado. */
 import { useId, type ReactNode } from "react";
 import { motion, useTransform, type MotionValue } from "motion/react";
-import { textos } from "@/textos/landing.pt-BR";
-import { ControleCena, useRelogioCena } from "./SistemaCenas";
+import { useTextos } from "@/idioma/Idioma";
+import { useRelogioCena } from "./SistemaCenas";
 
 type Ponto = readonly [number, number];
 type Fase = { fase: MotionValue<number> };
@@ -146,6 +147,7 @@ function Rotulo({ x, y, children }: { x: number; y: number; children: ReactNode 
 }
 
 function Campus({ fase }: Fase) {
+  const textos = useTextos();
   const t = textos.animacoes.campus;
   return (
     <>
@@ -297,6 +299,7 @@ function Evidencias({ fase }: Fase) {
 }
 
 function Processo({ fase }: Fase) {
+  const textos = useTextos();
   return (
     <>
       <path d="M90 95H630" className="cena-rota" />
@@ -396,7 +399,8 @@ function Cena({
   children: (fase: MotionValue<number>) => ReactNode;
 }) {
   const id = useId();
-  const { ref, fase, executando, reduzir } = useRelogioCena(id);
+  const { ref, fase, executando, reduzir, interacao } = useRelogioCena(id, tipo === "campus");
+  const textos = useTextos();
   const t = textos.animacoes[tipo];
   return (
     <div
@@ -405,13 +409,15 @@ function Cena({
       data-cena={tipo}
       data-cena-ativa={executando}
       data-cena-reduzida={reduzir}
+      tabIndex={0}
+      aria-label={t.titulo}
+      {...interacao}
     >
       <svg viewBox={viewBox} role="img" aria-labelledby={`${id}-titulo ${id}-descricao`}>
         <title id={`${id}-titulo`}>{t.titulo}</title>
         <desc id={`${id}-descricao`}>{t.descricao}</desc>
         <g aria-hidden="true">{children(fase)}</g>
       </svg>
-      <ControleCena id={id} />
     </div>
   );
 }

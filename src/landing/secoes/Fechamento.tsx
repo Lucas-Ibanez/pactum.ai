@@ -1,7 +1,8 @@
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 import { Botao, Container, Revelar, Secao } from "@/landing/ui";
 
 export default function Fechamento() {
+  const textos = useTextos();
   const t = textos.fechamento;
   return (
     <Secao

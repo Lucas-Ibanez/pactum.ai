@@ -1,7 +1,9 @@
+import { Link } from "react-router";
 import { Container, Escalonar, Revelar, Secao, Selo } from "@/landing/ui";
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 
 export default function PorQue2035() {
+  const textos = useTextos();
   const t = textos.porQue2035;
 
   return (
@@ -33,10 +35,10 @@ export default function PorQue2035() {
         </Escalonar>
 
         <Revelar>
-          <a className="link-seta" href={t.fontes.href}>
+          <Link className="link-seta" to={t.fontes.href}>
             <span>{t.fontes.rotulo}</span>
             <span aria-hidden="true">↗</span>
-          </a>
+          </Link>
         </Revelar>
       </Container>
     </Secao>

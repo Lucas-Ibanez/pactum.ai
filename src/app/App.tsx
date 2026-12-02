@@ -1,15 +1,16 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import { Link, Route, Routes, useLocation } from "react-router";
-import { textos } from "@/textos/landing.pt-BR";
-import { preparacao } from "@/textos/preparacao.pt-BR";
+import { IdiomaProvider, useTextos, usePreparacao } from "@/idioma/Idioma";
 import PaginaLanding from "@/landing/PaginaLanding";
-import { Container, Botao, PainelMenu, Secao } from "@/landing/ui";
+import Cabecalho from "@/landing/Cabecalho";
+import { Container, Botao, Secao } from "@/landing/ui";
 
 function PaginaReservada({
   pagina,
 }: {
   pagina: "demo" | "noticia" | "bastidores" | "naoEncontrada";
 }) {
+  const preparacao = usePreparacao();
   const t = preparacao[pagina];
   return (
     <Secao aria-labelledby="pagina-titulo">
@@ -34,23 +35,14 @@ function PaginaReservada({
   );
 }
 
-export function App() {
-  const [menuAberto, setMenuAberto] = useState(false);
-  const botaoMenu = useRef<HTMLButtonElement>(null);
+function Aplicacao() {
+  const textos = useTextos();
+  const preparacao = usePreparacao();
   const { pathname, hash, key } = useLocation();
   useEffect(() => {
-    if (!menuAberto) return;
-    const fechar = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setMenuAberto(false);
-        botaoMenu.current?.focus();
-      }
-    };
-    window.addEventListener("keydown", fechar);
-    return () => window.removeEventListener("keydown", fechar);
-  }, [menuAberto]);
-  useEffect(() => {
     document.title = `${textos.cabecalho.marca} · ${pathname === "/" ? textos.hero.titulo : pathname === "/demo" ? preparacao.demo.titulo : pathname === "/2035" ? preparacao.noticia.titulo : pathname === "/bastidores" ? preparacao.bastidores.titulo : preparacao.naoEncontrada.titulo}`;
+  }, [pathname, textos, preparacao]);
+  useEffect(() => {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
     else window.scrollTo(0, 0);
   }, [pathname, hash, key]);
@@ -66,58 +58,7 @@ export function App() {
           <Link to={textos.faixa.link.href}>{textos.faixa.link.rotulo}</Link>
         </Container>
       </div>
-      <header className="cabecalho-envoltoria">
-        <Container className="cabecalho">
-          <Link to="/" aria-label={preparacao.inicio} onClick={() => setMenuAberto(false)}>
-            <img
-              src="/marca/pactum-horizontal-color.svg"
-              width="169"
-              height="40"
-              alt={textos.cabecalho.marca}
-            />
-          </Link>
-          <nav className="navegacao-desktop" aria-label={preparacao.navegacao}>
-            {textos.cabecalho.menu.map((link) => (
-              <Link key={link.href} to={link.href.startsWith("#") ? `/${link.href}` : link.href}>
-                {link.rotulo}
-              </Link>
-            ))}
-          </nav>
-          <Botao className="cabecalho-cta" href={textos.cabecalho.cta.href}>
-            {textos.cabecalho.cta.rotulo}
-            <span aria-hidden="true">↗</span>
-          </Botao>
-          <button
-            ref={botaoMenu}
-            type="button"
-            className="botao-menu"
-            aria-label={preparacao.navegacao}
-            aria-expanded={menuAberto}
-            aria-controls={menuAberto ? "menu-mobile" : undefined}
-            onClick={() => setMenuAberto(!menuAberto)}
-          >
-            <span aria-hidden="true" />
-            <span aria-hidden="true" />
-          </button>
-          <PainelMenu aberto={menuAberto}>
-            <nav aria-label={preparacao.navegacao}>
-              {textos.cabecalho.menu.map((link) => (
-                <Link
-                  key={link.href}
-                  onClick={() => setMenuAberto(false)}
-                  to={link.href.startsWith("#") ? `/${link.href}` : link.href}
-                >
-                  {link.rotulo}
-                  <span aria-hidden="true">↗</span>
-                </Link>
-              ))}
-              <Botao href={textos.cabecalho.cta.href} onClick={() => setMenuAberto(false)}>
-                {textos.cabecalho.cta.rotulo}
-              </Botao>
-            </nav>
-          </PainelMenu>
-        </Container>
-      </header>
+      <Cabecalho />
       <main id="conteudo" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<PaginaLanding />} />
@@ -156,5 +97,13 @@ export function App() {
         </Container>
       </footer>
     </>
+  );
+}
+
+export function App() {
+  return (
+    <IdiomaProvider>
+      <Aplicacao />
+    </IdiomaProvider>
   );
 }

@@ -4,6 +4,8 @@
 @import "../../design/branding/styles/tailwind-v4.theme.css";
 @import "./landing.css";
 @import "./cenas.css";
+@import "./header-relacoes.css";
+@import "./idioma.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

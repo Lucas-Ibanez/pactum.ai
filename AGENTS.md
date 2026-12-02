@@ -11,15 +11,17 @@
 - `src/landing/ui/` — primitivos compartilhados (Secao, Container, Botao, Selo, Revelar, Escalonar, Flutuar, MolduraProduto, BrilhoFundo). **Só o orquestrador edita.**
 - `src/landing/secoes/` — uma seção por arquivo (`Hero.tsx`, `Problema.tsx`…). Cada `section_builder` edita **apenas** o seu arquivo.
 - `src/landing/PaginaLanding.tsx` — monta as seções na ordem do conteúdo. Só o orquestrador edita.
-- `src/textos/landing.pt-BR.ts` — **fonte única dos textos.** Agentes não reescrevem copy; se faltar texto, reportam.
-- `src/textos/preparacao.pt-BR.ts` — mensagens da preparação, acessibilidade e rotas reservadas. Não usar para contornar a fonte de copy comercial.
-- `design/DNA.md` — direção de trabalho implementada mediante autorização de Lucas para construir. A revisão visual final continua pendente.
+- `src/textos/landing.en.ts` e `landing.pt-BR.ts` — catálogos completos; inglês é o idioma inicial oficial. Consumir por `useTextos()` de `src/idioma/Idioma.tsx`, nunca por import estático na UI. Preservar copy e paridade tipada.
+- `src/textos/preparacao.en.ts` e `preparacao.pt-BR.ts` — mensagens de acessibilidade, idiomas e rotas reservadas, via `usePreparacao()`. Não usar para contornar a copy comercial.
+- `design/DNA.md` — direção de trabalho implementada mediante autorização de Lucas. Revisão técnica visual EN/PT concluída; aprovação final de Lucas pendente.
 
 **Cenas animadas:** autorizadas por Lucas como ilustrações conceituais, sem simular
 interfaces ou medições reais. SVG + Motion em `src/landing/animacoes/`, com
-`SistemaCenas` limitando a execução a uma cena por viewport. Preservar controle
-de pausa no fluxo, suspensão fora da tela e redução de movimento. Descrições
-acessíveis e controles vêm de `textos.animacoes`.
+`SistemaCenas` limitando a execução a uma cena por viewport. Preservar redução
+de movimento e suspensão fora da tela. O campus mantém autoplay mesmo com hover/foco; cenas secundárias podem pausar por interação. Não reintroduzir botão de pausa removido a pedido de Lucas. Descrições
+acessíveis vêm de `textos.animacoes`.
+
+**Idiomas:** a página inicia em `en` a cada carregamento. O seletor do header usa somente bandeiras EUA/Brasil, com nomes acessíveis e `aria-pressed`. Idioma escolhido permanece na navegação interna; não reiniciar scroll ao trocar. Rotas, IDs e ativos não mudam com o idioma.
 
 **Stack:** Node 24, npm 11, React, TypeScript estrito, Vite, Tailwind CSS 4, React Router e Motion. Versões exatas em package.json e lockfile; instalar com npm ci. Fontes locais. Nenhuma API, segredo ou serviço externo obrigatório.
 

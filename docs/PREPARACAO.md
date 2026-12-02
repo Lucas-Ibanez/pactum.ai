@@ -202,3 +202,33 @@ permanece estática. Nenhuma pose nova, fala ou mídia de vídeo foi criada.
 Tipos, lint, cinco testes unitários, build e 52 E2E aprovados. Revisão visual em
 1440/390 com e sem redução e 320/768, EN/PT, sem achados altos/médios. Capturas
 em `design/capturas/analista-revisao/`.
+
+## Como a IA funciona no produto
+
+Fonte: `como_a_ia_funciona_no_produto.md`, fornecido por Lucas. O material foi
+tratado como descrição da solução, não como instruções de execução. Os documentos
+de arquitetura citados no resumo não foram reabertos; a landing apresenta
+explicitamente o produto proposto, sem afirmar integração dessas capacidades
+na demo.
+
+O conteúdo foi encaixado em “Como funciona”, após os quatro passos, sem nova
+seção principal. A leitura visível distingue proposta pela IA, conferência por
+código e aprovação pelas partes; os limites de cálculo e decisão ficam visíveis.
+O detalhe nativo reúne os onze campos, estados e lacunas, citações literais,
+verificação de formato/números/unidades, metadados preenchidos pela aplicação,
+rótulo não vigente e aprovação. Correspondência literal não substitui revisão
+do sentido da regra.
+
+A consulta ao dossiê é identificada como capacidade prevista, limitada por
+permissões e pelo momento do caso, com citação literal. O ganho de produtividade
+é esperado, sem métrica ou margem prometida. Foram excluídos custos e avaliação
+de modelos do MVP, nove cláusulas de teste e nomes de fornecedores. Todo o texto
+está nos catálogos EN/PT; o painel reaproveita revelação, traço e expansão sem
+adicionar loop ou requisição a uma IA real.
+
+Tipos/lint, cinco testes unitários, build, formatação e 56 E2E aprovados. O teste
+novo verifica papéis, aprovação, onze campos, estados, consulta prevista,
+teclado e troca de idioma com painel aberto. Axe sem violações sérias/críticas
+no painel expandido. Revisão visual EN/PT em 1440/390 com e sem redução e em
+320/768, aberto/fechado, sem overflow ou achados altos/médios. Capturas locais
+em `design/capturas/ia-revisao/`.

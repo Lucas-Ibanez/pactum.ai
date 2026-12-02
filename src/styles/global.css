@@ -9,6 +9,7 @@
 @import "./fluidez.css";
 @import "./argumentos.css";
 @import "./compacto.css";
+@import "./ia-produto.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

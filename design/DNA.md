@@ -105,7 +105,7 @@ a rolagem. A hero conserva composição e animação anteriores.
 | Faixa + cabeçalho | 01 / escuro + claro | Ficção, logo oficial, navegação e CTA da copy                  | Sem entrada; reorganizar navegação sem esconder destinos    |
 | Hero              | 02 + 03 / escuro    | Texto, campus isométrico animado e duas esteiras de marcas     | Revelar e loop vetorial contínuo; texto primeiro no celular |
 | Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho               | Escalonar; coluna única no celular                          |
-| Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links         | Escalonar; lista vertical no celular                        |
+| Como funciona     | 03 / claro          | Percurso de quatro passos e painel explicativo de IA           | Escalonar; lista vertical e detalhes no celular             |
 | Limites           | 02 / escuro         | Título e lead próximos a painel único com quatro limites       | Entrada escalonada; painel e lista empilhados no celular    |
 | Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                  | Escalonar; empilhar                                         |
 | Preço             | 03 / claro          | Preço e economia em destaque; premissas em painéis expansíveis | Barras em escala; detalhes e tabela empilhados no celular   |
@@ -276,6 +276,35 @@ com a aba oculta e com preferência de redução de movimento; nesses estados a
 ilustração permanece completa e estática. Não alternar poses. Essa autorização
 específica de Lucas prevalece sobre a orientação anterior de não animar
 continuamente a personagem na jornada da demo.
+
+## Como a IA apoia o produto
+
+Na seção existente **Como funciona**, depois dos quatro passos, inserir um
+painel editorial integrado ao percurso, com título e explicação visíveis. As
+referências 03 e 02 mostram agrupamento em superfícies com hierarquia clara
+[observado nos quadros]; o painel é uma adaptação da Pactum, sem reproduzir
+elementos reconhecíveis ou simular uma interface do produto.
+
+A leitura principal distingue três responsabilidades: IA propõe uma ficha
+apoiada na cláusula e sinaliza lacunas; o código verifica a proposta; as partes
+aprovam a regra. A ressalva de que a IA não calcula nem autoriza decisões fica
+visível. A proposta é identificada como não vigente até aprovação. Um detalhe
+nativo, com rótulo claro, concentra os campos, os estados encontrado/ausente/
+ambíguo, trechos e perguntas para revisão, as verificações e a consulta futura
+ao dossiê com citações e permissões; esta última é apresentada como hipótese.
+O conteúdo deve falar da solução proposta, sem confundir o produto com a demo.
+
+Composição [inferida]: superfície clara de borda sutil e raio de até 16 px,
+hierarquia alinhada à esquerda e três etapas conectadas por filete em íris.
+Texto e estados mantêm contraste AA; íris não comunica cumprimento. No desktop,
+agrupar as responsabilidades em três colunas; no celular, empilhar na ordem de
+leitura. A expansão deve ser acessível por teclado, preservar os textos em
+EN/PT-BR e permanecer aberta ao trocar idioma. Em 320/390 px, evitar overflow.
+
+Movimento [inferido]: reutilizar `Revelar`, `TracoRolagem` e `Detalhes` sem
+adicionar loop. Não colocar conteúdo de revelação por viewport dentro do detalhe
+fechado. Redução de movimento apresenta o conteúdo expandido imediatamente;
+o texto continua legível e nenhuma informação depende de movimento.
 
 ## 10. Decisões para Lucas
 

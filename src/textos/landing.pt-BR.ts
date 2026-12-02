@@ -131,6 +131,80 @@ export const textos = {
 
   comoFunciona: {
     titulo: "Da cláusula à ação, com evidência em cada passo.",
+    ia: {
+      rotulo: "IA no produto proposto",
+      titulo: "A IA prepara uma proposta para revisão.",
+      lead: "A partir de uma cláusula, a IA propõe uma ficha de regra com trechos do acordo, lacunas e perguntas para o revisor. A proposta não entra em vigor sem a aprovação das partes.",
+      fluxo: [
+        {
+          id: "propor",
+          titulo: "IA propõe",
+          texto: "Organiza os campos e aponta o que foi encontrado, está ausente ou é ambíguo.",
+        },
+        {
+          id: "verificar",
+          titulo: "Código confere",
+          texto: "Valida o formato e confere citações literais, números e unidades.",
+        },
+        {
+          id: "aprovar",
+          titulo: "As partes aprovam",
+          texto: "O rascunho fica separado da regra vigente até a aprovação.",
+        },
+      ],
+      limite:
+        "Volumes, saldos e prazos são calculados por código. Aprovações, autorizações e controvérsias continuam com os responsáveis. A IA não cria penalidades nem conclui dano.",
+      detalhes: {
+        titulo: "Entenda os campos, as verificações e a consulta ao dossiê",
+        camposTitulo: "O que a IA propõe na ficha",
+        campos: [
+          "Ponto de medição",
+          "Período",
+          "Unidade",
+          "Fronteira",
+          "Regra normal",
+          "Regra de alerta",
+          "Gatilho",
+          "Fonte",
+          "Tratamento de dado ausente",
+          "Consequência",
+          "Responsáveis",
+        ],
+        estadosTitulo: "Cada campo mostra seu lastro e suas lacunas",
+        estados: [
+          {
+            id: "encontrado",
+            titulo: "Encontrado",
+            texto: "Aponta o trecho literal que sustenta o campo e uma pergunta para o revisor.",
+          },
+          {
+            id: "ausente",
+            titulo: "Ausente",
+            texto:
+              "Sinaliza a informação que falta e uma pergunta ao revisor, sem completá-la por suposição.",
+          },
+          {
+            id: "ambiguo",
+            titulo: "Ambíguo",
+            texto: "Mostra o trecho e a dúvida de interpretação que precisa ser resolvida.",
+          },
+        ],
+        verificacaoTitulo: "Conferência antes da aprovação",
+        verificacao:
+          "O código valida o formato e busca cada citação exatamente na cláusula. Se o trecho não existir, sinaliza “trecho não localizado, não verificável”. Números e unidades precisam corresponder ao texto citado. Essa conferência não substitui a revisão do sentido da regra.",
+        proposta: "Proposta — não vigente; exige aprovação das partes.",
+        aprovacao:
+          "A proposta aparece ao lado da ficha aprovada, sem substituí-la automaticamente. A regra só passa a valer após a aprovação das partes. Modelo, data e versão são registrados pela aplicação, nunca inventados pela IA.",
+        consultaTitulo: "Consulta ao dossiê · capacidade prevista no produto",
+        consulta:
+          "O produto proposto também prevê perguntas sobre o dossiê do acordo, respondidas com citação literal. A aplicação limita o acesso ao que cada parte pode ver e ao momento do caso; a resposta não deve revelar informação fora desse recorte.",
+        salvaguarda:
+          "O texto do acordo é tratado como fonte de dados. Comandos embutidos nele não devem alterar as salvaguardas de validação e aprovação.",
+        beneficioTitulo: "Onde isso ajuda",
+        beneficio:
+          "O ganho esperado está em reduzir o rascunho manual, expor ambiguidades mais cedo e reutilizar regras revisadas. A redução do custo de servir também depende de dados autorizados e padronizados.",
+      },
+    },
     passos: [
       {
         n: "01",

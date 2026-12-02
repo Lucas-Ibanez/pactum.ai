@@ -97,6 +97,80 @@ export const textos = {
   },
   comoFunciona: {
     titulo: "From clause to action, with evidence at every step.",
+    ia: {
+      rotulo: "AI in the proposed product",
+      titulo: "AI prepares a draft you can review.",
+      lead: "Starting from a clause, AI proposes a rule record with supporting excerpts, gaps and questions for review. The draft does not take effect without the parties’ approval.",
+      fluxo: [
+        {
+          id: "propor",
+          titulo: "AI proposes",
+          texto: "Structures the fields and flags what is found, missing or ambiguous.",
+        },
+        {
+          id: "verificar",
+          titulo: "Code checks",
+          texto: "Validates the format and checks exact quotations, numbers and units.",
+        },
+        {
+          id: "aprovar",
+          titulo: "The parties approve",
+          texto: "The draft stays separate from the active rule until approval.",
+        },
+      ],
+      limite:
+        "Volumes, balances and deadlines are calculated by code. Approval, authorization and disputes stay with the responsible people. AI imposes no penalties and determines no damage.",
+      detalhes: {
+        titulo: "Explore the fields, checks and dossier queries",
+        camposTitulo: "What AI proposes in the record",
+        campos: [
+          "Measurement point",
+          "Period",
+          "Unit",
+          "Boundary",
+          "Normal rule",
+          "Alert rule",
+          "Trigger",
+          "Source",
+          "Missing-data treatment",
+          "Consequence",
+          "Responsible parties",
+        ],
+        estadosTitulo: "Each field exposes its evidence and gaps",
+        estados: [
+          {
+            id: "encontrado",
+            titulo: "Found",
+            texto: "Points to the exact supporting excerpt and a question for the reviewer.",
+          },
+          {
+            id: "ausente",
+            titulo: "Missing",
+            texto:
+              "Flags the missing information and a question for the reviewer, without filling it in by assumption.",
+          },
+          {
+            id: "ambiguo",
+            titulo: "Ambiguous",
+            texto: "Shows the excerpt and the interpretation question that needs to be resolved.",
+          },
+        ],
+        verificacaoTitulo: "Checks before approval",
+        verificacao:
+          "Code validates the format and looks for each exact quotation in the clause. If it cannot locate the excerpt, it flags “excerpt not found, unverifiable”. Numbers and units must match the quoted text. These checks do not replace review of the rule’s meaning.",
+        proposta: "Draft — not in force; requires the parties’ approval.",
+        aprovacao:
+          "The proposal appears beside the approved record, without replacing it automatically. The rule only takes effect after the parties approve it. The application records the model, date and version; AI does not invent them.",
+        consultaTitulo: "Dossier queries · planned product capability",
+        consulta:
+          "The proposed product also includes questions about the agreement dossier, answered with exact quotations. The application restricts access to what each party may see and to the relevant point in the case; answers must not disclose information outside that scope.",
+        salvaguarda:
+          "Agreement text is treated as source material. Commands embedded in it must not change validation and approval safeguards.",
+        beneficioTitulo: "Where this helps",
+        beneficio:
+          "The intended gains are less manual drafting, earlier visibility of ambiguity and reuse of reviewed rules. Lower delivery costs also depend on authorized, standardized data.",
+      },
+    },
     passos: [
       {
         n: "01",

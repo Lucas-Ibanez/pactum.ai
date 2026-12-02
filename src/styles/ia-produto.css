@@ -1,0 +1,238 @@
+/* Explicação editorial do produto, ligada à especificação das regras. */
+.ia-produto-entrada {
+  margin-top: 32px;
+}
+.ia-produto {
+  padding: 28px;
+  border: 1px solid rgb(91 70 178 / 0.25);
+  border-radius: 16px;
+  background: var(--p-selection);
+}
+.ia-produto-abertura {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 32px;
+}
+.ia-produto-rotulo {
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--p-primary);
+  border-color: rgb(91 70 178 / 0.25);
+  background: var(--p-surface);
+  margin-bottom: 16px;
+}
+.ia-produto-intro h3 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  max-width: 32ch;
+}
+.ia-produto-intro > p {
+  font-size: 14px;
+  line-height: 23px;
+  margin-top: 12px;
+  max-width: 60ch;
+  color: var(--p-text-muted);
+}
+.ia-percurso {
+  min-width: 0;
+}
+.ia-percurso-traco {
+  margin-bottom: 20px;
+  background: var(--p-border);
+}
+.ia-fluxo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ia-fluxo > li {
+  position: relative;
+  padding: 20px 16px;
+  border: 1px solid var(--p-border);
+  border-radius: 12px;
+  background: var(--p-surface);
+}
+.ia-fluxo > li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--p-primary);
+  border-radius: 50%;
+  background: var(--p-surface);
+  position: absolute;
+  top: -25px;
+  left: 16px;
+}
+.ia-fluxo h4 {
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.ia-fluxo p {
+  font-size: 12px;
+  line-height: 20px;
+  color: var(--p-text-muted);
+}
+.ia-produto-limite {
+  padding-top: 20px;
+  margin-top: 24px;
+  border-top: 1px solid var(--p-border);
+  color: var(--p-text);
+  font-size: 12px;
+  line-height: 21px;
+}
+.ia-produto .ia-detalhes {
+  margin-top: 20px;
+  background: var(--p-surface);
+  border-color: var(--p-border);
+}
+.ia-detalhes > summary {
+  padding: 18px 20px;
+}
+.ia-detalhes > summary > h4 {
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 500;
+}
+.ia-detalhes-conteudo {
+  padding: 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px 40px;
+}
+.ia-detalhes-conteudo h4 {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+.ia-detalhes-conteudo p {
+  font-size: 14px;
+  line-height: 24px;
+  color: var(--p-text-muted);
+}
+.ia-detalhes-conteudo p + p {
+  margin-top: 16px;
+}
+.ia-campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.ia-campos > li {
+  border: 1px solid var(--p-border);
+  border-radius: 6px;
+  background: var(--p-canvas);
+  padding: 5px 8px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--p-text-muted);
+}
+.ia-estados {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+.ia-estados > div {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 16px;
+}
+.ia-estados dt {
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--p-text);
+}
+.ia-estados dd {
+  font-size: 12px;
+  line-height: 20px;
+  color: var(--p-text-muted);
+  margin: 0;
+}
+.ia-validacao-bloco {
+  grid-row: span 2;
+}
+.ia-detalhes-conteudo .ia-proposta {
+  padding: 16px;
+  border: 1px solid var(--p-border);
+  border-radius: 8px;
+  color: var(--p-text);
+  background: var(--p-canvas);
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.ia-detalhes-conteudo .ia-salvaguarda {
+  border-top: 1px solid var(--p-border);
+  padding-top: 16px;
+  font-size: 12px;
+  line-height: 21px;
+}
+.ia-beneficio-bloco {
+  border-top: 1px solid var(--p-border);
+  padding-top: 20px;
+}
+@media (max-width: 1023px) {
+  .ia-produto-abertura {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .ia-produto-intro h3 {
+    max-width: none;
+  }
+  .ia-produto-intro > p {
+    max-width: 80ch;
+  }
+  .ia-detalhes-conteudo {
+    gap: 28px;
+    padding: 24px;
+  }
+  .ia-estados > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}
+@media (max-width: 767px) {
+  .ia-produto {
+    padding: 24px 20px;
+  }
+  .ia-produto-intro h3 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+  .ia-fluxo {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .ia-fluxo > li {
+    padding: 16px;
+  }
+  .ia-fluxo > li::before {
+    display: none;
+  }
+  .ia-produto-limite {
+    margin-top: 20px;
+  }
+  .ia-detalhes > summary {
+    gap: 16px;
+    padding-inline: 16px;
+  }
+  .ia-detalhes-conteudo {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 24px 16px;
+  }
+  .ia-validacao-bloco {
+    grid-row: auto;
+  }
+}

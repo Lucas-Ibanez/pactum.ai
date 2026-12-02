@@ -1,5 +1,14 @@
 import { LinkDestino } from "@/landing/ui/navegacao";
-import { Container, Escalonar, FocoRolagem, Revelar, Secao, TracoRolagem } from "@/landing/ui";
+import {
+  Container,
+  Detalhes,
+  Escalonar,
+  FocoRolagem,
+  Revelar,
+  Secao,
+  Selo,
+  TracoRolagem,
+} from "@/landing/ui";
 import { CenaProcesso } from "@/landing/animacoes";
 import { useTextos } from "@/idioma/Idioma";
 
@@ -52,6 +61,75 @@ export default function ComoFunciona() {
             ))}
           </Escalonar>
         </div>
+
+        <Revelar className="ia-produto-entrada">
+          <aside className="ia-produto" aria-labelledby="ia-produto-titulo">
+            <div className="ia-produto-abertura">
+              <div className="ia-produto-intro">
+                <Selo className="ia-produto-rotulo">{t.ia.rotulo}</Selo>
+                <h3 id="ia-produto-titulo">{t.ia.titulo}</h3>
+                <p>{t.ia.lead}</p>
+              </div>
+
+              <div className="ia-percurso">
+                <TracoRolagem className="ia-percurso-traco" />
+                <ol className="ia-fluxo">
+                  {t.ia.fluxo.map((papel) => (
+                    <li key={papel.id} data-ia-papel={papel.id}>
+                      <h4>{papel.titulo}</h4>
+                      <p>{papel.texto}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </div>
+
+            <p className="ia-produto-limite">{t.ia.limite}</p>
+
+            <Detalhes className="ia-detalhes" resumo={<h4>{t.ia.detalhes.titulo}</h4>}>
+              <div className="ia-detalhes-conteudo">
+                <div className="ia-campos-bloco">
+                  <h4>{t.ia.detalhes.camposTitulo}</h4>
+                  <ul className="ia-campos">
+                    {t.ia.detalhes.campos.map((campo) => (
+                      <li key={campo}>{campo}</li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="ia-estados-bloco">
+                  <h4>{t.ia.detalhes.estadosTitulo}</h4>
+                  <dl className="ia-estados">
+                    {t.ia.detalhes.estados.map((estado) => (
+                      <div key={estado.id} data-ia-estado={estado.id}>
+                        <dt>{estado.titulo}</dt>
+                        <dd>{estado.texto}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+
+                <div className="ia-validacao-bloco">
+                  <h4>{t.ia.detalhes.verificacaoTitulo}</h4>
+                  <p>{t.ia.detalhes.verificacao}</p>
+                  <p className="ia-proposta">{t.ia.detalhes.proposta}</p>
+                  <p>{t.ia.detalhes.aprovacao}</p>
+                  <p className="ia-salvaguarda">{t.ia.detalhes.salvaguarda}</p>
+                </div>
+
+                <div className="ia-consulta-bloco">
+                  <h4>{t.ia.detalhes.consultaTitulo}</h4>
+                  <p>{t.ia.detalhes.consulta}</p>
+                </div>
+
+                <div className="ia-beneficio-bloco">
+                  <h4>{t.ia.detalhes.beneficioTitulo}</h4>
+                  <p>{t.ia.detalhes.beneficio}</p>
+                </div>
+              </div>
+            </Detalhes>
+          </aside>
+        </Revelar>
       </Container>
     </Secao>
   );

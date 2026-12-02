@@ -141,3 +141,8 @@ mesma página e o salto para conteúdo continuam na guia atual.
 O convite final apresenta Laura Narume na pose `apresentando`, com as imagens
 WebP originais de `design/analista/` importadas pelo Vite. A flutuação sutil
 compartilha o coordenador de cenas e para fora da tela ou com redução de movimento.
+
+“Como funciona” também explica o papel da IA no produto proposto: ficha em
+rascunho com trechos e lacunas, conferência por código e aprovação pelas partes.
+O aprofundamento inclui consulta prevista ao dossiê com citações e limites de
+acesso. A página não apresenta fornecedores, custos ou testes do MVP como oferta.

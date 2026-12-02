@@ -66,7 +66,8 @@ Secao, Container, Botao, Selo e MolduraProduto formam a base compartilhada.
 Quatro cartões para os passos; três para os papéis. Comparação de custo em duas
 colunas, empilhadas no celular, com ressalvas sempre visíveis.
 Faixa de ficção em todas as rotas, sem botão de fechar. Menu só ganha âncoras
-quando as seções existirem. Laura pertence à jornada da demo, não à decoração.
+quando as seções existirem. Laura conduz a jornada da demo e aparece no convite
+de fechamento a pedido de Lucas, identificada como personagem fictícia.
 Por pedido de Lucas, o hero agora usa uma cena vetorial isométrica conceitual de
 um mini-datacenter, água, comunidade e acordo. A antiga faixa W1/F1/T1 deu lugar
 a duas esteiras de marcas monocromáticas: empresas e investidores do cenário
@@ -110,7 +111,7 @@ a rolagem. A hero conserva composição e animação anteriores.
 | Preço             | 03 / claro          | Preço e economia em destaque; premissas em painéis expansíveis | Barras em escala; detalhes e tabela empilhados no celular   |
 | Por que 2035      | 02 / escuro         | Tese, linha de tempo e quatro sinais com detalhes expansíveis  | Revelar em sequência; grade 2×2 vira coluna no celular      |
 | Notícia           | 01 / claro          | Data, título editorial, linha e link                           | Revelar; largura de leitura restrita                        |
-| Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                               | Sem loop; alvo de 44 px                                     |
+| Fechamento        | 02 / escuro         | Chamada e CTA à esquerda; Laura apresentando à direita         | Loop sutil [inferido]; imagem abaixo do CTA no celular      |
 | Rodapé            | 03 / claro          | Assinatura, links, nota sintética                              | Sem animação; links em linhas no celular                    |
 
 ## Idiomas e datacenter contínuo
@@ -251,6 +252,30 @@ imediato. Não usar revelação dependente de viewport dentro de conteúdo fecha
 Em 320/390 px, preservar leitura e evitar overflow; em desktop, manter grade
 e contraste da marca. Fontes e páginas de destino abrem em nova guia com aviso
 acessível; âncoras da página continuam navegando na guia atual.
+
+## Laura no convite de fechamento
+
+Lucas autorizou a presença de Laura na landing e pediu um loop suave para a
+imagem nesta seção. A pose `apresentando` é adequada ao convite: sua mão se
+estende para a chamada à esquerda, sem espelhamento. A pose `boas_vindas` é
+voltada à abertura da jornada. Usar os WebP originais 512/1024 de
+`design/analista/` por importação Vite e `srcset`; manter proporção quadrada,
+transparência e arquivo intactos, sem recorte, recoloração ou outra pose.
+
+Composição [inferida]: texto e CTA mantêm prioridade à esquerda; retrato à
+direita, aproximadamente 300 px no desktop e 200 px no celular, com o nome e
+papel de guia fictícia da demo legíveis em EN/PT. No celular, posicionar o
+retrato abaixo do CTA. Reservar espaço para evitar salto e manter a imagem
+completa em todas as larguras. Identificar o retrato em texto alternativo; não
+simular fala, movimento de lábios, confirmação de obrigação ou interface real.
+
+Movimento [inferido]: um deslocamento vertical suave de até 4 px em ciclo de
+aproximadamente 7 s, aplicado à ilustração inteira via Motion e coordenado pelo
+`SistemaCenas`, sem outro loop de cena simultâneo. Suspender fora da viewport,
+com a aba oculta e com preferência de redução de movimento; nesses estados a
+ilustração permanece completa e estática. Não alternar poses. Essa autorização
+específica de Lucas prevalece sobre a orientação anterior de não animar
+continuamente a personagem na jornada da demo.
 
 ## 10. Decisões para Lucas
 

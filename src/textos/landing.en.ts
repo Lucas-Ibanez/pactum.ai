@@ -411,6 +411,12 @@ export const textos = {
     link: { rotulo: "Read the story", href: "/2035" },
   },
   fechamento: {
+    analista: {
+      nome: "Laura Narume",
+      papel: "Pactum analyst · fictional character",
+      convite: "Your guide through the case presentation.",
+      alt: "Illustrated portrait of Laura Narume, Pactum analyst (fictional character)",
+    },
     titulo: "See a month-end close from start to finish.",
     cta: { rotulo: "Explore the Campus Horizonte case", href: "/demo" },
   },

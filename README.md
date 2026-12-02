@@ -137,3 +137,7 @@ abertos e preserva essa escolha ao trocar o idioma. O movimento de entrada usa
 somente transform e respeita redução. `LinkDestino` abre fontes e outras páginas
 em nova guia, com `noopener noreferrer` e descrição acessível; atalhos dentro da
 mesma página e o salto para conteúdo continuam na guia atual.
+
+O convite final apresenta Laura Narume na pose `apresentando`, com as imagens
+WebP originais de `design/analista/` importadas pelo Vite. A flutuação sutil
+compartilha o coordenador de cenas e para fora da tela ou com redução de movimento.

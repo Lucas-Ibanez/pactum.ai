@@ -538,3 +538,83 @@
     font-size: 11px;
   }
 }
+/* A guia participa do convite sem disputar a hierarquia com o CTA. */
+.fechamento-com-guia .fechamento-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 56px;
+}
+.fechamento-com-guia .fechamento-marca {
+  opacity: 0.045;
+}
+.fechamento-com-guia .fechamento-guia {
+  width: 300px;
+  max-width: 100%;
+  justify-self: center;
+}
+.fechamento-com-guia .fechamento-guia figure {
+  margin: 0;
+}
+.analista-convite {
+  width: 100%;
+  aspect-ratio: 1;
+  background: radial-gradient(ellipse at 52% 50%, rgb(184 166 255 / 0.1), transparent 68%);
+}
+.analista-convite > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.fechamento-guia figcaption {
+  margin-top: 16px;
+  text-align: center;
+}
+.fechamento-guia-nome {
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 500;
+  color: white;
+}
+.fechamento-guia-papel {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 20px;
+  color: var(--p-border);
+}
+.fechamento-guia-convite {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 20px;
+  color: var(--p-accent);
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .fechamento-com-guia .fechamento-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: 24px;
+  }
+  .fechamento-com-guia .fechamento-guia {
+    width: 260px;
+  }
+  .fechamento-com-guia h2 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+}
+@media (max-width: 767px) {
+  .fechamento-com-guia .fechamento-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .fechamento-com-guia .fechamento-guia {
+    width: 200px;
+  }
+  .fechamento-com-guia .fechamento-marca {
+    opacity: 0.035;
+  }
+  .fechamento-guia figcaption {
+    margin-top: 12px;
+  }
+}

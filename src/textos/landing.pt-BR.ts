@@ -447,6 +447,12 @@ export const textos = {
   },
 
   fechamento: {
+    analista: {
+      nome: "Laura Narume",
+      papel: "Analista da Pactum · personagem fictícia",
+      convite: "Sua guia na apresentação do caso.",
+      alt: "Retrato ilustrado de Laura Narume, analista da Pactum (personagem fictícia)",
+    },
     titulo: "Veja um fechamento de mês do começo ao fim.",
     cta: { rotulo: "Explorar o caso Campus Horizonte", href: "/demo" },
   },

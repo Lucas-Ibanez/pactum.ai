@@ -183,3 +183,22 @@ sérias ou críticas com painéis fechados e abertos. O percentual de 1,9% fica
 somente com suas premissas no corpo do painel, evitando leitura sem denominador.
 Evidências locais: `design/capturas/compactacao/` (inventário de preservação) e
 `design/capturas/compactacao-revisao/` (revisão visual).
+
+## Laura no convite à demo
+
+Por solicitação de Lucas, a analista agora aparece no fechamento como guia da
+apresentação. Foi escolhida a pose `apresentando`: mão aberta em direção ao
+convite, sem sinal de aprovação geral. A imagem é usada inteira, sem espelhar,
+recortar ou alterar os arquivos de `design/analista/`. Essa autorização específica
+para o CTA e seu loop está registrada no DNA; a jornada da demo segue independente.
+
+WebP 512/1024 com importações Vite e `srcset`, carregamento tardio e espaço
+quadrado reservado. Nome, papel fictício, convite e alt vêm dos catálogos EN/PT.
+O retrato fica à direita no desktop e abaixo do CTA no celular. Movimento de até
+4 px em 7 s usa `useRelogioCena`, preservando apenas um alvo de cena ativo,
+pausa fora da tela, aba oculta e preferência de redução de movimento. A legenda
+permanece estática. Nenhuma pose nova, fala ou mídia de vídeo foi criada.
+
+Tipos, lint, cinco testes unitários, build e 52 E2E aprovados. Revisão visual em
+1440/390 com e sem redução e 320/768, EN/PT, sem achados altos/médios. Capturas
+em `design/capturas/analista-revisao/`.

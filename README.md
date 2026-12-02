@@ -119,3 +119,7 @@ Primitivos compartilhados em `src/landing/ui/ritmo.tsx`; composição e restriç
 em `design/DNA.md`. A redução de movimento torna tudo estático e visível.
 O header tem espaço reservado no fluxo e uma superfície animada separada do
 texto para expandir sem saltos ou quebra temporária da navegação.
+
+As seções 05/06 têm evidências com links diretos, hipóteses de 2035 identificadas,
+memória de custos e uma figura hídrica sintética. Fontes e limites editoriais em
+[docs/FONTES-05-06.md](docs/FONTES-05-06.md).

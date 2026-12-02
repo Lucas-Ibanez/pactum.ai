@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { Container, Escalonar, Revelar, Secao, Selo, TracoRolagem } from "@/landing/ui";
+import { Container, Escalonar, Medidor, Revelar, Secao, Selo, TracoRolagem } from "@/landing/ui";
 import { useTextos } from "@/idioma/Idioma";
 
 export default function PorQue2035() {
@@ -12,6 +12,7 @@ export default function PorQue2035() {
       data-secao="por-que-2035"
       aria-labelledby="por-que-2035-titulo"
       tom="escuro"
+      className="contexto-fundamentado"
     >
       <Container>
         <Revelar className="secao-cabecalho">
@@ -19,6 +20,25 @@ export default function PorQue2035() {
             06
           </span>
           <h2 id="por-que-2035-titulo">{t.titulo}</h2>
+          <p className="lead">{t.lead}</p>
+        </Revelar>
+
+        <Revelar className="contexto-ponte">
+          <div className="ponte-marcos">
+            <div className="ponte-marco">
+              <p className="ponte-ano">{t.ponte.origem}</p>
+              <p>{t.ponte.origemRotulo}</p>
+            </div>
+            <div className="ponte-vinculo" aria-hidden="true">
+              <TracoRolagem className="ponte-traco" />
+              <span>→</span>
+            </div>
+            <div className="ponte-marco">
+              <p className="ponte-ano">{t.ponte.destino}</p>
+              <p>{t.ponte.destinoRotulo}</p>
+            </div>
+          </div>
+          <p className="ponte-texto">{t.ponte.texto}</p>
         </Revelar>
 
         <div className="contexto-percurso">
@@ -27,17 +47,70 @@ export default function PorQue2035() {
             {t.mudancas.map((mudanca, index) => (
               <article className="contexto-item" data-contexto={index} key={mudanca.titulo}>
                 <Selo className="contexto-tipo">{mudanca.tipo}</Selo>
+                <div className="contexto-sinal">
+                  <p className="contexto-metrica">{mudanca.sinal}</p>
+                  <p className="contexto-unidade">{mudanca.unidade}</p>
+                </div>
                 <div className="contexto-texto">
                   <h3>{mudanca.titulo}</h3>
                   <p>{mudanca.texto}</p>
                 </div>
-                <p className="contexto-base">{mudanca.base}</p>
+                <a className="fonte-evidencia" href={mudanca.fonte.href}>
+                  {mudanca.fonte.rotulo}
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <div className="contexto-hipotese">
+                  <p className="contexto-hipotese-rotulo">{t.hipoteseRotulo}</p>
+                  <p className="contexto-base">{mudanca.base}</p>
+                </div>
               </article>
             ))}
           </Escalonar>
         </div>
 
-        <Revelar>
+        <Revelar className="janela-cenario">
+          <figure aria-labelledby="janela-titulo" aria-describedby="janela-legenda">
+            <figcaption className="janela-intro">
+              <Selo>{t.janela.tipo}</Selo>
+              <h3 id="janela-titulo">{t.janela.titulo}</h3>
+              <p>{t.janela.descricao}</p>
+            </figcaption>
+            <div className="janela-linhas">
+              {(["mensal", "alerta"] as const).map((periodo) => {
+                const janela = t.janela[periodo];
+                return (
+                  <div className="janela-linha" data-janela={periodo} key={periodo}>
+                    <div className="janela-cabecalho">
+                      <p>{janela.rotulo}</p>
+                      <p className="janela-valor">{janela.valor}</p>
+                    </div>
+                    <div className="janela-trilho" aria-hidden="true">
+                      <Medidor className="janela-medidor">
+                        <span
+                          className="janela-barra"
+                          style={{ width: periodo === "mensal" ? "86.6667%" : "100%" }}
+                        />
+                      </Medidor>
+                      {periodo === "alerta" && (
+                        <span className="janela-orcamento" style={{ left: "87.5%" }} />
+                      )}
+                    </div>
+                    <p className="janela-estado">
+                      <span aria-hidden="true">{periodo === "alerta" ? "△" : "—"}</span>
+                      {janela.estado}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+            <p className="janela-legenda" id="janela-legenda">
+              {t.janela.legenda}
+            </p>
+          </figure>
+        </Revelar>
+
+        <Revelar className="contexto-ressalva">
+          <p>{t.dependencia}</p>
           <Link className="link-seta" to={t.fontes.href}>
             <span>{t.fontes.rotulo}</span>
             <span aria-hidden="true">↗</span>

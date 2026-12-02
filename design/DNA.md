@@ -107,8 +107,8 @@ a rolagem. A hero conserva composição e animação anteriores.
 | Como funciona     | 03 / claro          | Percurso animado único e quatro passos 01–04 com links        | Escalonar; lista vertical no celular                        |
 | Limites           | 02 / escuro         | Título e lead próximos a painel único com quatro limites      | Entrada escalonada; painel e lista empilhados no celular    |
 | Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                 | Escalonar; empilhar                                         |
-| Preço             | 03 / claro          | Valor, implantação, comparação, ressalvas; mercado secundário | Sem contador na primeira versão; empilhar comparação        |
-| Por que 2035      | 02 / escuro         | Três mudanças com distinção de fato/projeção/hipótese         | Revelar; ordem linear                                       |
+| Preço             | 03 / claro          | Preço, comparação detalhável, benefícios e limites econômicos | Barras em escala; cartões e tabela empilhados no celular    |
+| Por que 2035      | 02 / escuro         | Tese, linha de tempo, quatro evidências e teste do cenário    | Revelar em sequência; grade 2×2 vira coluna no celular      |
 | Notícia           | 01 / claro          | Data, título editorial, linha e link                          | Revelar; largura de leitura restrita                        |
 | Fechamento        | 02 / escuro         | Chamada curta e um CTA para demo                              | Sem loop; alvo de 44 px                                     |
 | Rodapé            | 03 / claro          | Assinatura, links, nota sintética                             | Sem animação; links em linhas no celular                    |
@@ -177,6 +177,49 @@ interpola por `scaleY` e o conteúdo acompanha por `translateY`. A navegação s
 reaparece quando há largura, sempre com contraste completo. Largura, cores,
 limiares 120/48 px e forma da cápsula continuam os mesmos; a transição de largura
 preexistente é preservada para manter a dinâmica pedida por Lucas.
+
+## Evidências e vantagem econômica nas seções 05 e 06
+
+Os nove quadros das referências locais foram revistos para este refinamento:
+na referência 03, blocos claros delimitados e números ganham destaque por
+escala e respiro; na 02, painéis escuros e pequenos grupos de conteúdo criam
+uma hierarquia sobre superfície contínua [observado nos quadros]. O movimento
+proposto a seguir é [inferido] a partir de quadros estáticos: não foi medida
+a duração nem o easing dos vídeos. Aplicar somente grafite, neutros, íris e
+lilás Pactum, sem copiar interfaces, marcas ou ilustrações das referências.
+
+**05 — Quem paga e quanto.** Abrir com uma frase curta sobre proprietário e
+destinatários do registro. Preservar duas colunas: valor e implantação numa
+placa contrastante; comparação anual e ressalva numa superfície clara contígua.
+A economia de três anos deve ter destaque, mas sempre junto da identificação
+de hipótese do cenário. Os valores finais permanecem textuais e visíveis.
+Usar uma tabela acessível em detalhes nativos para mostrar os três anos e os
+US$ 50 mil internos retidos, com colunas e cabeçalhos claros; no celular,
+empilhar ou permitir rolagem apenas da tabela sem cortar conteúdo. Reunir três
+razões em cartões de densidade moderada com links à evidência pertinente.
+Apresentar a proporção do referencial voluntário de Nova York junto das
+premissas (15 anos e 100 MW) e sem indicar retorno ou economia garantida.
+Mercado aritmético fica secundário e identificado como hipótese não validada.
+
+**06 — Por que 2035.** Começar com uma tese breve e a relação entre vigência
+de obrigações, dados e transferência. Uma linha de tempo 2026→2035 organiza
+o contexto sem transformar a ficção em fato. Usar quatro cartões em grade 2×2,
+cada um com rótulo de natureza, evidência concisa e link direto à fonte: a
+amostra da FAS, Lancaster e seus sucessores, relato europeu e água. Uma área
+separada explicita a hipótese de 2035. O exemplo de água do Campus Horizonte
+compara mês e período de alerta com valores, unidades e limites textuais, e
+deve ser rotulado como cenário sintético. As mesmas cores de marca nunca são
+usadas para afirmar cumprimento de obrigação.
+
+**Ritmo, movimento e leitura.** Os cards e métricas se revelam em ordem de
+leitura [inferido]; traços e barras crescem por `transform` usando os
+primitivos existentes [inferido]. Um pequeno deslocamento de elementos
+gráficos decorativos pode responder à rolagem [inferido]. Sem contador que
+oculte dados, sem loops novos, sem pin nem rolagem sequestrada. Em redução de
+movimento, todo conteúdo e todos os valores aparecem completos e estáticos.
+Fontes próximas das afirmações, foco visível e alvo de toque de pelo menos
+44 px. Em 390/320 px, empilhar componentes e evitar que tabelas ou cifras
+forcem overflow da página. Hierarquia e conteúdo equivalentes em EN/PT-BR.
 
 ## 10. Decisões para Lucas
 

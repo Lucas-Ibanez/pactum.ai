@@ -1,6 +1,6 @@
 # Estado do projeto
 
-Atualizado em 01/12/2026. A base e a primeira versão das nove seções da landing
+Atualizado em 02/12/2026. A base e a primeira versão das nove seções da landing
 estão implementadas. A demo e os materiais editoriais completos seguem externos.
 
 ## Resolvido
@@ -25,8 +25,9 @@ estão implementadas. A demo e os materiais editoriais completos seguem externos
   fontes remotas, pixels de rastreamento ou imagens externas.
 - Navegação comercial e âncoras estão integradas às nove seções. O menu móvel fecha
   ao escolher um destino ou pressionar Escape.
-- Copy comercial original preservada. Mensagens temporárias estão em
-  `src/textos/preparacao.pt-BR.ts`, sem alegações novas sobre o produto.
+- Copy em catálogos EN/PT-BR. As seções 05/06 foram fundamentadas com o material
+  de Lucas e fontes reabertas, distinguindo evidências e hipóteses do cenário.
+  Mensagens temporárias seguem separadas nos catálogos `preparacao`.
 - As configurações de agentes já existentes foram preservadas; os modelos seguem
   a seleção do kit. Sua disponibilidade depende da instalação do Codex.
 
@@ -35,11 +36,11 @@ estão implementadas. A demo e os materiais editoriais completos seguem externos
 | Item                                          | Situação real                                                       | Quando necessário                            |
 | --------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------- |
 | Revisão visual por Lucas                      | Implementação autorizada; revisão do resultado pendente             | Próxima revisão de design                    |
-| Copy comercial                                | Rascunho existente preservado                                       | Revisão editorial antes da publicação        |
+| Copy comercial                                | EN/PT; seções 05/06 fundamentadas com fontes e hipóteses explícitas | Revisão editorial antes da publicação        |
 | Motor, dados e testes da demo                 | Ausentes neste repositório                                          | Integração em /demo e capturas reais         |
 | Roteiro consolidado v2 e contrato API-JORNADA | Citados pelo kit, não fornecidos                                    | Validar cenário e falas da personagem        |
 | Notícia completa de 2035                      | Há só título e linha na copy                                        | Preencher rota editorial                     |
-| Fontes das afirmações e custos                | Copy menciona Lancaster, IEA e estudo; faltam referências completas | Checagem factual e página /bastidores#fontes |
+| Fontes das afirmações e custos                | 05/06 com links diretos e auditoria em docs/FONTES-05-06.md         | Completar fontes das demais rotas editoriais |
 | Vídeo do processo                             | Não fornecido                                                       | /bastidores#video                            |
 | URLs/créditos das referências                 | Não fornecidos                                                      | Documentar atribuição da pesquisa visual     |
 | Domínio e hospedagem                          | Não definidos                                                       | Metadados, SEO, fallback SPA e publicação    |
@@ -131,3 +132,28 @@ build e formatação limpos. Axe sem violações sérias/críticas nas rotas tes
 revisão visual EN/PT-BR com e sem redução, em desktop e celular, sem pendências
 altas ou médias após duas rodadas. Reteste específico em 320 px PT-BR e retorno
 do header em 390/1440. Evidências em `design/capturas/fluidez-revisao/`.
+
+## Argumentação das seções 05 e 06
+
+Material de entrada: `pactum_por-que-2035-e-vantagem-economica.md`, fornecido por
+Lucas. O arquivo foi usado como pesquisa e proposta de conteúdo. Os links usados
+na página foram reabertos; ver [auditoria das fontes](FONTES-05-06.md).
+
+Preço agora mostra quem paga, incentivo contratual, economia condicionada,
+memória anual e composição da alternativa em detalhes nativos. O equivalente
+de US$ 190 mil/ano preserva US$ 50 mil internos e dilui apenas a implantação.
+O cenário desfavorável continua explícito. O referencial voluntário de Nova
+York é uma comparação de escala, sem promessa de retorno ou demanda validada.
+
+Por que 2035 reúne sinais documentados e suas hipóteses de negócio em campos
+separados. O gráfico hídrico é sintético e mantém escalas e limites textuais.
+Removidas a generalização sobre cobrança teórica dos acordos e a confusão entre
+relato obrigatório e proposta de classificação europeia. Nenhuma fonte externa
+ou API é necessária para a página funcionar; são apenas links de consulta.
+
+Verificação: tipos, lint, cinco testes unitários, build, formatação e 48 E2E
+aprovados. Revisões visual e QA sem achados concretos; EN/PT em 1440/390 com e
+sem redução, mais 768/320, incluindo detalhes abertos. Axe sem violações sérias
+ou críticas em 1440/390. Capturas em `design/capturas/argumentos-revisao/`.
+O build emite aviso de tamanho do chunk principal (~503 kB,
+~161 kB gzip), sem erro; a divisão futura do bundle permanece possível.

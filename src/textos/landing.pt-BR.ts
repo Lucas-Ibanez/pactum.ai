@@ -194,62 +194,246 @@ export const textos = {
 
   preco: {
     titulo: "Quem paga e quanto.",
+    lead: "O dono do campus contrata. Município, fundação e financiador usam o mesmo registro, sem cobrança adicional de acesso no cenário.",
+    natureza: "Hipótese econômica · caso Horizonte",
     plano: {
       valor: "US$ 120 mil",
       unidade: "por acordo, por ano",
       implantacao: "+ US$ 60 mil de implantação, uma vez",
+      incentivo: "Sem percentual sobre o fundo. Sem bônus por resultado favorável.",
     },
     comparacao: {
-      titulo: "No caso Horizonte, em três anos",
+      titulo: "Mesmo escopo, três anos de acompanhamento",
       sem: {
         rotulo: "Sem a Pactum",
         valor: "US$ 250 mil/ano",
-        detalhe: "coordenação, coleta, verificação e documentação",
+        detalhe:
+          "US$ 50 mil internos + US$ 200 mil de coordenação, coleta, verificação e documentação",
       },
       com: {
         rotulo: "Com a Pactum",
         valor: "US$ 190 mil/ano",
-        detalhe: "assinatura + US$ 50 mil que seguem internos + implantação diluída",
+        detalhe:
+          "US$ 120 mil de assinatura + US$ 50 mil internos + US$ 20 mil/ano de implantação diluída",
       },
     },
-    quandoNaoVale:
-      "Quando não vale a pena: se o acompanhamento atual custa até US$ 190 mil por ano, não há economia.",
-    mercado: {
-      titulo: "Tamanho possível",
+    economia: {
+      valor: "US$ 180 mil",
+      rotulo: "a menos em três anos",
+      percentual: "24%",
+      detalhe:
+        "de redução no custo total modelado. A economia depende das premissas abaixo; não é resultado de cliente.",
+    },
+    memoria: {
+      titulo: "Abra a conta, ano a ano",
+      legenda: "Custos do cenário · US$ mil constantes de 2026 · sem desconto financeiro",
+      colunas: ["Período", "Sem a Pactum", "Com a Pactum"],
       linhas: [
-        { contratos: "100 acordos", receita: "US$ 12 mi/ano" },
-        { contratos: "1.000 acordos", receita: "US$ 120 mi/ano" },
+        {
+          periodo: "Ano 1",
+          sem: "250",
+          com: "230",
+        },
+        {
+          periodo: "Ano 2",
+          sem: "250",
+          com: "170",
+        },
+        {
+          periodo: "Ano 3",
+          sem: "250",
+          com: "170",
+        },
+        {
+          periodo: "Total · 3 anos",
+          sem: "750",
+          com: "570",
+        },
       ],
-      ressalva: "Hipótese aritmética. O universo de acordos elegíveis ainda não foi demonstrado.",
+      baseTitulo: "De onde vêm os US$ 250 mil/ano",
+      base: [
+        {
+          rotulo: "Equipe interna e assessores que permanecem",
+          valor: "US$ 50 mil",
+        },
+        {
+          rotulo: "Coordenação entre documentos, dados e partes",
+          valor: "US$ 80 mil",
+        },
+        {
+          rotulo: "Coleta, reconciliação e relatórios",
+          valor: "US$ 60 mil",
+        },
+        {
+          rotulo: "Verificação técnica de rotina",
+          valor: "US$ 40 mil",
+        },
+        {
+          rotulo: "Documentação financeira e garantia",
+          valor: "US$ 20 mil",
+        },
+      ],
+      formula: "Com a Pactum: 120 + 50 + 60 ÷ 3 = US$ 190 mil/ano equivalentes.",
+      nota: "A implantação entra integralmente no ano 1. Os US$ 50 mil internos continuam nos três anos. Comparação sem despesas extraordinárias e sem redução dos aportes devidos à comunidade.",
+    },
+    quandoNaoVale:
+      "Quando não há economia: se uma alternativa de escopo equivalente custa até US$ 190 mil/ano, esta conta deixa de favorecer a Pactum. A US$ 130 mil/ano, contratar custaria US$ 60 mil/ano a mais.",
+    razoesTitulo: "O que esse contrato precisa entregar",
+    razoes: [
+      {
+        titulo: "Uma operação no lugar de repasses",
+        texto:
+          "Coordenação, coleta, verificação de rotina e acompanhamento da garantia no mesmo contrato. A responsabilidade interna permanece.",
+        base: "Proposta do cenário · aceitação pelas partes e custo real de servir ainda precisam ser validados.",
+      },
+      {
+        titulo: "Um teste que o dado sustenta",
+        texto:
+          "Fonte de terceiro, janela de tempo e regra explícita. Dado ausente continua ausente; quem paga não apaga achados.",
+        base: "A pesquisa da FAS registra dificuldades para conferir o uso de recursos frente ao prometido.",
+        fonte: {
+          rotulo: "FAS · pesquisa de 2026",
+          href: "https://fas.org/publication/before-breaking-ground/",
+        },
+      },
+      {
+        titulo: "Histórico que acompanha o ativo",
+        texto:
+          "Obrigações, pendências e acessos organizados para o próximo dono. A utilidade desse registro depende de sua aceitação na diligência.",
+        base: "O resumo de Lancaster exige que o comprador assuma as obrigações do acordo.",
+        fonte: {
+          rotulo: "Lancaster · resumo municipal",
+          href: "https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/",
+        },
+      },
+    ],
+    proporcao: {
+      rotulo: "Ilustração de escala · não é retorno financeiro",
+      valor: "~1,9%",
+      titulo: "do investimento de referência, em 15 anos",
+      texto:
+        "US$ 60 mil + 15 × US$ 120 mil = US$ 1,86 milhão de serviço. Num campus hipotético de 100 MW, o referencial voluntário de Nova York de US$ 1 milhão/MW equivale a US$ 100 milhões.",
+      limite:
+        "Contra US$ 20 milhões, a mesma conta pesa 9,3%. Acordos menores podem exigir pacote ou outro preço. Esses percentuais não medem economia nem risco evitado.",
+      governanca:
+        "O guia de Nova York admite custear assessoria escolhida pelo município, administração e execução do acordo. Isso abre espaço para orçamento de acompanhamento; não prova demanda pela Pactum.",
+      fonte: {
+        rotulo: "Nova York · guia voluntário, pp. 3–6",
+        href: "https://esd.ny.gov/sites/default/files/media/document/CIFGuidanceDocument.pdf",
+      },
+    },
+    mercado: {
+      titulo: "Escala possível: uma hipótese, não um mercado medido",
+      linhas: [
+        {
+          contratos: "100 acordos",
+          receita: "US$ 12 mi/ano",
+        },
+        {
+          contratos: "1.000 acordos",
+          receita: "US$ 120 mi/ano",
+        },
+      ],
+      ressalva:
+        "Multiplicação da assinatura. Não é previsão de receita nem TAM: o universo elegível e a disposição a pagar ainda não foram demonstrados.",
     },
     nota: "Valores do cenário, em US$ constantes de 2026.",
-    link: { rotulo: "Ver os custos no caso", href: "/demo" },
+    link: {
+      rotulo: "Ver os custos no caso",
+      href: "/demo",
+    },
   },
 
   porQue2035: {
     titulo: "Por que agora.",
+    lead: "No cenário de 2035, os acordos da expansão de 2026–2030 continuam em operação. A Pactum precisa acompanhar compromissos por anos, reutilizar verificações e preservar o histórico quando o ativo muda de mãos.",
+    ponte: {
+      origem: "2026",
+      origemRotulo: "Sinais já documentados",
+      destino: "2035",
+      destinoRotulo: "Hipótese de negócio",
+      texto:
+        "Recorrência nos acordos vigentes. Menor custo com dados e regras reutilizáveis. Um novo momento de valor na venda ou no refinanciamento.",
+    },
+    hipoteseRotulo: "Hipótese para 2035",
     mudancas: [
       {
-        titulo: "Compromissos longos",
+        titulo: "Acordos viram uma carteira em operação",
+        sinal: "33 de 42",
+        unidade: "medidas locais da amostra são de 2026",
         texto:
-          "Os campi construídos na década passada operam com obrigações que duram 15, 20 anos.",
-        base: "Em 2026, acordos como o de Lancaster (EUA) já previam teto de água, aportes em parcelas e carta de crédito.",
-        tipo: "fato observado em 2026",
+          "A FAS revisou 42 normas e medidas locais; 33 foram aprovadas em 2026, contra duas em 2024. É uma amostra, não um censo de acordos.",
+        tipo: "Pesquisa · 2026",
+        base: "Acordos duradouros gerariam demanda recorrente de acompanhamento. A duração e o mercado elegível precisam ser demonstrados.",
+        fonte: {
+          rotulo: "FAS · Before Breaking Ground",
+          href: "https://fas.org/publication/before-breaking-ground/",
+        },
       },
       {
-        titulo: "Regras que dependem do lugar",
-        texto: "Parte das obrigações muda com as condições locais, como escassez de água.",
-        base: "Projeção da IEA (2025): cerca de 1.200 TWh de consumo de data centers em 2035.",
-        tipo: "projeção",
+        titulo: "A obrigação acompanha a venda",
+        sinal: "US$ 20 mi",
+        unidade: "em dois fundos previstos em Lancaster",
+        texto:
+          "O resumo municipal prevê dois fundos de US$ 10 milhões e exige que o novo proprietário assuma as obrigações do acordo.",
+        tipo: "Resumo municipal · 2025",
+        base: "Um histórico utilizável na diligência pode criar valor para comprador e financiador, além do acompanhamento anual.",
+        fonte: {
+          rotulo: "Lancaster · acordo comunitário",
+          href: "https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/",
+        },
       },
       {
-        titulo: "Ativos que trocam de dono",
-        texto: "Campi são vendidos e refinanciados; os compromissos precisam acompanhar.",
-        base: "Em 2026, uma análise de 10 acordos executados concluiu que a cobrança do cumprimento ainda era só teórica.",
-        tipo: "fato observado em 2026",
+        titulo: "Dados ganham um formato comum",
+        sinal: "Desde 2024",
+        unidade: "relato europeu por instalação",
+        texto:
+          "A UE já exige relato de indicadores de energia e água dos data centers abrangidos. A proposta de classificação de setembro de 2026 é uma etapa distinta.",
+        tipo: "Obrigação de relato · UE",
+        base: "Acesso autorizado a dados comparáveis e regras revisadas poderia reduzir o custo por verificação. Esse ganho ainda é hipótese.",
+        fonte: {
+          rotulo: "Comissão Europeia · relato e classificação",
+          href: "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en",
+        },
+      },
+      {
+        titulo: "A janela de teste importa",
+        sinal: "20.000",
+        unidade: "galões/dia por campus, no teto de Lancaster",
+        texto:
+          "O resumo de Lancaster estabelece um limite diário de água. O período definido pela obrigação importa tanto quanto o volume.",
+        tipo: "Resumo municipal · 2025",
+        base: "No Horizonte, a regra fica mais restritiva durante um alerta. O teste precisa preservar esse período, sem escondê-lo na média mensal.",
+        fonte: {
+          rotulo: "Lancaster · limite hídrico",
+          href: "https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/",
+        },
       },
     ],
-    fontes: { rotulo: "Fontes e o que é hipótese", href: "/bastidores#fontes" },
+    janela: {
+      tipo: "Caso Horizonte · dados sintéticos",
+      titulo: "O total do mês pode esconder o período crítico.",
+      descricao:
+        "No cenário, o mês usa 13.000 de 15.000 m³. Já o bloco de alerta usa 4.000 de 3.500 m³. São dois testes diferentes.",
+      mensal: {
+        rotulo: "Novembro · mês inteiro",
+        valor: "13.000 / 15.000 m³",
+        estado: "abaixo do orçamento mensal",
+      },
+      alerta: {
+        rotulo: "11–20/11 · período de alerta",
+        valor: "4.000 / 3.500 m³",
+        estado: "500 m³ acima da regra",
+      },
+      legenda:
+        "Cada trilho tem sua própria escala. A marca no segundo indica o orçamento de 3.500 m³. Ilustração analítica do case; não é medição real nem tela da demo.",
+    },
+    dependencia:
+      "A tese depende de acesso autorizado aos dados, testes parcialmente reutilizáveis e aceitação pelas partes. Nenhuma fonte demonstra que contratar a Pactum será obrigatório ou que essas condições estarão dadas em 2035.",
+    fontes: {
+      rotulo: "Fontes e hipóteses do case",
+      href: "/bastidores#fontes",
+    },
   },
 
   noticia: {

@@ -159,62 +159,248 @@ export const textos = {
   },
   preco: {
     titulo: "Who pays, and how much.",
+    lead: "The campus owner pays. The municipality, foundation and lender use the same record, with no additional access fee in this scenario.",
+    natureza: "Economic hypothesis · Horizonte case",
     plano: {
       valor: "US$120,000",
       unidade: "per agreement, per year",
       implantacao: "+ US$60,000 for one-time setup",
+      incentivo: "No percentage of the fund. No bonus for a favorable finding.",
     },
     comparacao: {
-      titulo: "The Horizonte case, over three years",
+      titulo: "Equivalent scope, three years of monitoring",
       sem: {
         rotulo: "Without Pactum",
         valor: "US$250,000/year",
-        detalhe: "coordination, collection, verification and documentation",
+        detalhe:
+          "US$50,000 retained in-house + US$200,000 for coordination, collection, verification and documentation",
       },
       com: {
         rotulo: "With Pactum",
         valor: "US$190,000/year",
-        detalhe: "subscription + US$50,000 kept in-house + setup spread over three years",
+        detalhe:
+          "US$120,000 subscription + US$50,000 in-house + US$20,000/year of setup spread over three years",
       },
+    },
+    economia: {
+      valor: "US$180,000",
+      rotulo: "less over three years",
+      percentual: "24%",
+      detalhe:
+        "lower modeled total cost. Savings depend on the assumptions below; these are not client results.",
+    },
+    memoria: {
+      titulo: "See the calculation, year by year",
+      legenda: "Scenario costs · constant 2026 US$ thousands · no discounting",
+      colunas: ["Period", "Without Pactum", "With Pactum"],
+      linhas: [
+        {
+          periodo: "Year 1",
+          sem: "250",
+          com: "230",
+        },
+        {
+          periodo: "Year 2",
+          sem: "250",
+          com: "170",
+        },
+        {
+          periodo: "Year 3",
+          sem: "250",
+          com: "170",
+        },
+        {
+          periodo: "Total · 3 years",
+          sem: "750",
+          com: "570",
+        },
+      ],
+      baseTitulo: "Where the US$250,000/year comes from",
+      base: [
+        {
+          rotulo: "Retained internal team and advisers",
+          valor: "US$50,000",
+        },
+        {
+          rotulo: "Coordination across documents, data and parties",
+          valor: "US$80,000",
+        },
+        {
+          rotulo: "Collection, reconciliation and reporting",
+          valor: "US$60,000",
+        },
+        {
+          rotulo: "Routine technical verification",
+          valor: "US$40,000",
+        },
+        {
+          rotulo: "Financial documentation and security monitoring",
+          valor: "US$20,000",
+        },
+      ],
+      formula: "With Pactum: 120 + 50 + 60 ÷ 3 = US$190,000/year equivalent.",
+      nota: "Setup is paid in full in year 1. US$50,000 of internal costs remain in all three years. Excludes extraordinary expenses and any reduction in payments owed to the community.",
     },
     quandoNaoVale:
-      "When it is not worth it: if current monitoring costs up to US$190,000 a year, there are no savings.",
-    mercado: {
-      titulo: "Potential scale",
-      linhas: [
-        { contratos: "100 agreements", receita: "US$12m/year" },
-        { contratos: "1,000 agreements", receita: "US$120m/year" },
-      ],
-      ressalva:
-        "Arithmetic hypothesis. The number of eligible agreements has not yet been established.",
-    },
-    nota: "Scenario values, in constant 2026 US dollars.",
-    link: { rotulo: "See costs in the case", href: "/demo" },
-  },
-  porQue2035: {
-    titulo: "Why now.",
-    mudancas: [
+      "When there are no savings: if an equivalent alternative costs US$190,000/year or less, this calculation no longer favors Pactum. At US$130,000/year, choosing Pactum would cost US$60,000/year more.",
+    razoesTitulo: "What this contract needs to deliver",
+    razoes: [
       {
-        titulo: "Long-term commitments",
-        texto: "Campuses built in the past decade carry obligations lasting 15 or 20 years.",
-        base: "In 2026, agreements such as Lancaster’s in the US already included water caps, installment contributions and a letter of credit.",
-        tipo: "fact observed in 2026",
+        titulo: "One operation across the hand-offs",
+        texto:
+          "Coordination, collection, routine verification and security monitoring in one contract. Internal responsibility remains.",
+        base: "Scenario proposition · acceptance by the parties and actual delivery costs still need validation.",
       },
       {
-        titulo: "Rules tied to place",
-        texto: "Some obligations change with local conditions, such as water scarcity.",
-        base: "IEA projection (2025): around 1,200 TWh of data center electricity consumption in 2035.",
-        tipo: "projection",
+        titulo: "A test the evidence can support",
+        texto:
+          "A third-party source, a defined period and an explicit rule. Missing data stays missing; the payer cannot erase findings.",
+        base: "FAS field research documents difficulties in checking resource use against what was promised.",
+        fonte: {
+          rotulo: "FAS · 2026 research",
+          href: "https://fas.org/publication/before-breaking-ground/",
+        },
       },
       {
-        titulo: "Assets that change hands",
-        texto: "Campuses are sold and refinanced; their commitments need to follow.",
-        base: "In 2026, an analysis of 10 executed agreements concluded that enforcement remained only theoretical.",
-        tipo: "fact observed in 2026",
+        titulo: "History that follows the asset",
+        texto:
+          "Obligations, outstanding issues and access prepared for the next owner. Its usefulness depends on acceptance in due diligence.",
+        base: "Lancaster’s municipal summary requires the buyer to assume the agreement’s obligations.",
+        fonte: {
+          rotulo: "Lancaster · municipal summary",
+          href: "https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/",
+        },
       },
     ],
-    fontes: { rotulo: "Sources and assumptions", href: "/bastidores#fontes" },
+    proporcao: {
+      rotulo: "Illustration of scale · not a financial return",
+      valor: "~1.9%",
+      titulo: "of the benchmark investment, over 15 years",
+      texto:
+        "US$60,000 + 15 × US$120,000 = US$1.86 million in service fees. For a hypothetical 100 MW campus, New York’s voluntary US$1 million/MW benchmark implies US$100 million.",
+      limite:
+        "Against US$20 million, the same fees represent 9.3%. Smaller agreements may need a bundle or another price. These ratios do not measure savings or avoided risk.",
+      governanca:
+        "New York’s guidance allows for municipality-selected advisers, administration and enforcement costs. This creates room for a monitoring budget; it does not establish demand for Pactum.",
+      fonte: {
+        rotulo: "New York · voluntary guidance, pp. 3–6",
+        href: "https://esd.ny.gov/sites/default/files/media/document/CIFGuidanceDocument.pdf",
+      },
+    },
+    mercado: {
+      titulo: "Potential scale: a hypothesis, not a measured market",
+      linhas: [
+        {
+          contratos: "100 agreements",
+          receita: "US$12m/year",
+        },
+        {
+          contratos: "1,000 agreements",
+          receita: "US$120m/year",
+        },
+      ],
+      ressalva:
+        "Subscription arithmetic. Not a revenue forecast or TAM: the eligible market and willingness to pay have not been established.",
+    },
+    nota: "Scenario values, in constant 2026 US dollars.",
+    link: {
+      rotulo: "See costs in the case",
+      href: "/demo",
+    },
   },
+
+  porQue2035: {
+    titulo: "Why now.",
+    lead: "In this 2035 scenario, agreements from the 2026–2030 build-out are still in operation. Pactum needs to monitor commitments for years, reuse verification work and preserve history when assets change hands.",
+    ponte: {
+      origem: "2026",
+      origemRotulo: "Documented signals",
+      destino: "2035",
+      destinoRotulo: "Business hypothesis",
+      texto:
+        "Recurring work across active agreements. Lower costs through reusable data and rules. Another moment of value at a sale or refinancing.",
+    },
+    hipoteseRotulo: "2035 hypothesis",
+    mudancas: [
+      {
+        titulo: "Agreements become an operating portfolio",
+        sinal: "33 of 42",
+        unidade: "local measures in the sample date from 2026",
+        texto:
+          "FAS reviewed 42 local ordinances and measures; 33 passed in 2026, versus two in 2024. This is a sample, not a census of agreements.",
+        tipo: "Research · 2026",
+        base: "Long-lived agreements could generate recurring monitoring work. Their duration and the eligible market still need to be established.",
+        fonte: {
+          rotulo: "FAS · Before Breaking Ground",
+          href: "https://fas.org/publication/before-breaking-ground/",
+        },
+      },
+      {
+        titulo: "Obligations follow a sale",
+        sinal: "US$20m",
+        unidade: "across two funds specified in Lancaster",
+        texto:
+          "The municipal summary provides for two US$10 million funds and requires a new owner to assume the agreement’s obligations.",
+        tipo: "Municipal summary · 2025",
+        base: "A history usable in due diligence could create value for a buyer or lender, alongside annual monitoring.",
+        fonte: {
+          rotulo: "Lancaster · community agreement",
+          href: "https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/",
+        },
+      },
+      {
+        titulo: "Data gains a common format",
+        sinal: "Since 2024",
+        unidade: "facility-level reporting in the EU",
+        texto:
+          "EU rules already require covered data centers to report energy and water indicators. The September 2026 rating proposal is a separate step.",
+        tipo: "Reporting requirement · EU",
+        base: "Authorized access to comparable data and reviewed rules could reduce the cost of each check. That gain remains a hypothesis.",
+        fonte: {
+          rotulo: "European Commission · reporting and ratings",
+          href: "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en",
+        },
+      },
+      {
+        titulo: "The test period matters",
+        sinal: "20,000",
+        unidade: "gallons/day per campus, Lancaster’s cap",
+        texto:
+          "Lancaster’s summary sets a daily water limit. The period specified in the obligation matters as much as the volume.",
+        tipo: "Municipal summary · 2025",
+        base: "In Horizonte, the rule tightens during an alert. The test must preserve that period rather than hide it in the monthly average.",
+        fonte: {
+          rotulo: "Lancaster · water limit",
+          href: "https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/",
+        },
+      },
+    ],
+    janela: {
+      tipo: "Horizonte case · synthetic data",
+      titulo: "A monthly total can hide the critical period.",
+      descricao:
+        "In the scenario, the month uses 13,000 of 15,000 m³. The alert period uses 4,000 of 3,500 m³. These are two different tests.",
+      mensal: {
+        rotulo: "November · full month",
+        valor: "13,000 / 15,000 m³",
+        estado: "below the monthly budget",
+      },
+      alerta: {
+        rotulo: "Nov 11–20 · alert period",
+        valor: "4,000 / 3,500 m³",
+        estado: "500 m³ above the limit",
+      },
+      legenda:
+        "Each track has its own scale. The marker on the second shows the 3,500 m³ budget. An analytical illustration of the case, not a real measurement or a demo screen.",
+    },
+    dependencia:
+      "The thesis depends on authorized data access, partially reusable tests and acceptance by the parties. No source establishes that hiring Pactum will be mandatory or that these conditions will be in place by 2035.",
+    fontes: {
+      rotulo: "Case sources and assumptions",
+      href: "/bastidores#fontes",
+    },
+  },
+
   noticia: {
     data: "December 2035",
     titulo: "The startup turning data center agreements into a verifiable routine",

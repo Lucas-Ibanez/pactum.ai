@@ -1,0 +1,9 @@
+# Configuração do projeto para o Codex.
+# Confirme os IDs de modelo com /model antes de usar.
+
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+
+[agents]
+# Até 4 subagentes abertos ao mesmo tempo (a sessão principal não conta).
+max_concurrent_threads_per_session = 4

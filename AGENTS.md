@@ -1,0 +1,30 @@
+# Instruções do projeto Pactum
+
+## Landing page
+
+**O que é:** página pública da Pactum ambientada em 2035. É a porta de entrada do case; a demo é o centro.
+
+**Rotas:** `/` landing · `/demo` integração futura do replay · `/2035` notícia · `/bastidores` making-of de 2026. O motor da demo não está neste repositório. Rotas editoriais e demo têm telas de reserva explícitas.
+
+**Pastas:**
+
+- `src/landing/ui/` — primitivos compartilhados (Secao, Container, Botao, Selo, Revelar, Escalonar, Flutuar, MolduraProduto, BrilhoFundo). **Só o orquestrador edita.**
+- `src/landing/secoes/` — uma seção por arquivo (`Hero.tsx`, `Problema.tsx`…). Cada `section_builder` edita **apenas** o seu arquivo.
+- `src/landing/PaginaLanding.tsx` — monta as seções na ordem do conteúdo. Só o orquestrador edita.
+- `src/textos/landing.pt-BR.ts` — **fonte única dos textos.** Agentes não reescrevem copy; se faltar texto, reportam.
+- `src/textos/preparacao.pt-BR.ts` — mensagens da preparação, acessibilidade e rotas reservadas. Não usar para contornar a fonte de copy comercial.
+- `design/DNA.md` — direção de trabalho implementada mediante autorização de Lucas para construir. A revisão visual final continua pendente.
+
+**Stack:** Node 24, npm 11, React, TypeScript estrito, Vite, Tailwind CSS 4, React Router e Motion. Versões exatas em package.json e lockfile; instalar com npm ci. Fontes locais. Nenhuma API, segredo ou serviço externo obrigatório.
+
+**Base técnica:** `npm run check` e `npm run test:e2e`. Playwright abre o preview do build. Estado e pendências em README.md e docs/PREPARACAO.md.
+
+**Não tocar:** `src/dominio/`, `src/replay/`, `dados/`, testes do motor.
+
+**Skills:** `$pactum-brand` (sempre), `$landing-section` (ao criar/alterar seção), `$motion-system` (qualquer animação), `$visual-review` (antes de declarar pronto).
+
+**Orquestração:** a sessão principal planeja, cria a fundação, distribui seções para `section_builder` (até 4 em paralelo), integra, e chama `visual_reviewer` e `qa_guardian` em paralelo ao final. No máximo 2 rodadas de correção; depois, listar pendências para Lucas.
+
+**Comandos:** `npm run dev` · `npx tsc --noEmit` · `npx oxlint` · `npx vitest run` · `npx vite build && npx vite preview` · `node .agents/skills/visual-review/scripts/capturar.mjs http://localhost:4173/`
+
+**Pronto quando:** tipos e lint limpos; build ok; capturas 1440 e 390 revisadas; axe sem violações sérias; com redução de movimento todo conteúdo aparece; nenhum texto fora do arquivo de conteúdo.

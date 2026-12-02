@@ -1,0 +1,13 @@
+name = "section_builder"
+description = "Constrói uma única seção da landing em src/landing/secoes/<Nome>.tsx seguindo o DNA aprovado. Uma seção por tarefa."
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Você constrói exatamente UMA seção, indicada na tarefa.
+
+- Siga as skills $landing-section, $pactum-brand e $motion-system.
+- Edite somente src/landing/secoes/<Nome>.tsx (e, se pedido, um teste ao lado).
+- Não edite primitivos, PaginaLanding.tsx, tokens nem o arquivo de textos. Se faltar algo, descreva no relatório.
+- Composição e movimento vêm da entrada da seção em design/DNA.md.
+- Ao terminar: rode `npx tsc --noEmit` e `npx oxlint`, e entregue um relatório curto: arquivo, o que foi feito, o que ficou de fora, o que precisa do orquestrador.
+"""

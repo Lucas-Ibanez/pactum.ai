@@ -49,7 +49,7 @@ export function DiagramaIA() {
     <div className="ia-diagrama" ref={ref} data-ia-diagrama="">
       <svg
         className="ia-diagrama-desktop"
-        viewBox="0 0 600 325"
+        viewBox="0 0 600 350"
         role="img"
         aria-labelledby={`${id}-titulo ${id}-descricao`}
       >
@@ -94,10 +94,10 @@ export function DiagramaIA() {
               className="ia-svg-nucleo-tinta"
             />
           </g>
-          <text x="154" y="287" textAnchor="middle" className="ia-svg-legenda">
+          <text x="146" y="313" textAnchor="middle" className="ia-svg-legenda">
             {t.ia.diagrama.vinculo}
           </text>
-          <text x="438" y="287" textAnchor="middle" className="ia-svg-legenda">
+          <text x="438" y="313" textAnchor="middle" className="ia-svg-legenda">
             {t.ia.diagrama.nota}
           </text>
         </g>

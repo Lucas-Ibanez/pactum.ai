@@ -76,7 +76,7 @@ export const textos = {
     marca: "Pactum",
     menu: [
       { rotulo: "Como funciona", href: "#como-funciona" },
-      { rotulo: "Para quem", href: "#para-quem" },
+      { rotulo: "Trailer", href: "#para-quem" },
       { rotulo: "Preço", href: "#preco" },
       { rotulo: "Por que 2035", href: "#por-que-2035" },
       { rotulo: "Notícia", href: "/2035" },
@@ -261,27 +261,18 @@ export const textos = {
     ],
   },
 
-  paraQuem: {
-    titulo: "Um serviço, três lados do mesmo acordo.",
-    papeis: [
-      {
-        rotulo: "Quem paga",
-        titulo: "Proprietário do campus",
-        texto: "Contrata o acompanhamento. Não pode apagar achados.",
-      },
-      {
-        rotulo: "Quem usa",
-        titulo: "Responsável pelos compromissos",
-        texto: "Vê o que foi prometido, o que está comprovado e o que falta.",
-      },
-      {
-        rotulo: "Quem examina",
-        titulo: "Município, fundação e especialista",
-        texto: "Acessam regra, evidência e histórico de cada decisão.",
-      },
-    ],
+  trailer: {
+    titulo: "O caso Horizonte, em movimento.",
+    lead: "Um olhar sobre o acordo, suas evidências e quem tem o direito de agir.",
+    rotulo: "Caso Campus Horizonte",
+    pendente: "Trailer em preparação",
+    descricao: "Acompanhe o percurso da cláusula ao fechamento de mês no trailer da demo.",
+    nota: "Caso fictício · dados sintéticos",
+    player: "Trailer da demo Campus Horizonte",
+    indisponivel: "O trailer está temporariamente indisponível. Você ainda pode explorar o caso.",
+    legendas: { en: "English", ptBR: "Português (Brasil)" },
+    cta: { rotulo: "Explorar o caso Horizonte", href: "/demo" },
   },
-
   preco: {
     leitura: { escala: "Preço em perspectiva" },
     titulo: "Quem paga e quanto.",

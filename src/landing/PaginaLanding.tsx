@@ -2,7 +2,7 @@ import Hero from "./secoes/Hero";
 import Problema from "./secoes/Problema";
 import ComoFunciona from "./secoes/ComoFunciona";
 import Limites from "./secoes/Limites";
-import ParaQuem from "./secoes/ParaQuem";
+import Trailer from "./secoes/Trailer";
 import Preco from "./secoes/Preco";
 import PorQue2035 from "./secoes/PorQue2035";
 import Noticia from "./secoes/Noticia";
@@ -22,7 +22,7 @@ export default function PaginaLanding() {
       <ConexaoSecoes />
       <Limites />
       <ConexaoSecoes inverter />
-      <ParaQuem />
+      <Trailer />
       <ConexaoSecoes />
       <Preco />
       <ConexaoSecoes inverter />

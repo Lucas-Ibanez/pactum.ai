@@ -152,3 +152,8 @@ uma ficha durante a rolagem e conduz aos quatro passos. A navegação é manual,
 com abas acessíveis por teclado e uma ilustração por etapa, sem autoplay ou
 captura de scroll. O diagrama da IA liga a cláusula aos campos propostos;
 os detalhes e limites continuam disponíveis em EN/PT e com redução de movimento.
+
+A seção 04 está preparada para o trailer do Caso Horizonte em uma moldura
+16:9, com reserva explícita enquanto o vídeo não for fornecido. Fontes, pôster
+e legendas são configurados em `src/landing/midia.ts`; instruções em
+[docs/TRAILER.md](docs/TRAILER.md).

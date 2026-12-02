@@ -55,7 +55,7 @@ test("cenas ficam estáticas com redução de movimento, inclusive ao mudar a pr
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
-  await expect(page.locator("[data-cena]")).toHaveCount(4);
+  await expect(page.locator("[data-cena]")).toHaveCount(3);
   await expect(page.locator('[data-cena-ativa="true"]')).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Pause animations" })).toHaveCount(0);
   const campus = page.locator('[data-cena="campus"]');

@@ -45,7 +45,7 @@ export const textos = {
     marca: "Pactum",
     menu: [
       { rotulo: "How it works", href: "#como-funciona" },
-      { rotulo: "Who it serves", href: "#para-quem" },
+      { rotulo: "Trailer", href: "#para-quem" },
       { rotulo: "Pricing", href: "#preco" },
       { rotulo: "Why 2035", href: "#por-que-2035" },
       { rotulo: "News", href: "/2035" },
@@ -227,25 +227,17 @@ export const textos = {
       "Does not receive benefit payments.",
     ],
   },
-  paraQuem: {
-    titulo: "One service, three sides of the same agreement.",
-    papeis: [
-      {
-        rotulo: "Who pays",
-        titulo: "Campus owner",
-        texto: "Pays for monitoring. Cannot erase findings.",
-      },
-      {
-        rotulo: "Who uses it",
-        titulo: "Commitments lead",
-        texto: "Sees what was promised, what is evidenced and what is missing.",
-      },
-      {
-        rotulo: "Who examines it",
-        titulo: "Municipality, foundation and expert",
-        texto: "Access the rule, evidence and history behind each decision.",
-      },
-    ],
+  trailer: {
+    titulo: "The Horizonte case, in motion.",
+    lead: "A closer look at the agreement, its evidence and the people entitled to act.",
+    rotulo: "Campus Horizonte case",
+    pendente: "Trailer in preparation",
+    descricao: "Follow the path from a clause to a month-end close in the demo trailer.",
+    nota: "Fictional case · synthetic data",
+    player: "Campus Horizonte demo trailer",
+    indisponivel: "The trailer is temporarily unavailable. You can still explore the case.",
+    legendas: { en: "English", ptBR: "Português (Brasil)" },
+    cta: { rotulo: "Explore the Horizonte case", href: "/demo" },
   },
   preco: {
     leitura: { escala: "Price in perspective" },

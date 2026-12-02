@@ -47,7 +47,7 @@ exagerada da referência social.
 | Linhas                | Cinza claro ou violeta discreto          | --color-divisoria                  |
 
 Sequência proposta: faixa escura, cabeçalho claro, hero escuro, problema claro,
-como funciona claro, limites escuro, para quem claro, preço claro, por que 2035
+como funciona claro, limites escuro, trailer em seção clara, preço claro, por que 2035
 escuro, notícia clara, fechamento escuro e rodapé claro.
 
 Íris indica marca e ação, nunca cumprimento. Estados usam tokens semânticos,
@@ -63,7 +63,7 @@ escuro, sem partículas. Visual do produto frontal e legível.
 ## 7. Componentes recorrentes
 
 Secao, Container, Botao, Selo e MolduraProduto formam a base compartilhada.
-Quatro cartões para os passos; três para os papéis. Comparação de custo em duas
+Quatro etapas selecionáveis; moldura 16:9 para o trailer. Comparação de custo em duas
 colunas, empilhadas no celular, com ressalvas sempre visíveis.
 Faixa de ficção em todas as rotas, sem botão de fechar. Menu só ganha âncoras
 quando as seções existirem. Laura conduz a jornada da demo e aparece no convite
@@ -73,7 +73,8 @@ um mini-datacenter, água, comunidade e acordo. A antiga faixa W1/F1/T1 deu luga
 a duas esteiras de marcas monocromáticas: empresas e investidores do cenário
 fictício, com essa condição explícita. A ilustração não representa uma tela do
 produto nem uma medição em tempo real. Não apresentar relações como fatos reais.
-Problema, Como funciona e Para quem usam cenas conectadas na mesma linguagem.
+Problema e Como funciona usam cenas conectadas na mesma linguagem; a seção 04
+reserva o trailer em uma moldura de vídeo, com estado de preparação explícito.
 
 ## 8. Movimento
 
@@ -107,7 +108,7 @@ a rolagem. A hero conserva composição e animação anteriores.
 | Problema          | 03 / claro          | Peças de evidência, cena de convergência e fecho               | Escalonar; coluna única no celular                          |
 | Como funciona     | 03 / claro          | Percurso de quatro passos e painel explicativo de IA           | Escalonar; lista vertical e detalhes no celular             |
 | Limites           | 02 / escuro         | Título e lead próximos a painel único com quatro limites       | Entrada escalonada; painel e lista empilhados no celular    |
-| Para quem         | 03 / claro          | Ecossistema animado e três cartões com papéis                  | Escalonar; empilhar                                         |
+| Trailer           | 03 / claro          | Moldura 16:9 com reserva explícita e CTA para o caso           | Revelar na abertura; player sem autoplay                    |
 | Preço             | 03 / claro          | Preço e economia em destaque; premissas em painéis expansíveis | Barras em escala; detalhes e tabela empilhados no celular   |
 | Por que 2035      | 02 / escuro         | Tese, linha de tempo e quatro sinais com detalhes expansíveis  | Revelar em sequência; grade 2×2 vira coluna no celular      |
 | Notícia           | 01 / claro          | Data, título editorial, linha e link                           | Revelar; largura de leitura restrita                        |
@@ -344,6 +345,22 @@ Não deslocar texto para fora da leitura. Não adicionar loops simultâneos: cen
 conceituais seguem a coordenação existente e param fora da viewport. Com
 redução de movimento, apresentar composição e conteúdo estáticos e completos.
 Em todos os estados, o desenho não intercepta foco nem cliques.
+
+### Seção 04 · Trailer do caso Horizonte
+
+Lucas autorizou substituir “Para quem” por uma apresentação do trailer da demo.
+Preservar a âncora `para-quem` por compatibilidade; navegação passa a dizer
+“Trailer”. Moldura 16:9 em grafite, borda sutil e raio de 16 px; abertura
+editorial clara e CTA para o caso. Enquanto o vídeo não for fornecido, mostrar
+uma reserva explícita, sem botão de reprodução falso, duração inventada ou
+captura de interface. A configuração local aceita fontes MP4/WebM, pôster e
+legendas EN/PT. Após integração, player nativo com controles e sem autoplay.
+Entrada discreta pelos primitivos existentes; sem loop adicional, com redução
+de movimento e sem mudança de proporção ao carregar a mídia.
+
+No diagrama de IA desktop, as duas legendas inferiores ficam abaixo da grade,
+com folga própria, alinhadas ao centro da cláusula e dos campos respectivamente.
+Não apoiar texto sobre o filete horizontal.
 
 ## 10. Decisões para Lucas
 

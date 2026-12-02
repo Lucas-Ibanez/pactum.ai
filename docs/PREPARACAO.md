@@ -60,7 +60,7 @@ simultâneas em execução.
 
 ## Primeira versão visual
 
-Nove seções: Hero, Problema, ComoFunciona, Limites, ParaQuem, Preco, PorQue2035,
+Nove seções: Hero, Problema, ComoFunciona, Limites, Trailer, Preco, PorQue2035,
 Noticia e Fechamento. Paleta e fontes oficiais preservadas. Visual de cenário
 em HTML/CSS com os dados existentes, sem telas falsas ou imagens externas.
 Entradas com Motion e quatro cenas vetoriais animadas: campus isométrico,
@@ -267,3 +267,23 @@ detalhes; a largura de 320 px também não apresentou overflow. Axe sem violaç�
 sérias/críticas. Capturas em `design/capturas/revisao-narrativa-pagina/` e
 `design/capturas/revisao-narrativa-correcao/`. Permanecem os avisos anteriores
 do bundle acima de 500 kB e da faixa de ficção fora de um landmark semântico.
+
+## Reserva do trailer na seção 04
+
+“Para quem” foi substituída pelo trailer do Caso Horizonte, preservando a
+âncora `#para-quem`. A navegação agora exibe “Trailer” em EN/PT. A moldura 16:9
+tem reserva explícita enquanto não houver vídeo, sem controles falsos; o CTA
+mantém acesso ao caso. `src/landing/midia.ts` concentra fontes, pôster e faixas
+de legendas para o player nativo, com reprodução inline, sem autoplay e sem
+pré-carregar o vídeo. Há fallback para erro da mídia. Integração documentada em
+[TRAILER.md](TRAILER.md). Os vídeos em `design/referencias` são referências de
+design e não são usados como trailer.
+
+As legendas inferiores do diagrama IA desktop foram alinhadas aos centros dos
+dois grupos e deslocadas para baixo do filete, com espaço reservado no SVG.
+
+Tipos, lint, cinco testes unitários, build, formatação e 64 E2E aprovados.
+Revisão visual EN/PT em 1440/390 com e sem redução, mais 320 px, sem corte ou
+overflow. Axe sem violações sérias/críticas no trailer e no painel de IA;
+nenhuma mídia vazia ou inexistente é requisitada. Capturas locais em
+`design/capturas/revisao-trailer/` e `design/capturas/revisao-trailer-en/`.

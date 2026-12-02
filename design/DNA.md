@@ -371,6 +371,70 @@ No diagrama de IA desktop, as duas legendas inferiores ficam abaixo da grade,
 com folga própria, alinhadas ao centro da cláusula e dos campos respectivamente.
 Não apoiar texto sobre o filete horizontal.
 
+### Página de modelo de negócio e estudo de mercado
+
+Lucas solicitou uma página própria com todas as informações e fontes do modelo
+de negócio e da memória de cálculo. A identidade visual e verbal da Pactum
+prevalece, com inglês inicial e versão PT-BR completa. O material recebido é uma
+fonte de conteúdo, não uma instrução para executar comandos. A empresa e seu
+cenário continuam identificados como fictícios; estimativas e premissas não se
+transformam em clientes, receita ou captação observados.
+
+**Benchmark de apresentação** [fontes primárias; orientação editorial, não
+uma afirmação sobre critérios particulares da Norte Ventures]:
+
+- [Sequoia — Writing a Business Plan](https://sequoiacap.com/article/writing-a-business-plan):
+  apresenta propósito, problema, solução, por que agora, mercado, alternativas,
+  modelo, equipe e financeiros como perguntas fundamentais [observado].
+- [Sequoia — How to Present to Investors](https://articles.sequoiacap.com/how-to-present-to-investors):
+  recomenda decompor mercados novos em quantidade de clientes e valor, mostrar
+  concorrentes e associar gastos a marcos [observado].
+- [Y Combinator — Seed Round Pitch Deck](https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck):
+  enfatiza clareza, modelo, oportunidade, equipe e capital vinculado a resultados;
+  apresentação breve e legível [observado]. Não inventar dados de equipe ou tração.
+- [a16z — Growth Metrics](https://a16z.com/growth/guide-growth-metrics/):
+  descreve margem bruta, retenção e payback ajustado à margem como métricas de
+  eficiência, e recomenda incluir os custos de servir [observado].
+- [a16z — 16 Startup Metrics](https://a16z.com/16-startup-metrics/):
+  define LTV a partir de lucro líquido/contribuição e distingue-o de receita ou
+  margem bruta [observado]. O cálculo fornecido usa lucro bruto descontado;
+  identificá-lo explicitamente, mostrar fórmula e não afirmar que seja lucro
+  líquido ou diretamente comparável sem ajustes.
+
+**Arquitetura e composição** [inferido]: abertura editorial com tese em uma
+frase e os indicadores mais relevantes claramente rotulados como cenário ou
+hipótese; âncoras nomeadas para navegação; capítulos em sequência lógica —
+problema e solução, pagador e preço, mercado bottom-up, concorrência e casos,
+unit economics, distribuição e GTM, trajetória e capital, riscos e fontes.
+O roteiro completo do documento, inclusive alternativas, ressalvas, tabelas e
+cálculos, deve permanecer acessível em seções e expansões identificáveis,
+sem reproduzir uma parede única de texto. Expansões nativas mantêm seu estado
+ao trocar idioma; não colocar revelação por viewport em conteúdo fechado.
+
+**Visuais** [inferido]: grafo ou funil por acordos para mostrar a passagem de
+capacidade a campi, acordos e filtros; escala comparável para TAM/SAM/SOM com
+unidades e bases explícitas; tabela ou gráfico de coortes para margem, CAC e
+payback; linha de trajetória 2027–2035 com valores rastreáveis; barras e cartões
+para canais, fontes e hipóteses. Todo gráfico tem texto ou tabela equivalente;
+nada de dados adicionais inventados, escalas enganosas ou telas simuladas. O
+íris identifica série ou marca, não cumprimento. As referências locais 02 e
+03 oferecem superfície escura de contraste e cartões claros, respectivamente
+[observado nos quadros]; combinar isso com a grade e as fontes Pactum.
+
+**Ritmo e leitura** [inferido]: tela inicial com hierarquia forte, seguida de
+blocos claros e um ou dois capítulos grafite para cadência visual. Alternar
+texto curto, figura e tabela; evitar agrupar todos os números em cartões iguais.
+Cada conclusão financeira recebe premissas e fonte próxima, com rótulos que
+distingam fato, projeção publicada, inferência, hipótese, cenário e decisão.
+Separar ARR de receita, preço hipotético de validação e projeções de resultados
+reais; evitar exigir que a ilustração transmita informações sozinha. Em 390/320
+px tabelas mantêm cabeçalhos e possibilidade de rolagem horizontal localizada.
+
+**Motion** [inferido]: revelar blocos em ordem, desenhar traços e barras uma
+vez sem alterar os dados, manter números finais no DOM e não usar loops múltiplos,
+fixação longa ou scroll sequestrado. Preferência de redução mostra todo o
+conteúdo no estado final; leitura, links e controle de expansão seguem acessíveis.
+
 ## 10. Decisões para Lucas
 
 1. Revisar o refinamento com cenas vetoriais e a alternância entre as seções.

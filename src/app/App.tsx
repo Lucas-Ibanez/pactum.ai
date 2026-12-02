@@ -1,10 +1,12 @@
 import { LinkDestino } from "@/landing/ui/navegacao";
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router";
 import { IdiomaProvider, useTextos, usePreparacao } from "@/idioma/Idioma";
 import PaginaLanding from "@/landing/PaginaLanding";
 import Cabecalho from "@/landing/Cabecalho";
 import { Container, Botao, Secao } from "@/landing/ui";
+
+const PaginaNegocio = lazy(() => import("@/negocio/PaginaNegocio"));
 
 function PaginaReservada({
   pagina,
@@ -41,7 +43,15 @@ function Aplicacao() {
   const preparacao = usePreparacao();
   const { pathname, hash, key } = useLocation();
   useEffect(() => {
-    document.title = `${textos.cabecalho.marca} · ${pathname === "/" ? textos.hero.titulo : pathname === "/demo" ? preparacao.demo.titulo : pathname === "/2035" ? preparacao.noticia.titulo : pathname === "/bastidores" ? preparacao.bastidores.titulo : preparacao.naoEncontrada.titulo}`;
+    document.title = `${textos.cabecalho.marca} · ${pathname === "/" ? textos.hero.titulo : pathname === "/business-model" ? textos.negocio.titulo : pathname === "/demo" ? preparacao.demo.titulo : pathname === "/2035" ? preparacao.noticia.titulo : pathname === "/bastidores" ? preparacao.bastidores.titulo : preparacao.naoEncontrada.titulo}`;
+    let descricao = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    if (!descricao) {
+      descricao = document.createElement("meta");
+      descricao.name = "description";
+      document.head.append(descricao);
+    }
+    descricao.content =
+      pathname === "/business-model" ? textos.negocio.descricao : textos.hero.subtitulo;
   }, [pathname, textos, preparacao]);
   useEffect(() => {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
@@ -66,6 +76,20 @@ function Aplicacao() {
         </span>
         <Routes>
           <Route path="/" element={<PaginaLanding />} />
+          <Route
+            path="/business-model"
+            element={
+              <Suspense
+                fallback={
+                  <Container className="negocio-carregando">
+                    <output>{textos.negocio.carregando}</output>
+                  </Container>
+                }
+              >
+                <PaginaNegocio />
+              </Suspense>
+            }
+          />
           <Route path="/demo" element={<PaginaReservada pagina="demo" />} />
           <Route path="/2035" element={<PaginaReservada pagina="noticia" />} />
           <Route path="/bastidores" element={<PaginaReservada pagina="bastidores" />} />

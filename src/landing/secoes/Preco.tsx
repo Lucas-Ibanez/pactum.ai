@@ -190,6 +190,17 @@ export default function Preco() {
             </div>
           </Detalhes>
         </Revelar>
+        <Revelar className="preco-estudo">
+          <div className="preco-estudo-texto">
+            <Selo>{t.estudo.rotulo}</Selo>
+            <h3>{t.estudo.titulo}</h3>
+            <p>{t.estudo.texto}</p>
+          </div>
+          <Botao href={t.estudo.href} variante="secundario">
+            {t.estudo.cta}
+            <span aria-hidden="true">↗</span>
+          </Botao>
+        </Revelar>
       </Container>
     </Secao>
   );

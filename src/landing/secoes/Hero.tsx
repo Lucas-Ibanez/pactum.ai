@@ -35,7 +35,7 @@ export default function Hero() {
               </Botao>
               <Botao href={t.ctaSecundario.href} variante="secundario">
                 {t.ctaSecundario.rotulo}
-                <span aria-hidden="true">↓</span>
+                <span aria-hidden="true">↗</span>
               </Botao>
             </div>
             <p className="hero-nota">{t.nota}</p>

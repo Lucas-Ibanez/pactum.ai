@@ -1,0 +1,66 @@
+========================================================================
+1) MERCADO 2035
+  campi >=150 MW nos EUA (baixo): 138
+  campi >=150 MW nos EUA (base): 364
+  campi >=150 MW nos EUA (alto): 652
+  TAM: 827 acordos | ARR 198 mi + implantação 5.2 + eventos 3.8 = 207 mi/ano
+  SAM base: EUA 150 + EMEA 17 + BR 3 = 170 acordos | ARR 40.6 mi | total 42.4 mi/ano
+  SAM baixo: 42 acordos | ARR 7.9 mi
+  SAM alto: 567 acordos | ARR 170.1 mi
+  SOM 2035 (40% do SAM): 68 acordos x ACV 225.5k = ARR 15.3 mi
+  ACV médio SAM 239.5k | ACV médio Pactum 225.5k | implantação média 90k
+
+  Tornado (ARR do SAM, US$ mi) — baixo / alto:
+    Acordos com obrigação monitorável (40% / 80%)          28.7 /   52.6  (amplitude  24.0)
+    Capacidade dos EUA em 2035 (106 / 230 GW)              24.3 /   47.3  (amplitude  23.0)
+    Contratam acompanhamento independente (40% / 70%)      30.8 /   50.4  (amplitude  19.6)
+    Porte médio do campus (500 / 300 MW)                   33.5 /   52.6  (amplitude  19.2)
+    ACV médio (US$ 190k / 300k)                            32.2 /   50.9  (amplitude  18.7)
+    Acordos por campus (1,0 / 1,5)                         33.5 /   47.8  (amplitude  14.4)
+    Parcela em campi >=150 MW (65% / 85%)                  35.8 /   45.4  (amplitude   9.6)
+
+  Alavancas: escopo completo +10.5 mi | adjacente SAM 36 mi, SOM +10.9 mi | requisitantes +4.8 mi
+  SOM com alavancas: 41.4 mi ARR
+
+========================================================================
+2) CUSTO DE SERVIR E MARGEM BRUTA POR PACOTE
+  2028 Essencial ACV   120k  horas   500  custo   87.3k  margem 27.2%
+  2028 Ampliado  ACV   230k  horas   860  custo  142.7k  margem 38.0%
+  2028 Gigawatt  ACV   400k  horas  1320  custo  216.0k  margem 46.0%
+  2028 mix Pactum: margem bruta 38.8%
+  2031 Essencial ACV   120k  horas   345  custo   62.7k  margem 47.8%
+  2031 Ampliado  ACV   230k  horas   605  custo  105.1k  margem 54.3%
+  2031 Gigawatt  ACV   400k  horas   920  custo  162.5k  margem 59.4%
+  2031 mix Pactum: margem bruta 54.9%
+  2035 Essencial ACV   120k  horas   225  custo   47.7k  margem 60.3%
+  2035 Ampliado  ACV   230k  horas   395  custo   78.8k  margem 65.7%
+  2035 Gigawatt  ACV   400k  horas   600  custo  120.0k  margem 70.0%
+  2035 mix Pactum: margem bruta 66.2%
+  Implantação Essencial (fee 60k): {2028: '1.2k margem', 2031: '19.5k margem', 2035: '32.0k margem'}
+
+========================================================================
+3) TRAJETÓRIA
+  2027: novos  0 | ativos   0.0 | ARR  0.00 mi | receita  0.12 mi | MB 10.0% | EBITDA  -1.04 mi | queima acumulada   -1.0 mi
+  2028: novos  3 | ativos   3.0 | ARR  0.36 mi | receita  0.55 mi | MB 30.4% | EBITDA  -2.08 mi | queima acumulada   -3.1 mi
+  2029: novos  5 | ativos   7.8 | ARR  1.03 mi | receita  1.37 mi | MB 36.0% | EBITDA  -2.91 mi | queima acumulada   -6.0 mi
+  2030: novos  8 | ativos  15.5 | ARR  2.27 mi | receita  2.87 mi | MB 42.7% | EBITDA  -3.87 mi | queima acumulada   -9.9 mi
+  2031: novos 10 | ativos  24.7 | ARR  3.99 mi | receita  4.79 mi | MB 49.2% | EBITDA  -4.24 mi | queima acumulada  -14.1 mi
+  2032: novos 12 | ativos  35.5 | ARR  6.61 mi | receita  7.68 mi | MB 53.5% | EBITDA  -3.59 mi | queima acumulada  -17.7 mi
+  2033: novos 13 | ativos  46.7 | ARR  9.62 mi | receita 10.87 mi | MB 57.3% | EBITDA  -2.27 mi | queima acumulada  -20.0 mi
+  2034: novos 14 | ativos  58.3 | ARR 12.54 mi | receita 13.95 mi | MB 60.5% | EBITDA  -0.75 mi | queima acumulada  -20.8 mi
+  2035: novos 15 | ativos  70.4 | ARR 15.88 mi | receita 17.47 mi | MB 63.7% | EBITDA   1.34 mi | queima acumulada  -20.8 mi
+  Participação do SAM em 2035: 41%
+
+========================================================================
+4) FUNIL 2035
+  novos campi/ano 36 -> acordos 44
+  gatilhos 89 -> qualificados 50 -> propostas 35 -> ganhos 15
+  conversão gatilho->ganho 17% | proposta->ganho 43%
+
+========================================================================
+5) UNIT ECONOMICS POR COORTE
+  2028: ACV 120k | implantação 60k (margem 1k) | MB 27% | lucro bruto/ano 33k | CAC 150k | payback 55 meses | LTV 166k | LTV/CAC 1.1x | S&M/US$ ARR novo 1.25
+  2031: ACV 162k | implantação 72k (margem 23k) | MB 52% | lucro bruto/ano 83k | CAC 210k | payback 27 meses | LTV 422k | LTV/CAC 2.0x | S&M/US$ ARR novo 1.30
+  2035: ACV 226k | implantação 90k (margem 48k) | MB 66% | lucro bruto/ano 149k | CAC 213k | payback 13 meses | LTV 757k | LTV/CAC 3.5x | S&M/US$ ARR novo 0.95
+  2035 com eficiência mediana (US$1,63 por US$1 de ARR novo): CAC 368k | payback 30 meses | LTV/CAC 2.1x
+  ACV/GM por ano: {2027: (0, 27), 2028: (120, 27), 2029: (131, 36), 2030: (147, 44), 2031: (162, 52), 2032: (186, 56), 2033: (206, 60), 2034: (215, 63), 2035: (226, 66)}

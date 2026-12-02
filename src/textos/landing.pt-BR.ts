@@ -89,7 +89,7 @@ export const textos = {
     subtitulo:
       "A Pactum acompanha os acordos entre campi de data center e suas comunidades: transforma cada cláusula em regra verificável, reúne a evidência e mostra quem pode agir.",
     ctaPrincipal: { rotulo: "Explorar o caso Campus Horizonte", href: "/demo" },
-    ctaSecundario: { rotulo: "Como funciona", href: "#como-funciona" },
+    ctaSecundario: { rotulo: "Modelo de negócio", href: "/business-model" },
     nota: "Demonstração com dados sintéticos · cerca de 4 min",
     rotuloCaso: "Campus Horizonte · fechamento de novembro de 2035",
     cartoes: [
@@ -271,6 +271,14 @@ export const textos = {
     cta: { rotulo: "Explorar o caso", href: "/demo" },
   },
   preco: {
+    estudo: {
+      rotulo: "Modelo de negócio e estudo de mercado",
+      titulo: "O que sustenta o preço — e a empresa?",
+      texto:
+        "Examine o modelo completo de preços, mercado bottom-up, unit economics, go-to-market e plano de capital, com fontes e cálculos reproduzíveis.",
+      cta: "Explorar o modelo de negócio",
+      href: "/business-model",
+    },
     leitura: { escala: "Preço em perspectiva" },
     titulo: "Quem paga e quanto.",
     lead: "O dono do campus contrata. Município, fundação e financiador usam o mesmo registro, sem cobrança adicional de acesso no cenário.",
@@ -516,6 +524,12 @@ export const textos = {
     },
   },
 
+  negocio: {
+    titulo: "Modelo de negócio e estudo de mercado",
+    carregando: "Carregando o modelo de negócio e estudo de mercado…",
+    descricao:
+      "Modelo de negócio fictício da Pactum em 2035: preços, mercado bottom-up, unit economics, go-to-market, capital, evidências e cálculos reproduzíveis.",
+  },
   noticia: {
     data: "Dezembro de 2035",
     titulo: "A startup que transforma acordos de data centers em rotina verificável",

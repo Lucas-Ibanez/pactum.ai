@@ -6,7 +6,7 @@ de data center e comunidades e conduz ao caso demonstrativo Campus Horizonte.
 
 A primeira versão da landing está implementada com nove seções, navegação
 responsiva e animações Motion. A hero tem um mini-datacenter vetorial animado;
-cenas de evidências, processo e comunidade estendem a mesma linguagem pelas seções.
+cenas de evidências e processo estendem a mesma linguagem pelas seções.
 As cenas secundárias pausam por interação; todos os loops respeitam redução de movimento.
 O inglês é o idioma inicial da entrega, com PT-BR disponível pelo seletor de
 bandeiras no header. O datacenter mantém animação com hover/foco; redução de
@@ -76,12 +76,13 @@ src/idioma/             contexto EN/PT-BR e seletor por bandeiras
 src/landing/ui/         primitivos de estrutura e movimento
 src/landing/secoes/     as nove seções da landing
 src/landing/animacoes/  cenas vetoriais, coordenação dos loops e conexões
+src/negocio/            estudo de negócio, gráficos e memória numérica auditada
 src/styles/             Tailwind, fontes e tokens locais
 src/textos/             copy comercial e mensagens de preparação separadas
 tests/                  testes de rotas e navegador
 ```
 
-Rotas: `/`, `/demo` (aceita `?evento=E06`), `/2035`, `/bastidores` e fallback
+Rotas: `/`, `/business-model`, `/demo` (aceita `?evento=E06`), `/2035`, `/bastidores` e fallback
 de página não encontrada. A demo, a notícia e os bastidores apresentam reservas
 explícitas enquanto aguardam seus materiais. Não existe replay simulado.
 
@@ -157,3 +158,18 @@ A seção 04 está preparada para o trailer do Caso Horizonte em uma moldura
 16:9, com reserva explícita enquanto o vídeo não for fornecido. Fontes, pôster
 e legendas são configurados em `src/landing/midia.ts`; instruções em
 [docs/TRAILER.md](docs/TRAILER.md).
+
+## Modelo de negócio e estudo de mercado
+
+`/business-model` apresenta os treze capítulos do modelo fornecido por Lucas,
+com inglês inicial e PT-BR completo. Os acessos ficam na Hero e na seção 05,
+abrindo nova guia. A leitura combina argumentos visíveis, gráficos de preços,
+mercado, sensibilidade, coortes, distribuição e trajetória, mais todos os
+detalhes e fontes em painéis nativos. É possível expandir a análise inteira.
+
+Os cenários do Python são dados estáticos; Python não é necessário para servir
+o site. Os arquivos originais e resultados reproduzidos ficam em `public/estudo/`.
+[docs/negocio/MEMORIA.md](docs/negocio/MEMORIA.md) documenta fórmulas, auditoria e
+limites. ARR e receita total, SOM por participação e trajetória comercial são
+mostrados separadamente. Os números da Pactum são hipóteses do case, sem clientes
+reais validados; fontes primárias reabertas têm notas de interpretação.

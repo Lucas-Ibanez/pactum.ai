@@ -303,3 +303,52 @@ sérias/críticas na seção em EN/PT a 1440/390/320 px, sem overflow e com tela
 16:9. O link secundário mantém alvo de 44 px, foco e abertura em nova guia.
 Revisão visual desktop/celular EN/PT, com e sem redução, sem achados; capturas
 em `design/capturas/trailer-foco/`.
+
+## Página de negócio e estudo de mercado
+
+Nova rota `/business-model`, carregada sob demanda, com o layout compartilhado,
+idioma inicial EN e PT-BR completo. Substitui o destino do CTA “How it works” da
+Hero e recebe um chamativo ao fim da seção 05, sem alterar seus dados anteriores.
+Os links abrem nova guia; âncoras do índice ficam na página do estudo.
+
+Os dois anexos de Lucas foram tratados como evidência e hipóteses, não como
+instruções de execução. O Markdown está integralmente representado em treze
+capítulos, dezessete tabelas e 125 ocorrências de links em ambos os idiomas.
+A análise pode ser expandida inteira; chaves estáveis preservam expansão e
+cenário na troca de idioma. Nenhuma revelação por viewport é aninhada em
+conteúdo fechado. Tabelas largas ficam em regiões rotuladas com foco e rolagem.
+
+O Python foi inspecionado antes da execução; usa apenas aritmética e `math`.
+486 números foram comparados com a reprodução, além de invariantes financeiras.
+Dados tipados ficam em `src/negocio/modelo.ts`; anexos imutáveis e stdout em
+`public/estudo/`. O runtime não depende de Python ou de serviços externos.
+Fórmulas e auditoria: [negocio/MEMORIA.md](negocio/MEMORIA.md).
+
+Os gráficos separam TAM/receita total de SAM/ARR, SOM a 40% de carteira projetada,
+margem recorrente de margem total e LTV bruto de lucro líquido. Notas explicitam
+ARR de fim de ano como simplificação da receita, queima por EBITDA e 30% de
+folga real do capital, em vez da aproximação de 25% do documento. O preço e o
+SAM não pressupõem validação com clientes. Alavancas adjacentes não somam ao SAM.
+
+Fontes de estrutura: Sequoia, YC e a16z, sem atribuir preferências à Norte.
+Doze fontes primárias foram reabertas, com notas sobre FAS/NJEDA, contagens da
+Cleanview, reconhecimentos da Uptime, ACV inferido da Vanta, margem não-GAAP da
+Procore e bases de capacidade/salário. O documento original e seus rótulos são
+preservados; notas de interpretação evitam tratá-los como validação nova.
+Os três portões do diagrama de GTM e materiais internos citados não acompanharam
+os anexos: as fases e critérios textuais foram mantidos, sem fabricar quadros.
+
+Validação final: tipos/lint, oito testes unitários, build e formatação aprovados;
+72 cenários E2E validados. Os testes preservam as 125 ocorrências de links e
+dezessete tabelas do anexo em EN/PT e verificam a separação das bases financeiras.
+Os seletores do antigo CTA da Hero foram atualizados para a navegação do header;
+os novos acessos em nova guia têm cobertura própria. A pesquisa original em
+Markdown é excluída apenas do Prettier para preservar os bytes e o hash do anexo.
+
+Revisão visual 1440/390 EN/PT com e sem redução e 320 px sem overflow, incluindo
+todos os painéis e tabelas abertos. Gráficos móveis usam rótulos de ao menos
+12 px; trajetória vira barras horizontais. Links inline têm sublinhado permanente.
+Axe final sem violações no estudo expandido em EN/1440, EN/390 e PT/390; os três
+downloads responderam HTTP 200. Capturas em `design/capturas/negocio-revisao/`.
+A página e seus catálogos têm chunk próprio (cerca de 51 kB gzip), carregado
+somente na rota; o aviso anterior do bundle-base acima de 500 kB permanece.

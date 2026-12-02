@@ -12,6 +12,7 @@
 @import "./ia-produto.css";
 @import "./narrativa-acordo.css";
 @import "./trailer.css";
+@import "./estudo-chamada.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

@@ -57,7 +57,7 @@ export const textos = {
     subtitulo:
       "Pactum monitors agreements between data center campuses and their communities: turning each clause into a verifiable rule, gathering evidence and showing who can act.",
     ctaPrincipal: { rotulo: "Explore the Campus Horizonte case", href: "/demo" },
-    ctaSecundario: { rotulo: "How it works", href: "#como-funciona" },
+    ctaSecundario: { rotulo: "Business model", href: "/business-model" },
     nota: "Demo with synthetic data · about 4 min",
     rotuloCaso: "Campus Horizonte · November 2035 close",
     cartoes: [
@@ -237,6 +237,14 @@ export const textos = {
     cta: { rotulo: "Explore the case", href: "/demo" },
   },
   preco: {
+    estudo: {
+      rotulo: "Business model & market study",
+      titulo: "What supports the price — and the business?",
+      texto:
+        "Examine the full pricing model, bottom-up market size, unit economics, go-to-market and capital plan, with sources and reproducible calculations.",
+      cta: "Explore the business model",
+      href: "/business-model",
+    },
     leitura: { escala: "Price in perspective" },
     titulo: "Who pays, and how much.",
     lead: "The campus owner pays. The municipality, foundation and lender use the same record, with no additional access fee in this scenario.",
@@ -482,6 +490,12 @@ export const textos = {
     },
   },
 
+  negocio: {
+    titulo: "Business model & market study",
+    carregando: "Loading the business model and market study…",
+    descricao:
+      "Pactum’s fictional 2035 business model: pricing, bottom-up market sizing, unit economics, go-to-market, capital, evidence and reproducible calculations.",
+  },
   noticia: {
     data: "December 2035",
     titulo: "The startup turning data center agreements into a verifiable routine",

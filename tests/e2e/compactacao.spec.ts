@@ -69,7 +69,8 @@ test("leitura compacta mantém os argumentos disponíveis por teclado e fontes e
   await expect(page.locator("html")).toHaveAttribute("lang", "pt-BR");
   await fonteAberta.close();
 
-  const atalho = page.locator('.hero-acoes a[href$="#como-funciona"]');
+  await page.locator(".botao-menu").click();
+  const atalho = page.locator('#menu-mobile a[href$="#como-funciona"]');
   await expect(atalho).not.toHaveAttribute("target", "_blank");
   const totalGuias = context.pages().length;
   await atalho.click();

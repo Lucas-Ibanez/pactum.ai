@@ -348,6 +348,15 @@ Em todos os estados, o desenho não intercepta foco nem cliques.
 
 ### Seção 04 · Trailer do caso Horizonte
 
+Refinamento autorizado por Lucas: esta seção funciona como descanso da leitura.
+O vídeo ocupa a largura completa do container, com título curto em uma linha
+acima e uma legenda discreta abaixo. Sem coluna de texto, parágrafos de apoio,
+marca repetida, tarja branca ou botão de CTA dominante. Um link secundário para
+o caso acompanha a nota de ficção abaixo da moldura. A reserva temporária usa
+apenas um ícone de filme e “Trailer em preparação”; não simula reprodução.
+No celular, manter 16:9 e permitir que a legenda quebre com respiro. O player e
+seu estado de erro preservam controles, acessibilidade e configuração existente.
+
 Lucas autorizou substituir “Para quem” por uma apresentação do trailer da demo.
 Preservar a âncora `para-quem` por compatibilidade; navegação passa a dizer
 “Trailer”. Moldura 16:9 em grafite, borda sutil e raio de 16 px; abertura

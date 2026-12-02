@@ -1,26 +1,27 @@
-.trailer-abertura {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 64px;
-  align-items: end;
+/* Uma pausa de leitura: a mídia ocupa o plano principal, sem coluna de apoio. */
+.secao.trailer-secao[data-narrativa] {
+  padding-block: 56px;
 }
 .trailer-abertura .secao-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+}
+.trailer-abertura .secao-indice {
+  flex: 0 0 auto;
   margin: 0;
 }
 .trailer-abertura h2 {
-  max-width: 24ch;
-}
-.trailer-abertura .lead {
-  max-width: 43ch;
-  margin: 0;
+  max-width: none;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
 }
 .trailer-moldura {
-  max-width: 1040px;
-  margin: 32px auto 0;
-  border: 1px solid var(--p-border);
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--p-surface);
+  width: 100%;
+  margin: 24px 0 0;
 }
 .trailer-tela {
   aspect-ratio: 16 / 9;
@@ -29,24 +30,18 @@
   place-items: center;
   isolation: isolate;
   overflow: hidden;
+  border: 1px solid rgb(184 166 255 / 0.24);
+  border-radius: 16px;
   background: var(--p-brand-graphite);
   color: white;
+  box-shadow: 0 16px 40px rgb(23 21 34 / 0.06);
 }
 .trailer-tela::before {
   content: "";
   position: absolute;
   z-index: -1;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 100%, rgb(91 70 178 / 0.3), transparent 75%);
-  pointer-events: none;
-}
-.trailer-tela::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 24px;
-  border: 1px solid rgb(184 166 255 / 0.15);
-  border-radius: 12px;
+  background: radial-gradient(ellipse at 50% 100%, rgb(91 70 178 / 0.2), transparent 75%);
   pointer-events: none;
 }
 .trailer-tela video {
@@ -63,103 +58,93 @@
   inset: 0;
   display: flex;
   align-items: center;
-  flex-direction: column;
   justify-content: center;
-  gap: 20px;
-  padding: 40px;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
   text-align: center;
 }
-.trailer-reserva img {
-  position: absolute;
-  top: 32px;
-  left: 32px;
-  width: 144px;
-  height: auto;
+.trailer-filme {
+  width: 40px;
+  height: 40px;
+  color: var(--p-accent);
 }
 .trailer-reserva-conteudo {
   display: flex;
-  flex-direction: column;
   align-items: center;
+  flex-direction: column;
   gap: 16px;
 }
-.trailer-filme {
-  width: 64px;
-  height: 64px;
+.trailer-status,
+.trailer-descricao {
+  max-width: 42ch;
   color: var(--p-accent);
-}
-.trailer-status {
-  color: var(--p-accent);
-  background: rgb(184 166 255 / 0.06);
-  border-color: rgb(184 166 255 / 0.35);
-  font-size: 12px;
-  line-height: 18px;
-}
-.trailer-reserva p {
-  max-width: 40ch;
-  color: var(--p-accent);
-  font-size: 16px;
-  line-height: 26px;
-}
-.trailer-reserva .trailer-caso {
-  color: white;
-  font-size: 28px;
-  line-height: 36px;
-  font-weight: 500;
-  letter-spacing: -0.025em;
+  font-size: 14px;
+  line-height: 22px;
 }
 .trailer-rodape {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding: 24px 28px;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  padding: 8px 2px 0;
 }
 .trailer-rodape p {
   font-size: 12px;
   line-height: 20px;
   color: var(--p-text-muted);
 }
-.trailer-rodape .botao {
-  flex-shrink: 0;
+.trailer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding-block: 8px;
+  color: var(--p-primary);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.trailer-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 @media (max-width: 767px) {
-  .trailer-abertura {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
+  .secao.trailer-secao[data-narrativa] {
+    padding-block: 40px;
+  }
+  .trailer-abertura .secao-cabecalho {
+    display: block;
+  }
+  .trailer-abertura .secao-indice {
+    margin-bottom: 12px;
+  }
+  .trailer-abertura h2 {
+    font-size: 24px;
+    line-height: 32px;
   }
   .trailer-moldura {
-    margin-top: 24px;
-  }
-  .trailer-tela::after {
-    inset: 12px;
-    border-radius: 8px;
+    margin-top: 20px;
   }
   .trailer-reserva {
     gap: 12px;
-    padding: 12px;
+    padding: 16px;
+  }
+  .trailer-filme {
+    width: 32px;
+    height: 32px;
   }
   .trailer-reserva-conteudo {
-    gap: 6px;
+    gap: 12px;
   }
-  .trailer-reserva img,
-  .trailer-filme {
-    display: none;
-  }
-  .trailer-reserva p {
+  .trailer-status,
+  .trailer-descricao {
     font-size: 12px;
-    line-height: 18px;
-  }
-  .trailer-reserva .trailer-caso {
-    font-size: 18px;
-    line-height: 26px;
+    line-height: 20px;
   }
   .trailer-rodape {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 16px;
-    padding: 20px;
-  }
-  .trailer-rodape .botao {
-    justify-content: center;
+    padding-top: 12px;
   }
 }

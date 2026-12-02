@@ -228,16 +228,13 @@ export const textos = {
     ],
   },
   trailer: {
-    titulo: "The Horizonte case, in motion.",
-    lead: "A closer look at the agreement, its evidence and the people entitled to act.",
-    rotulo: "Campus Horizonte case",
+    titulo: "Inside the Horizonte case.",
     pendente: "Trailer in preparation",
-    descricao: "Follow the path from a clause to a month-end close in the demo trailer.",
     nota: "Fictional case · synthetic data",
     player: "Campus Horizonte demo trailer",
     indisponivel: "The trailer is temporarily unavailable. You can still explore the case.",
     legendas: { en: "English", ptBR: "Português (Brasil)" },
-    cta: { rotulo: "Explore the Horizonte case", href: "/demo" },
+    cta: { rotulo: "Explore the case", href: "/demo" },
   },
   preco: {
     leitura: { escala: "Price in perspective" },

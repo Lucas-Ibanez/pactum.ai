@@ -262,16 +262,13 @@ export const textos = {
   },
 
   trailer: {
-    titulo: "O caso Horizonte, em movimento.",
-    lead: "Um olhar sobre o acordo, suas evidências e quem tem o direito de agir.",
-    rotulo: "Caso Campus Horizonte",
+    titulo: "Por dentro do caso Horizonte.",
     pendente: "Trailer em preparação",
-    descricao: "Acompanhe o percurso da cláusula ao fechamento de mês no trailer da demo.",
     nota: "Caso fictício · dados sintéticos",
     player: "Trailer da demo Campus Horizonte",
     indisponivel: "O trailer está temporariamente indisponível. Você ainda pode explorar o caso.",
     legendas: { en: "English", ptBR: "Português (Brasil)" },
-    cta: { rotulo: "Explorar o caso Horizonte", href: "/demo" },
+    cta: { rotulo: "Explorar o caso", href: "/demo" },
   },
   preco: {
     leitura: { escala: "Preço em perspectiva" },

@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { useTextos } from "@/idioma/Idioma";
 import { trailerHorizonte } from "@/landing/midia";
-import { Botao, Container, Revelar, Secao, Selo } from "@/landing/ui";
+import { Container, LinkDestino, Revelar, Secao } from "@/landing/ui";
 
 export default function Trailer() {
   const t = useTextos().trailer;
@@ -24,9 +24,6 @@ export default function Trailer() {
               04
             </span>
             <h2 id="para-quem-titulo">{t.titulo}</h2>
-          </Revelar>
-          <Revelar className="trailer-contexto">
-            <p className="lead">{t.lead}</p>
           </Revelar>
         </div>
 
@@ -60,14 +57,6 @@ export default function Trailer() {
               </video>
             ) : (
               <div className="trailer-reserva">
-                <img
-                  className="trailer-reserva-marca"
-                  src="/marca/pactum-horizontal-reverse.svg"
-                  alt=""
-                  width="474"
-                  height="112"
-                  aria-hidden="true"
-                />
                 <div className="trailer-reserva-conteudo">
                   <svg
                     className="trailer-filme"
@@ -81,21 +70,21 @@ export default function Trailer() {
                     <rect x="8" y="12" width="48" height="40" rx="8" />
                     <path d="M19 12v40m26-40v40M8 24h11M8 40h11m26-16h11M45 40h11M27 25h10M27 32h10M27 39h6" />
                   </svg>
-                  {!falhou && <Selo className="trailer-status">{t.pendente}</Selo>}
-                  <p className="trailer-caso">{t.rotulo}</p>
-                  <p className="trailer-descricao" role={falhou ? "status" : undefined}>
-                    {falhou ? t.indisponivel : t.descricao}
-                  </p>
+                  {falhou ? (
+                    <output className="trailer-descricao">{t.indisponivel}</output>
+                  ) : (
+                    <p className="trailer-status">{t.pendente}</p>
+                  )}
                 </div>
               </div>
             )}
           </div>
           <figcaption className="trailer-rodape">
             <p>{t.nota}</p>
-            <Botao href={t.cta.href}>
+            <LinkDestino className="trailer-link" to={t.cta.href}>
               {t.cta.rotulo}
               <span aria-hidden="true">↗</span>
-            </Botao>
+            </LinkDestino>
           </figcaption>
         </figure>
       </Container>

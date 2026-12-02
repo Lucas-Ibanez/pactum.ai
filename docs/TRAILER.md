@@ -6,6 +6,10 @@ os links existentes; o menu passa a exibir “Trailer” em ambos os idiomas.
 O vídeo final ainda não foi fornecido. A reserva é explícita, sem reprodução
 simulada, duração inventada ou requisição de arquivos inexistentes.
 
+O layout dá prioridade à mídia: título curto, vídeo na largura do container e
+legenda discreta com link secundário. Não há coluna de apoio, descrição sobre
+a capa, marca repetida ou tarja de CTA. A reserva mostra apenas ícone e status.
+
 Para integrar o material, coloque os arquivos em `public/landing/trailer/` e
 preencha `src/landing/midia.ts`:
 

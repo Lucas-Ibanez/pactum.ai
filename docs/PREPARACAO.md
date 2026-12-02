@@ -287,3 +287,19 @@ Revisão visual EN/PT em 1440/390 com e sem redução, mais 320 px, sem corte ou
 overflow. Axe sem violações sérias/críticas no trailer e no painel de IA;
 nenhuma mídia vazia ou inexistente é requisitada. Capturas locais em
 `design/capturas/revisao-trailer/` e `design/capturas/revisao-trailer-en/`.
+
+### Trailer como pausa de leitura
+
+A pedido de Lucas, a seção foi simplificada para priorizar o vídeo: moldura
+16:9 na largura do container, título curto e nota com link discreto abaixo.
+Foram retirados os parágrafos de apoio, a marca repetida, o título sobre a
+capa e a faixa branca com botão. A reserva contém só ícone e status. Player,
+fontes, pôster, legendas e fallback permanecem preparados na configuração local.
+
+Tipos/lint, cinco testes unitários, build e formatação aprovados. Os 64 cenários
+E2E foram validados: um timeout de navegação sob carga passou em reexecução
+isolada, sem alteração de código ou dos limites do teste. Axe sem violações
+sérias/críticas na seção em EN/PT a 1440/390/320 px, sem overflow e com tela
+16:9. O link secundário mantém alvo de 44 px, foco e abertura em nova guia.
+Revisão visual desktop/celular EN/PT, com e sem redução, sem achados; capturas
+em `design/capturas/trailer-foco/`.

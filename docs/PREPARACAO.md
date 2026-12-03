@@ -362,3 +362,13 @@ continuam abrindo em outra guia. O E2E verifica os dois acessos sem criar págin
 O retorno pelo “Back to Pactum” e pela logo do header também usa a mesma guia.
 O E2E cobre ida e volta pelos dois controles, em EN/PT, sem novas páginas e
 preservando o idioma selecionado.
+
+## Favicon compatível
+
+O título das abas permanece apenas “Pactum”. O favicon passa a ter PNG de
+16/32 px e ICO multirresolução em `/favicon.ico`, com URLs versionadas para
+renovar o cache. O SVG oficial foi preservado; as imagens foram rasterizadas
+sem redesenho, recorte ou recoloração. Regeneração: `node scripts/gerar-favicon.mjs`.
+O Chromium decodificou corretamente ICO e PNG, todos com HTTP 200 e MIME de
+imagem correspondente. Não é necessário regenerar esses assets para executar
+ou construir o site.

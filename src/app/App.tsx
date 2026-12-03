@@ -5,6 +5,7 @@ import { IdiomaProvider, useTextos, usePreparacao } from "@/idioma/Idioma";
 import PaginaLanding from "@/landing/PaginaLanding";
 import Cabecalho from "@/landing/Cabecalho";
 import { Container, Botao, Secao } from "@/landing/ui";
+import { IconeSocial } from "@/landing/ui/IconeSocial";
 
 const PaginaNegocio = lazy(() => import("@/negocio/PaginaNegocio"));
 const PaginaReportagem = lazy(() => import("@/reportagem/PaginaReportagem"));
@@ -126,7 +127,8 @@ function Aplicacao() {
             </div>
             <div className="rodape-links">
               {textos.rodape.links.map((link) => (
-                <LinkDestino key={link.href} to={link.href}>
+                <LinkDestino key={link.id} to={link.href} target="_blank">
+                  <IconeSocial rede={link.id === "linkedin" ? "linkedin" : "github"} />
                   {link.rotulo}
                 </LinkDestino>
               ))}

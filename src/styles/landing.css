@@ -971,8 +971,12 @@
   align-content: start;
 }
 .rodape-links a {
+  gap: 8px;
   color: var(--p-text-muted);
   text-decoration: none;
+}
+.rodape-links svg {
+  flex-shrink: 0;
 }
 .rodape-links a:hover {
   color: var(--p-primary);

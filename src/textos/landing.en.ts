@@ -527,10 +527,13 @@ export const textos = {
   rodape: {
     assinatura: "Clarity to monitor. Evidence to act.",
     links: [
-      { rotulo: "Demo", href: "/demo" },
-      { rotulo: "News from 2035", href: "/2035" },
-      { rotulo: "Behind the case", href: "/bastidores" },
-      { rotulo: "Process video", href: "/bastidores#video" },
+      { id: "landing", rotulo: "Landing page", href: "https://github.com/Lucas-Ibanez/pactum.ai" },
+      { id: "mvp", rotulo: "Horizonte case · MVP", href: "https://github.com/Lucas-Ibanez/pactum" },
+      {
+        id: "linkedin",
+        rotulo: "LinkedIn",
+        href: "https://www.linkedin.com/in/lucas-gabriel-ibanez/",
+      },
     ],
     nota: "Synthetic data, documents and actors.",
   },

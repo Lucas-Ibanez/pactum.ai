@@ -561,10 +561,13 @@ export const textos = {
   rodape: {
     assinatura: "Clareza para acompanhar. Evidência para agir.",
     links: [
-      { rotulo: "Demo", href: "/demo" },
-      { rotulo: "Notícia 2035", href: "/2035" },
-      { rotulo: "Bastidores", href: "/bastidores" },
-      { rotulo: "Vídeo de processo", href: "/bastidores#video" },
+      { id: "landing", rotulo: "Landing page", href: "https://github.com/Lucas-Ibanez/pactum.ai" },
+      { id: "mvp", rotulo: "Caso Horizonte · MVP", href: "https://github.com/Lucas-Ibanez/pactum" },
+      {
+        id: "linkedin",
+        rotulo: "LinkedIn",
+        href: "https://www.linkedin.com/in/lucas-gabriel-ibanez/",
+      },
     ],
     nota: "Dados, documentos e atores sintéticos.",
   },

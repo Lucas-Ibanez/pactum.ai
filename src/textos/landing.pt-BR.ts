@@ -531,6 +531,10 @@ export const textos = {
       "Modelo de negócio fictício da Pactum em 2035: preços, mercado bottom-up, unit economics, go-to-market, capital, evidências e cálculos reproduzíveis.",
   },
   noticia: {
+    foto: {
+      alt: "Lucas Ibanez diante do logotipo da Pactum em um escritório, em uma composição do cenário fictício de 2035.",
+      legenda: "Lucas Ibanez na sede da Pactum. Imagem criada para o cenário fictício de 2035.",
+    },
     data: "1º de outubro de 2035",
     veiculo: "Folha de S.Paulo · referência editorial",
     contexto: "Reportagem fictícia · não publicada pela Folha",

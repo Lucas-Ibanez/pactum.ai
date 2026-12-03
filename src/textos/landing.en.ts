@@ -497,6 +497,11 @@ export const textos = {
       "Pactum’s fictional 2035 business model: pricing, bottom-up market sizing, unit economics, go-to-market, capital, evidence and reproducible calculations.",
   },
   noticia: {
+    foto: {
+      alt: "Lucas Ibanez standing in front of the Pactum logo in an office, in a composition for the fictional 2035 scenario.",
+      legenda:
+        "Lucas Ibanez at Pactum’s headquarters. Image created for the fictional 2035 scenario.",
+    },
     data: "October 1, 2035",
     veiculo: "Folha de S.Paulo · editorial reference",
     contexto: "Fictional feature · not published by Folha",

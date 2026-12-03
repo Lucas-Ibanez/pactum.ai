@@ -6,3 +6,4 @@ export { FocoRolagem, TracoRolagem, Fragmento } from "./ritmo";
 export { Detalhes } from "./Detalhes";
 export { LinkDestino } from "./navegacao";
 export { TextoEditorial, Trecho } from "./TextoEditorial";
+export { FotoReportagem } from "./FotoReportagem";

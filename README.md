@@ -184,6 +184,9 @@ ficam antes do título e na nota final. Autoria, investimentos, parcerias e
 declarações integram o cenário fornecido por Lucas.
 
 O corpo contém 32 parágrafos em seis capítulos, dois quadros Raio-X e duas
-tabelas. O anexo original está em `docs/reportagem/FONTE.md`; foto ausente,
-títulos alternativos e apêndice editorial não são apresentados como notícia.
+tabelas. O anexo original está em `docs/reportagem/FONTE.md`; títulos
+alternativos e apêndice editorial não são apresentados como notícia.
+A capa fornecida por Lucas está preservada em `design/reportagem/original/`,
+com versões WebP responsivas em `public/reportagem/` para a seção 07 e a matéria.
+Para reproduzir os derivados, execute `node scripts/gerar-imagem-reportagem.mjs`.
 A cronologia narrativa não altera silenciosamente o estudo financeiro.

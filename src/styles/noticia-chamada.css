@@ -1,3 +1,31 @@
+.noticia-layout {
+  align-items: center;
+}
+.noticia-data {
+  display: block;
+  padding-block: 0;
+  min-height: 0;
+}
+.noticia-edicao {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.noticia-edicao .secao-indice {
+  margin: 0;
+}
+.noticia-edicao p {
+  font-size: 12px;
+  line-height: 20px;
+  color: var(--p-text-muted);
+}
+.noticia-foto {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
 .noticia-conteudo .noticia-veiculo {
   font-size: 12px;
   line-height: 20px;

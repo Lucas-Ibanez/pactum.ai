@@ -14,7 +14,12 @@ test("reportagem apresenta texto integral, referência editorial e contexto fict
   await expect(page.locator(".reportagem-corpo .reportagem-prosa p")).toHaveCount(32);
   await expect(page.locator(".reportagem-capitulo")).toHaveCount(6);
   await expect(page.locator(".reportagem-tabela table")).toHaveCount(2);
-  await expect(page.locator(".reportagem-pagina img")).toHaveCount(0);
+  const capa = page.locator(".reportagem-capa img");
+  await expect(capa).toHaveCount(1);
+  await capa.scrollIntoViewIfNeeded();
+  await expect(capa).toHaveJSProperty("complete", true);
+  expect(await capa.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+  await expect(capa).toHaveAttribute("alt", /Lucas Ibanez/);
   const real = page.locator(".reportagem-relacionadas a");
   await expect(real).toHaveCount(1);
   await expect(real).toHaveAttribute("target", "_blank");
@@ -43,6 +48,10 @@ test("chamada 07 abre a matéria na mesma guia e o retorno mantém idioma", asyn
   await page.goto("/");
   await page.locator('[data-idioma="pt-BR"]').click();
   const link = page.locator("#noticia .noticia-link");
+  const imagem = page.locator("#noticia .noticia-foto");
+  await imagem.scrollIntoViewIfNeeded();
+  await expect(imagem).toHaveJSProperty("complete", true);
+  expect(await imagem.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
   await expect(link).toHaveAttribute("target", "_self");
   await expect(page.locator("#noticia")).toContainText("não publicada pela Folha");
   const paginas = context.pages().length;

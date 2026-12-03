@@ -21,8 +21,14 @@ fonte são autoria/personagens fictícios. Não há autenticação ou paywall si
 
 ## Tratamento do material
 
-- A fotografia aparece só como instrução de produção no anexo; nenhum arquivo
-  foi fornecido. Não foi criada foto nem mantido crédito para imagem inexistente.
+- A fotografia inicialmente ausente foi fornecida por Lucas em 03/12/2026.
+  O original está em `design/reportagem/original/imagem_reportagem_2035.jpg`.
+  A composição inteira aparece na seção 07 e, maior, antes do corpo da reportagem,
+  com legenda EN/PT que identifica o cenário fictício. Nenhum crédito foi inventado.
+  `node scripts/gerar-imagem-reportagem.mjs` reproduz os WebP de 600, 900, 1500
+  e 2400 px em `public/reportagem/` (16–165 KB). O navegador escolhe pelo `srcset`;
+  dimensões explícitas reservam o espaço e o carregamento é adiado até a aproximação
+  da imagem. Não há recorte, retoque nem dependência externa para servir os arquivos.
 - Os quatro títulos alternativos e a ficha de consistência são material editorial.
   Não são apresentados como corpo da reportagem.
 - O apêndice pede mudança de cronologia no estudo de negócio. Essa orientação
@@ -56,7 +62,12 @@ do fade do cabeçalho, mantendo a checagem axe. Revisão visual EN/PT 1440/390
 com e sem redução e 320 px sem overflow global; tabelas mantêm palavras inteiras
 e mostram dica de rolagem. Axe sem violações nos seis cenários do artigo.
 
-O lint nativo permanece impedido pelo Controle de Aplicativos do Windows ao
-carregar o binding do Oxlint. O fallback WASM indicado pelo loader não estava
-publicado para a versão usada. Nenhuma política, dependência ou lockfile foi
-alterado para contornar o bloqueio. Esse check não é declarado como aprovado.
+Na integração da capa, `npm run check` passou integralmente, incluindo o lint.
+O bloqueio do binding do Oxlint pelo Windows, registrado na sessão anterior,
+não se repetiu. Nenhuma política, dependência ou lockfile foi alterado.
+
+A capa foi revisada em EN/PT, 1440 e 390 px, com e sem redução de movimento,
+com composição inteira e sem distorção. Em 320 px não há overflow global.
+As 16 capturas desta integração ficam em `design/capturas/capa-reportagem/`.
+Os 80 cenários E2E passaram novamente em execução completa com dois workers,
+incluindo carregamento das imagens e navegação na mesma guia.

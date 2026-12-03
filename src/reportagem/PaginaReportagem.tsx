@@ -1,6 +1,14 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router";
-import { Container, LinkDestino, Revelar, TextoEditorial, Trecho } from "@/landing/ui";
+import {
+  Container,
+  FotoReportagem,
+  LinkDestino,
+  Revelar,
+  TextoEditorial,
+  Trecho,
+} from "@/landing/ui";
+import { useTextos } from "@/idioma/Idioma";
 import { useReportagem } from "./useReportagem";
 import "./reportagem.css";
 
@@ -26,6 +34,7 @@ function Prosa({ texto }: { texto: string }) {
 
 export default function PaginaReportagem() {
   const { t, ui } = useReportagem();
+  const { noticia } = useTextos();
   const { hash } = useLocation();
   useEffect(() => {
     if (!hash) return;
@@ -67,6 +76,10 @@ export default function PaginaReportagem() {
           </div>
           <p className="reportagem-referencia">{ui.referencia}</p>
         </header>
+        <figure className="reportagem-capa">
+          <FotoReportagem sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1151px) calc(100vw - 96px), 1040px" />
+          <figcaption>{noticia.foto.legenda}</figcaption>
+        </figure>
         <div className="reportagem-leitura">
           <div className="reportagem-corpo">
             <Prosa texto={t.abertura} />

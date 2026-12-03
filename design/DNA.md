@@ -465,10 +465,13 @@ com tabelas semânticas e rolagem horizontal localizada se necessário. A matér
 e os quadros são conteúdo; outros títulos e apêndice de consistência são material
 editorial do anexo, não texto obrigatório da reportagem.
 
-**Imagem e movimento** [inferido]: o anexo menciona uma foto de Lucas, mas ela
-não foi fornecida. Não inventar fotografia, local ou crédito de divulgação; a
-abertura pode ser tipográfica ou usar ilustração conceitual Pactum claramente
-identificada, sem representar o fundador. Usar entrada discreta na abertura e
+**Imagem e movimento** [autorizado em 03/12/2026]: Lucas forneceu a capa
+`imagem_reportagem_2035.jpg`. Preservar a composição inteira, sem recortes ou
+retoques: na seção 07, a imagem substitui o fólio decorativo; na reportagem,
+aparece entre os metadados e o corpo, com largura máxima de 1040 px e legenda
+que identifica o cenário fictício. Original em `design/reportagem/original/`,
+derivados WebP responsivos em `public/reportagem/`; não inventar crédito
+fotográfico. Usar entrada discreta na abertura e
 elementos de apoio, nunca impedir o corpo integral de aparecer na leitura e
 respeitar `prefers-reduced-motion`. Não adicionar autoplay ou loops paralelos.
 

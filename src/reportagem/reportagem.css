@@ -116,6 +116,22 @@
   align-items: start;
   margin: 40px auto 0;
 }
+.reportagem-capa {
+  max-width: 1040px;
+  margin: 32px auto 0;
+}
+.reportagem-capa img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.reportagem-capa figcaption {
+  margin-top: 12px;
+  color: var(--p-text-muted);
+  font-size: 12px;
+  line-height: 20px;
+}
 .reportagem-corpo {
   min-width: 0;
   max-width: 68ch;

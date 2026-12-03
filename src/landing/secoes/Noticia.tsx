@@ -1,4 +1,4 @@
-import { Botao, Container, FocoRolagem, Revelar, Secao, TracoRolagem } from "@/landing/ui";
+import { Botao, Container, FotoReportagem, Revelar, Secao } from "@/landing/ui";
 import { useTextos } from "@/idioma/Idioma";
 
 export default function Noticia() {
@@ -9,16 +9,16 @@ export default function Noticia() {
     <Secao id="noticia" data-secao="noticia" aria-labelledby="noticia-titulo" tom="claro">
       <Container className="noticia-layout">
         <Revelar className="noticia-data">
-          <span className="secao-indice" aria-hidden="true">
-            07
-          </span>
-          <p>{t.data}</p>
-          <TracoRolagem className="noticia-traco" />
-          <FocoRolagem className="noticia-ano">
-            <span className="noticia-folio" aria-hidden="true">
-              2035
+          <div className="noticia-edicao">
+            <span className="secao-indice" aria-hidden="true">
+              07
             </span>
-          </FocoRolagem>
+            <p>{t.data}</p>
+          </div>
+          <FotoReportagem
+            className="noticia-foto"
+            sizes="(max-width: 767px) calc(100vw - 88px), (max-width: 1023px) 30vw, 360px"
+          />
         </Revelar>
 
         <Revelar className="noticia-conteudo" delay={0.07}>

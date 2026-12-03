@@ -382,8 +382,11 @@ e não simula uma publicação autêntica do jornal. Avisos de ficção aparecem
 antes do título, nos quadros e na nota final. O primeiro acesso é inglês;
 o CTA da seção 07 navega na mesma guia e conserva o idioma.
 
-O anexo original é preservado em `docs/reportagem/FONTE.md`. Foto inexistente,
-títulos alternativos e apêndice de produção foram separados do corpo da matéria.
+O anexo original é preservado em `docs/reportagem/FONTE.md`. Títulos alternativos
+e apêndice de produção foram separados do corpo da matéria. A capa fornecida
+posteriormente por Lucas foi organizada em `design/reportagem/original/` e
+exportada em quatro versões WebP locais para a seção 07 e a reportagem,
+sem recorte. Os textos alternativos e a legenda estão nos catálogos EN/PT.
 O apêndice não foi executado como instrução para modificar a cronologia do estudo
 financeiro: a nota distingue os dois cenários. O link de reportagem real em
 “Leia também” foi confirmado na Folha e corrigido para `em-sp`; a referência
@@ -397,11 +400,10 @@ sem quebrar palavras arbitrariamente. Revisão visual 1440/390 EN/PT com e sem
 redução, mais 320 PT, e axe sem violações nos seis cenários avaliados. Capturas
 em `design/capturas/reportagem-revisao/`.
 
-Tipos, nove testes unitários, build e formatação passaram. `npm run lint` está
-impedido pelo Controle de Aplicativos do Windows ao carregar o binding nativo
-do Oxlint. A alternativa WASM referida pelo loader não existe no registro para
-a versão fixada. Não foram alteradas políticas, dependências ou lockfile para
-contornar essa restrição. O impedimento é ambiental e permanece explícito.
+Na integração da capa, `npm run check` passou integralmente: tipos, lint,
+nove testes unitários e build. A formatação também passou. Na sessão anterior,
+o Windows havia bloqueado o binding do Oxlint; o bloqueio não se repetiu nesta
+execução. Não foram alteradas políticas, dependências ou lockfile.
 
 Os 80 cenários E2E foram validados (79 na execução completa e o cenário de
 rotas/axe em desktop após esperar o fim da entrada do cabeçalho, em vez de

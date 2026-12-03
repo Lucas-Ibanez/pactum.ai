@@ -83,7 +83,7 @@ tests/                  testes de rotas e navegador
 ```
 
 Rotas: `/`, `/business-model`, `/demo` (aceita `?evento=E06`), `/2035`, `/bastidores` e fallback
-de página não encontrada. A demo, a notícia e os bastidores apresentam reservas
+de página não encontrada. A demo e os bastidores apresentam reservas
 explícitas enquanto aguardam seus materiais. Não existe replay simulado.
 
 ## Próximas etapas
@@ -173,3 +173,17 @@ o site. Os arquivos originais e resultados reproduzidos ficam em `public/estudo/
 limites. ARR e receita total, SOM por participação e trajetória comercial são
 mostrados separadamente. Os números da Pactum são hipóteses do case, sem clientes
 reais validados; fontes primárias reabertas têm notas de interpretação.
+
+## Reportagem de 2035
+
+`/2035` apresenta a reportagem fictícia de fundação da Pactum, com tradução
+integral EN/PT e acesso pela seção 07. A hierarquia editorial foi pesquisada
+em uma matéria oficial da Folha; a página mantém marca, fontes e cores Pactum,
+sem simular o site ou uma publicação verdadeira do jornal. Os avisos de ficção
+ficam antes do título e na nota final. Autoria, investimentos, parcerias e
+declarações integram o cenário fornecido por Lucas.
+
+O corpo contém 32 parágrafos em seis capítulos, dois quadros Raio-X e duas
+tabelas. O anexo original está em `docs/reportagem/FONTE.md`; foto ausente,
+títulos alternativos e apêndice editorial não são apresentados como notícia.
+A cronologia narrativa não altera silenciosamente o estudo financeiro.

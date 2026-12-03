@@ -5,3 +5,4 @@ export { Medidor } from "./movimento";
 export { FocoRolagem, TracoRolagem, Fragmento } from "./ritmo";
 export { Detalhes } from "./Detalhes";
 export { LinkDestino } from "./navegacao";
+export { TextoEditorial, Trecho } from "./TextoEditorial";

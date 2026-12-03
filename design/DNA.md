@@ -111,7 +111,7 @@ a rolagem. A hero conserva composição e animação anteriores.
 | Trailer           | 03 / claro          | Moldura 16:9 com reserva explícita e CTA para o caso           | Revelar na abertura; player sem autoplay                    |
 | Preço             | 03 / claro          | Preço e economia em destaque; premissas em painéis expansíveis | Barras em escala; detalhes e tabela empilhados no celular   |
 | Por que 2035      | 02 / escuro         | Tese, linha de tempo e quatro sinais com detalhes expansíveis  | Revelar em sequência; grade 2×2 vira coluna no celular      |
-| Notícia           | 01 / claro          | Data, título editorial, linha e link                           | Revelar; largura de leitura restrita                        |
+| Notícia           | 01 / claro          | Data, título editorial, linha e link à reportagem fictícia     | Revelar; largura de leitura restrita                        |
 | Fechamento        | 02 / escuro         | Chamada e CTA à esquerda; Laura apresentando à direita         | Loop sutil [inferido]; imagem abaixo do CTA no celular      |
 | Rodapé            | 03 / claro          | Assinatura, links, nota sintética                              | Sem animação; links em linhas no celular                    |
 
@@ -434,6 +434,50 @@ px tabelas mantêm cabeçalhos e possibilidade de rolagem horizontal localizada.
 vez sem alterar os dados, manter números finais no DOM e não usar loops múltiplos,
 fixação longa ou scroll sequestrado. Preferência de redução mostra todo o
 conteúdo no estado final; leitura, links e controle de expansão seguem acessíveis.
+
+### Reportagem fictícia de 2035
+
+Lucas forneceu o texto da reportagem e solicitou uma página de leitura inspirada
+na Folha de S.Paulo. Na [reportagem oficial consultada](https://www1.folha.uol.com.br/mercado/2026/08/demanda-volatil-da-inteligencia-artificial-por-energia-danifica-data-centers.shtml),
+verificada em 03/12/2026, aparecem chapéu, título destacado, linhas de apoio,
+data, autoria e parágrafos; uma fotografia aparece no fluxo com legenda e
+crédito [observado]. No viewport desktop inspecionado, o conjunto editorial
+ocupa uma coluna mais estreita do que o cabeçalho [observado]. Não houve análise
+de movimento na referência editorial; quaisquer entradas nesta página são
+[inferidas]. As referências locais continuam influenciando respiro, superfície
+clara e divisórias, especialmente os quadros 01/03 [observado nos quadros].
+
+**Enquadramento** [inferido]: manter o shell, fonte IBM Plex, marca e favicon
+Pactum; não usar a marca gráfica, o cabeçalho nem componentes proprietários da
+Folha. Antes do título, apresentar aviso inequívoco e visível de que se trata de
+uma reportagem fictícia do case, não publicada pela Folha; repetir a nota de
+ficção completa ao fim. Um chapéu curto situa o tema; o título e a linha fina
+seguem os textos fornecidos, com autoria, cidade e data de 1º/out./2035 logo
+abaixo. Na seção 07, atualizar data e chamada para refletir a reportagem entregue.
+
+**Leitura** [inferido]: abertura com largura máxima de 880–1000 px e título em
+escala editorial (até cerca de 48–56 px desktop; 32–36 px mobile), alinhado à
+esquerda. Corpo em coluna de 680–720 px, fonte 17–18 px com entrelinha de 28–30
+px, intertítulos, parágrafos espaçados e enlaces identificáveis. No celular,
+20 px de margem, sem colunas paralelas que quebrem a ordem do artigo. Preservar
+os blocos Raio-X, investidores, parcerias e Leia também em superfícies neutras,
+com tabelas semânticas e rolagem horizontal localizada se necessário. A matéria
+e os quadros são conteúdo; outros títulos e apêndice de consistência são material
+editorial do anexo, não texto obrigatório da reportagem.
+
+**Imagem e movimento** [inferido]: o anexo menciona uma foto de Lucas, mas ela
+não foi fornecida. Não inventar fotografia, local ou crédito de divulgação; a
+abertura pode ser tipográfica ou usar ilustração conceitual Pactum claramente
+identificada, sem representar o fundador. Usar entrada discreta na abertura e
+elementos de apoio, nunca impedir o corpo integral de aparecer na leitura e
+respeitar `prefers-reduced-motion`. Não adicionar autoplay ou loops paralelos.
+
+**Contexto** [inferido]: a história situa fundação em 2033, primeira operação
+em outubro de 2035 e captação/parcerias como ficção. O modelo econômico tem uma
+trajetória alternativa com pilotos desde 2027; a nota editorial deve explicar a
+diferença, sem misturar projeção com fatos ou modificar silenciosamente o modelo.
+O link da reportagem real citada no anexo deve apontar à fonte original quando
+verificado; se o endereço não estiver acessível, não fabricar substituto.
 
 ## 10. Decisões para Lucas
 

@@ -22,11 +22,13 @@ export default function Noticia() {
         </Revelar>
 
         <Revelar className="noticia-conteudo" delay={0.07}>
+          <p className="noticia-veiculo">{t.veiculo}</p>
+          <p className="noticia-contexto">{t.contexto}</p>
           <h2 id="noticia-titulo">{t.titulo}</h2>
           <p className="lead">{t.linha}</p>
-          <Botao href={t.link.href} variante="secundario" className="noticia-link">
+          <Botao href={t.link.href} variante="secundario" className="noticia-link" target="_self">
             {t.link.rotulo}
-            <span aria-hidden="true">↗</span>
+            <span aria-hidden="true">→</span>
           </Botao>
         </Revelar>
       </Container>

@@ -45,6 +45,10 @@ test("rotas diretas, recursos locais e acessibilidade da base", async ({ page, b
         .toBe(0);
       await page.evaluate(() => window.scrollTo(0, 0));
     }
+    if (rota === "/2035") {
+      // Medir contraste no estado final, após a entrada do cabeçalho editorial.
+      await expect(page.locator(".reportagem-abertura [data-revelar]")).toHaveCSS("opacity", "1");
+    }
     const resultado = await new AxeBuilder({ page }).analyze();
     expect(
       resultado.violations.filter((v) => v.impact === "serious" || v.impact === "critical"),

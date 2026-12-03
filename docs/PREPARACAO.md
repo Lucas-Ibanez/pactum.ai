@@ -1,7 +1,7 @@
 # Estado do projeto
 
-Atualizado em 02/12/2026. A base e a primeira versão das nove seções da landing
-estão implementadas. A demo e os materiais editoriais completos seguem externos.
+Atualizado em 03/12/2026. A landing, o estudo de negócio e a reportagem fictícia
+estão implementados. A demo e os bastidores completos seguem externos.
 
 ## Resolvido
 
@@ -39,7 +39,7 @@ estão implementadas. A demo e os materiais editoriais completos seguem externos
 | Copy comercial                                | EN/PT; seções 05/06 fundamentadas com fontes e hipóteses explícitas | Revisão editorial antes da publicação        |
 | Motor, dados e testes da demo                 | Ausentes neste repositório                                          | Integração em /demo e capturas reais         |
 | Roteiro consolidado v2 e contrato API-JORNADA | Citados pelo kit, não fornecidos                                    | Validar cenário e falas da personagem        |
-| Notícia completa de 2035                      | Há só título e linha na copy                                        | Preencher rota editorial                     |
+| Reportagem de 2035                            | Implementada EN/PT em `/2035`, com ficção explícita                 | Revisão editorial de Lucas                   |
 | Fontes das afirmações e custos                | 05/06 com links diretos e auditoria em docs/FONTES-05-06.md         | Completar fontes das demais rotas editoriais |
 | Vídeo do processo                             | Não fornecido                                                       | /bastidores#video                            |
 | URLs/créditos das referências                 | Não fornecidos                                                      | Documentar atribuição da pesquisa visual     |
@@ -372,3 +372,38 @@ sem redesenho, recorte ou recoloração. Regeneração: `node scripts/gerar-favi
 O Chromium decodificou corretamente ICO e PNG, todos com HTTP 200 e MIME de
 imagem correspondente. Não é necessário regenerar esses assets para executar
 ou construir o site.
+
+## Reportagem de fundação · seção 07 e `/2035`
+
+O anexo de Lucas foi integrado como reportagem fictícia, com 32 parágrafos,
+seis capítulos, dois quadros Raio-X e duas tabelas em EN/PT. A hierarquia foi
+pesquisada em reportagem oficial da Folha; a página mantém identidade Pactum
+e não simula uma publicação autêntica do jornal. Avisos de ficção aparecem
+antes do título, nos quadros e na nota final. O primeiro acesso é inglês;
+o CTA da seção 07 navega na mesma guia e conserva o idioma.
+
+O anexo original é preservado em `docs/reportagem/FONTE.md`. Foto inexistente,
+títulos alternativos e apêndice de produção foram separados do corpo da matéria.
+O apêndice não foi executado como instrução para modificar a cronologia do estudo
+financeiro: a nota distingue os dois cenários. O link de reportagem real em
+“Leia também” foi confirmado na Folha e corrigido para `em-sp`; a referência
+fictícia de 2034 fica sem destino inventado. Implementação e pesquisa em
+[reportagem/IMPLEMENTACAO.md](reportagem/IMPLEMENTACAO.md).
+
+Texto e quadros ficam disponíveis sem entrada por viewport; só o cabeçalho usa
+revelação suave. O renderizador editorial compartilhado preserva o comportamento
+do estudo financeiro. Tabelas móveis usam rolagem local com indicação explícita,
+sem quebrar palavras arbitrariamente. Revisão visual 1440/390 EN/PT com e sem
+redução, mais 320 PT, e axe sem violações nos seis cenários avaliados. Capturas
+em `design/capturas/reportagem-revisao/`.
+
+Tipos, nove testes unitários, build e formatação passaram. `npm run lint` está
+impedido pelo Controle de Aplicativos do Windows ao carregar o binding nativo
+do Oxlint. A alternativa WASM referida pelo loader não existe no registro para
+a versão fixada. Não foram alteradas políticas, dependências ou lockfile para
+contornar essa restrição. O impedimento é ambiental e permanece explícito.
+
+Os 80 cenários E2E foram validados (79 na execução completa e o cenário de
+rotas/axe em desktop após esperar o fim da entrada do cabeçalho, em vez de
+medir contraste durante o fade). A asserção de contraste permanece ativa.
+Nenhuma cronologia ou cifra do estudo financeiro foi modificada.

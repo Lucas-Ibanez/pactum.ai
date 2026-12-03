@@ -531,13 +531,18 @@ export const textos = {
       "Modelo de negócio fictício da Pactum em 2035: preços, mercado bottom-up, unit economics, go-to-market, capital, evidências e cálculos reproduzíveis.",
   },
   noticia: {
-    data: "Dezembro de 2035",
-    titulo: "A startup que transforma acordos de data centers em rotina verificável",
+    data: "1º de outubro de 2035",
+    veiculo: "Folha de S.Paulo · referência editorial",
+    contexto: "Reportagem fictícia · não publicada pela Folha",
+    titulo:
+      "Startup brasileira que confere promessas de data centers estreia nos EUA com Sequoia e big techs",
     linha:
-      "Como a Pactum nasceu de uma pergunta simples: o que este campus prometeu, e quem consegue provar?",
-    link: { rotulo: "Ler a notícia", href: "/2035" },
+      "A história de fundação de Lucas Ibanez: de um case universitário de 2026 à primeira operação fictícia no Campus Horizonte.",
+    carregando: "Carregando a reportagem fictícia de 2035…",
+    descricaoMeta:
+      "Reportagem fictícia do case Pactum, inspirada na estrutura editorial da Folha de S.Paulo. História de fundação, primeira operação e parcerias imaginadas em 2035; não publicada pela Folha.",
+    link: { rotulo: "Ler a reportagem completa", href: "/2035" },
   },
-
   fechamento: {
     analista: {
       nome: "Laura Narume",

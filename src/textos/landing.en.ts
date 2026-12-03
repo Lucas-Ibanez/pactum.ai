@@ -497,11 +497,17 @@ export const textos = {
       "Pactum’s fictional 2035 business model: pricing, bottom-up market sizing, unit economics, go-to-market, capital, evidence and reproducible calculations.",
   },
   noticia: {
-    data: "December 2035",
-    titulo: "The startup turning data center agreements into a verifiable routine",
+    data: "October 1, 2035",
+    veiculo: "Folha de S.Paulo · editorial reference",
+    contexto: "Fictional feature · not published by Folha",
+    titulo:
+      "Brazilian startup checking data center promises makes US debut with Sequoia and big tech",
     linha:
-      "How Pactum began with a simple question: what did this campus promise, and who can prove it?",
-    link: { rotulo: "Read the story", href: "/2035" },
+      "Lucas Ibanez’s founding story: from a 2026 student case to the fictional first operation at Campus Horizonte.",
+    carregando: "Loading the fictional 2035 feature…",
+    descricaoMeta:
+      "A fictional Pactum case feature, inspired by Folha de S.Paulo’s editorial structure. Founding story, first operation and imagined 2035 partnerships; not a Folha publication.",
+    link: { rotulo: "Read the full feature", href: "/2035" },
   },
   fechamento: {
     analista: {

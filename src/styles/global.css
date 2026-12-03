@@ -13,6 +13,7 @@
 @import "./narrativa-acordo.css";
 @import "./trailer.css";
 @import "./estudo-chamada.css";
+@import "./noticia-chamada.css";
 
 @theme inline {
   --color-fundo: var(--p-canvas);

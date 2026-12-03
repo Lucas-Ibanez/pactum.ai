@@ -7,12 +7,9 @@ import Cabecalho from "@/landing/Cabecalho";
 import { Container, Botao, Secao } from "@/landing/ui";
 
 const PaginaNegocio = lazy(() => import("@/negocio/PaginaNegocio"));
+const PaginaReportagem = lazy(() => import("@/reportagem/PaginaReportagem"));
 
-function PaginaReservada({
-  pagina,
-}: {
-  pagina: "demo" | "noticia" | "bastidores" | "naoEncontrada";
-}) {
+function PaginaReservada({ pagina }: { pagina: "demo" | "bastidores" | "naoEncontrada" }) {
   const preparacao = usePreparacao();
   const t = preparacao[pagina];
   return (
@@ -51,7 +48,11 @@ function Aplicacao() {
       document.head.append(descricao);
     }
     descricao.content =
-      pathname === "/business-model" ? textos.negocio.descricao : textos.hero.subtitulo;
+      pathname === "/business-model"
+        ? textos.negocio.descricao
+        : pathname === "/2035"
+          ? textos.noticia.descricaoMeta
+          : textos.hero.subtitulo;
   }, [pathname, textos]);
   useEffect(() => {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
@@ -91,7 +92,20 @@ function Aplicacao() {
             }
           />
           <Route path="/demo" element={<PaginaReservada pagina="demo" />} />
-          <Route path="/2035" element={<PaginaReservada pagina="noticia" />} />
+          <Route
+            path="/2035"
+            element={
+              <Suspense
+                fallback={
+                  <Container className="negocio-carregando">
+                    <output>{textos.noticia.carregando}</output>
+                  </Container>
+                }
+              >
+                <PaginaReportagem />
+              </Suspense>
+            }
+          />
           <Route path="/bastidores" element={<PaginaReservada pagina="bastidores" />} />
           <Route path="*" element={<PaginaReservada pagina="naoEncontrada" />} />
         </Routes>

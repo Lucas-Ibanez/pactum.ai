@@ -1,0 +1,25 @@
+.noticia-conteudo .noticia-veiculo {
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--p-primary);
+  margin-bottom: 8px;
+}
+.noticia-conteudo .noticia-contexto {
+  font-size: 12px;
+  line-height: 21px;
+  color: var(--p-text-muted);
+  margin-bottom: 20px;
+}
+.noticia-conteudo h2 {
+  max-width: 36ch;
+  font-size: 30px;
+  line-height: 38px;
+  letter-spacing: -0.025em;
+}
+@media (max-width: 767px) {
+  .noticia-conteudo h2 {
+    font-size: 26px;
+    line-height: 34px;
+  }
+}

@@ -43,7 +43,7 @@ function Aplicacao() {
   const preparacao = usePreparacao();
   const { pathname, hash, key } = useLocation();
   useEffect(() => {
-    document.title = `${textos.cabecalho.marca} · ${pathname === "/" ? textos.hero.titulo : pathname === "/business-model" ? textos.negocio.titulo : pathname === "/demo" ? preparacao.demo.titulo : pathname === "/2035" ? preparacao.noticia.titulo : pathname === "/bastidores" ? preparacao.bastidores.titulo : preparacao.naoEncontrada.titulo}`;
+    document.title = textos.cabecalho.marca;
     let descricao = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     if (!descricao) {
       descricao = document.createElement("meta");
@@ -52,7 +52,7 @@ function Aplicacao() {
     }
     descricao.content =
       pathname === "/business-model" ? textos.negocio.descricao : textos.hero.subtitulo;
-  }, [pathname, textos, preparacao]);
+  }, [pathname, textos]);
   useEffect(() => {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
     else window.scrollTo(0, 0);

@@ -23,7 +23,7 @@ test("inglês inicia ativo; bandeiras trocam toda a página sem alterar a navega
   await expect(portugues).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator("h1")).toHaveText(pt.hero.titulo);
   await expect(page.locator("#limites-titulo")).toHaveText(pt.limites.titulo);
-  await expect(page).toHaveTitle(new RegExp(pt.hero.titulo));
+  await expect(page).toHaveTitle("Pactum");
   await page.locator("#preco").scrollIntoViewIfNeeded();
   await ingles.click();
   expect(await page.evaluate(() => scrollY)).toBeGreaterThan(500);

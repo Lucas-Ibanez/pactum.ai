@@ -18,6 +18,7 @@ test("rotas diretas, recursos locais e acessibilidade da base", async ({ page, b
   for (const rota of ["/", "/demo?evento=E06", "/2035", "/bastidores#fontes", "/inexistente"]) {
     await page.goto(rota);
     await expect(page.locator("h1")).toBeVisible();
+    await expect(page).toHaveTitle("Pactum");
     await expect(
       page.getByText("Fictional company · Norte Compass Case 2026 · Lucas Ibanez", { exact: true }),
     ).toBeVisible();

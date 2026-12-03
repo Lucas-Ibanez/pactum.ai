@@ -9,7 +9,7 @@ test("estudo completo: cenários, fontes, teclado, idioma e redução de movimen
   page.on("pageerror", (e) => erros.push(e.message));
   await page.goto("/business-model#negocio-mercado");
   await expect(page.locator("h1")).toHaveText("The business behind the commitments.");
-  await expect(page).toHaveTitle(/Business model & market study/);
+  await expect(page).toHaveTitle("Pactum");
   await expect(page.locator("[data-negocio-capitulo]")).toHaveCount(13);
   await expect(page.locator(".negocio-texto table")).toHaveCount(17);
   await expect(page.locator(".negocio-texto a")).toHaveCount(125);

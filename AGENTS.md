@@ -23,6 +23,7 @@ de movimento e suspensão fora da tela. O campus mantém autoplay mesmo com hove
 acessíveis vêm de `textos.animacoes`.
 
 **Idiomas:** a página inicia em `en` a cada carregamento. O seletor do header usa somente bandeiras EUA/Brasil, com nomes acessíveis e `aria-pressed`. Idioma escolhido permanece na navegação interna; não reiniciar scroll ao trocar. Rotas, IDs e ativos não mudam com o idioma.
+O título da aba do navegador é apenas `Pactum` em todas as rotas e nos dois idiomas.
 
 **Leitura e links:** as seções 05/06 usam `Detalhes` nativo para aprofundar sem remover conteúdo. Não aninhar `Revelar` dentro de painéis fechados. Preservar o estado de expansão ao trocar idioma (chaves estáveis). Usar `LinkDestino` para fontes e páginas: abre nova guia com descrição acessível e `noopener noreferrer`; âncoras da página continuam na guia atual. A guia original preserva idioma e posição; uma nova guia é novo carregamento e inicia em EN.
 

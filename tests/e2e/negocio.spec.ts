@@ -52,19 +52,31 @@ test("estudo completo: cenários, fontes, teclado, idioma e redução de movimen
   expect(erros).toEqual([]);
 });
 
-test("hero e seção 05 abrem o estudo em nova guia preservando a landing", async ({ page }) => {
+test("hero e seção 05 abrem o estudo na mesma guia preservando o idioma", async ({
+  page,
+  context,
+}) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
   for (const seletor of [".hero-acoes", ".preco-estudo"]) {
+    if (seletor === ".preco-estudo") await page.locator('[data-idioma="pt-BR"]').click();
+    const idioma = seletor === ".preco-estudo" ? "pt-BR" : "en";
     const link = page.locator(seletor).locator('a[href="/business-model"]');
-    await expect(link).toHaveAttribute("target", "_blank");
-    const popup = page.waitForEvent("popup");
+    await expect(link).toHaveAttribute("target", "_self");
+    await expect(link).not.toHaveAttribute("aria-describedby", /aviso-nova-guia/);
+    const guias = context.pages().length;
     await link.click();
-    const estudo = await popup;
-    await expect(estudo).toHaveURL(/\/business-model$/);
-    await expect(estudo.locator("h1")).toHaveText("The business behind the commitments.");
-    expect(await estudo.evaluate(() => window.opener)).toBeNull();
-    await estudo.close();
+    await expect(page).toHaveURL(/\/business-model$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", idioma);
+    await expect(page.locator("h1")).toHaveText(
+      idioma === "en"
+        ? "The business behind the commitments."
+        : "O negócio por trás dos compromissos.",
+    );
+    expect(context.pages()).toHaveLength(guias);
+    await page.goBack();
+    await expect(page).toHaveURL(/\/$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", idioma);
   }
   await expect(page).toHaveURL(/\/$/);
 });

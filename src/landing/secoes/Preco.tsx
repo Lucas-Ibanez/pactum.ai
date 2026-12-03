@@ -196,7 +196,7 @@ export default function Preco() {
             <h3>{t.estudo.titulo}</h3>
             <p>{t.estudo.texto}</p>
           </div>
-          <Botao href={t.estudo.href} variante="secundario">
+          <Botao href={t.estudo.href} variante="secundario" target="_self">
             {t.estudo.cta}
             <span aria-hidden="true">↗</span>
           </Botao>

@@ -309,7 +309,8 @@ em `design/capturas/trailer-foco/`.
 Nova rota `/business-model`, carregada sob demanda, com o layout compartilhado,
 idioma inicial EN e PT-BR completo. Substitui o destino do CTA “How it works” da
 Hero e recebe um chamativo ao fim da seção 05, sem alterar seus dados anteriores.
-Os links abrem nova guia; âncoras do índice ficam na página do estudo.
+Os acessos pela Hero e seção 05 abrem na mesma guia, preservando o idioma.
+Fontes e downloads mantêm seus destinos; âncoras do índice ficam no estudo.
 
 Os dois anexos de Lucas foram tratados como evidência e hipóteses, não como
 instruções de execução. O Markdown está integralmente representado em treze
@@ -342,7 +343,7 @@ Validação final: tipos/lint, oito testes unitários, build e formatação apro
 72 cenários E2E validados. Os testes preservam as 125 ocorrências de links e
 dezessete tabelas do anexo em EN/PT e verificam a separação das bases financeiras.
 Os seletores do antigo CTA da Hero foram atualizados para a navegação do header;
-os novos acessos em nova guia têm cobertura própria. A pesquisa original em
+os novos acessos na mesma guia têm cobertura própria. A pesquisa original em
 Markdown é excluída apenas do Prettier para preservar os bytes e o hash do anexo.
 
 Revisão visual 1440/390 EN/PT com e sem redução e 320 px sem overflow, incluindo
@@ -352,3 +353,8 @@ Axe final sem violações no estudo expandido em EN/1440, EN/390 e PT/390; os tr
 downloads responderam HTTP 200. Capturas em `design/capturas/negocio-revisao/`.
 A página e seus catálogos têm chunk próprio (cerca de 51 kB gzip), carregado
 somente na rota; o aviso anterior do bundle-base acima de 500 kB permanece.
+
+Por solicitação posterior de Lucas, os dois CTAs do estudo usam `target="_self"`.
+O primitivo de navegação agora respeita `target` explícito e omite o aviso de
+nova guia nesses links. Navegação e retorno mantêm o idioma; fontes externas
+continuam abrindo em outra guia. O E2E verifica os dois acessos sem criar páginas.

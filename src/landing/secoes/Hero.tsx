@@ -33,7 +33,7 @@ export default function Hero() {
                 {t.ctaPrincipal.rotulo}
                 <span aria-hidden="true">↗</span>
               </Botao>
-              <Botao href={t.ctaSecundario.href} variante="secundario">
+              <Botao href={t.ctaSecundario.href} variante="secundario" target="_self">
                 {t.ctaSecundario.rotulo}
                 <span aria-hidden="true">↗</span>
               </Botao>

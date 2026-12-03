@@ -163,7 +163,7 @@ e legendas são configurados em `src/landing/midia.ts`; instruções em
 
 `/business-model` apresenta os treze capítulos do modelo fornecido por Lucas,
 com inglês inicial e PT-BR completo. Os acessos ficam na Hero e na seção 05,
-abrindo nova guia. A leitura combina argumentos visíveis, gráficos de preços,
+na mesma guia, preservando o idioma escolhido. A leitura combina argumentos visíveis, gráficos de preços,
 mercado, sensibilidade, coortes, distribuição e trajetória, mais todos os
 detalhes e fontes em painéis nativos. É possível expandir a análise inteira.
 

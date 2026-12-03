@@ -52,7 +52,7 @@ test("estudo completo: cenários, fontes, teclado, idioma e redução de movimen
   expect(erros).toEqual([]);
 });
 
-test("hero e seção 05 abrem o estudo na mesma guia preservando o idioma", async ({
+test("acessos e retornos do estudo usam a mesma guia preservando o idioma", async ({
   page,
   context,
 }) => {
@@ -74,9 +74,15 @@ test("hero e seção 05 abrem o estudo na mesma guia preservando o idioma", asyn
         : "O negócio por trás dos compromissos.",
     );
     expect(context.pages()).toHaveLength(guias);
-    await page.goBack();
+    const retorno = page.locator(
+      seletor === ".hero-acoes" ? ".negocio-voltar" : ".marca-cabecalho a",
+    );
+    await expect(retorno).toHaveAttribute("target", "_self");
+    await expect(retorno).not.toHaveAttribute("aria-describedby", /aviso-nova-guia/);
+    await retorno.click();
     await expect(page).toHaveURL(/\/$/);
     await expect(page.locator("html")).toHaveAttribute("lang", idioma);
+    expect(context.pages()).toHaveLength(guias);
   }
   await expect(page).toHaveURL(/\/$/);
 });

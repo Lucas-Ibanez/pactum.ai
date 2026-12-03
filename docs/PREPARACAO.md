@@ -358,3 +358,7 @@ Por solicitação posterior de Lucas, os dois CTAs do estudo usam `target="_self
 O primitivo de navegação agora respeita `target` explícito e omite o aviso de
 nova guia nesses links. Navegação e retorno mantêm o idioma; fontes externas
 continuam abrindo em outra guia. O E2E verifica os dois acessos sem criar páginas.
+
+O retorno pelo “Back to Pactum” e pela logo do header também usa a mesma guia.
+O E2E cobre ida e volta pelos dois controles, em EN/PT, sem novas páginas e
+preservando o idioma selecionado.

@@ -68,7 +68,7 @@ export default function PaginaNegocio() {
     <article className="negocio-pagina" aria-labelledby="negocio-titulo">
       <header className="negocio-hero">
         <Container>
-          <LinkDestino to="/" className="negocio-voltar">
+          <LinkDestino to="/" className="negocio-voltar" target="_self">
             <span aria-hidden="true">↗</span>
             {t.voltar}
           </LinkDestino>

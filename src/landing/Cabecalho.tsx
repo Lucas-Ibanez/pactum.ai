@@ -35,7 +35,7 @@ export default function Cabecalho() {
         <div className="cabecalho-casca" aria-hidden="true" />
         <div className="cabecalho">
           <div className="marca-cabecalho">
-            <LinkDestino to="/" aria-label={preparacao.inicio} onClick={fechar}>
+            <LinkDestino to="/" target="_self" aria-label={preparacao.inicio} onClick={fechar}>
               <img
                 src={
                   compacto

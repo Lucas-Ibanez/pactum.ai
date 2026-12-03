@@ -27,6 +27,7 @@ acessíveis vêm de `textos.animacoes`.
 **Leitura e links:** as seções 05/06 usam `Detalhes` nativo para aprofundar sem remover conteúdo. Não aninhar `Revelar` dentro de painéis fechados. Preservar o estado de expansão ao trocar idioma (chaves estáveis). Usar `LinkDestino` para fontes e páginas: abre nova guia com descrição acessível e `noopener noreferrer`; âncoras da página continuam na guia atual. A guia original preserva idioma e posição; uma nova guia é novo carregamento e inicia em EN.
 
 **Exceção autorizada:** os acessos ao Modelo de Negócio na Hero e seção 05 usam `target="_self"`: navegam na mesma guia e preservam o idioma. `LinkDestino` respeita o `target` explícito e não anuncia nova guia nesses botões.
+O link “Back to Pactum” do estudo e a logo do header também retornam à landing na mesma guia, preservando o idioma.
 
 **Stack:** Node 24, npm 11, React, TypeScript estrito, Vite, Tailwind CSS 4, React Router e Motion. Versões exatas em package.json e lockfile; instalar com npm ci. Fontes locais. Nenhuma API, segredo ou serviço externo obrigatório.
 

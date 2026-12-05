@@ -498,6 +498,28 @@ diferença, sem misturar projeção com fatos ou modificar silenciosamente o mod
 O link da reportagem real citada no anexo deve apontar à fonte original quando
 verificado; se o endereço não estiver acessível, não fabricar substituto.
 
+### Bastidores reais da construção — 05/12/2026
+
+Página `/bastidores` implementada a pedido de Lucas com os materiais de
+`VideosLP/`. Abertura grafite, fotos reais em duas molduras levemente inclinadas
+e copy de diário mantêm a marca com uma expressão mais leve. A trilha clara
+organiza somente relatos `partN` em ordem cronológica; a galeria em superfície
+neutra reúne os demais registros, com filtros de fotos/vídeos. Nenhum relato
+foi inventado para dias sem vídeo; 06/12 está identificado como ainda a gravar.
+
+Janela de mídia centralizada com vídeo/foto à esquerda e contexto à direita,
+empilhados no celular. Mídia inteira com `object-fit: contain` dentro da janela;
+miniaturas podem usar recorte. Vídeo inicia após clique, com controles nativos,
+áudio original PT e legendas automáticas PT identificadas. Cartões carregam
+apenas pôsteres antes da abertura. Retorno de foco, Escape e pausa ao trocar ou
+fechar fazem parte do comportamento. Textos descritivos usam 16/24; metadados
+mantêm 12/18. Entrada discreta e hover de 2 px respeitam redução de movimento.
+
+Revisão em duas rodadas corrigiu centralização do diálogo e tamanho do corpo.
+Capturas EN/PT 1440/390 com e sem redução; revisão adicional da janela em 320 px,
+sem transbordamento horizontal. Evidências em `design/capturas/bastidores-final/`.
+Aprovação visual final de Lucas permanece pendente.
+
 ## 10. Decisões para Lucas
 
 1. Revisar o refinamento com cenas vetoriais e a alternância entre as seções.

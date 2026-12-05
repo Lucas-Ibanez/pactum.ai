@@ -9,8 +9,9 @@ import { IconeSocial } from "@/landing/ui/IconeSocial";
 
 const PaginaNegocio = lazy(() => import("@/negocio/PaginaNegocio"));
 const PaginaReportagem = lazy(() => import("@/reportagem/PaginaReportagem"));
+const PaginaBastidores = lazy(() => import("@/bastidores/PaginaBastidores"));
 
-function PaginaReservada({ pagina }: { pagina: "demo" | "bastidores" | "naoEncontrada" }) {
+function PaginaReservada({ pagina }: { pagina: "demo" | "naoEncontrada" }) {
   const preparacao = usePreparacao();
   const t = preparacao[pagina];
   return (
@@ -18,18 +19,6 @@ function PaginaReservada({ pagina }: { pagina: "demo" | "bastidores" | "naoEncon
       <Container>
         <h1 id="pagina-titulo">{t.titulo}</h1>
         <p className="lead">{t.descricao}</p>
-        {pagina === "bastidores" && (
-          <>
-            <section id="fontes" className="bloco-editorial">
-              <h2>{preparacao.bastidores.fontes}</h2>
-              <p>{preparacao.bastidores.fontesDescricao}</p>
-            </section>
-            <section id="video" className="bloco-editorial">
-              <h2>{preparacao.bastidores.video}</h2>
-              <p>{preparacao.bastidores.videoDescricao}</p>
-            </section>
-          </>
-        )}
         <Botao href="/">{preparacao.voltar}</Botao>
       </Container>
     </Secao>
@@ -68,7 +57,7 @@ function Aplicacao() {
       <div className="faixa">
         <Container className="faixa-conteudo">
           <span>{textos.faixa.aviso}</span>
-          <LinkDestino className="faixa-destaque" to={textos.faixa.link.href}>
+          <LinkDestino className="faixa-destaque" to={textos.faixa.link.href} target="_self">
             {textos.faixa.link.rotulo}
             <span aria-hidden="true">↗</span>
           </LinkDestino>
@@ -110,7 +99,20 @@ function Aplicacao() {
               </Suspense>
             }
           />
-          <Route path="/bastidores" element={<PaginaReservada pagina="bastidores" />} />
+          <Route
+            path="/bastidores"
+            element={
+              <Suspense
+                fallback={
+                  <Container>
+                    <output>{preparacao.bastidores.titulo}</output>
+                  </Container>
+                }
+              >
+                <PaginaBastidores />
+              </Suspense>
+            }
+          />
           <Route path="*" element={<PaginaReservada pagina="naoEncontrada" />} />
         </Routes>
       </main>

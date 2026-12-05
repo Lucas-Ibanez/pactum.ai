@@ -1,7 +1,7 @@
 # Estado do projeto
 
-Atualizado em 03/12/2026. A landing, o estudo de negócio e a reportagem fictícia
-estão implementados. A demo e os bastidores completos seguem externos.
+Atualizado em 05/12/2026. A landing, o estudo de negócio, a reportagem fictícia
+e os bastidores estão implementados. A integração da demo segue externa.
 
 ## Resolvido
 
@@ -41,7 +41,7 @@ estão implementados. A demo e os bastidores completos seguem externos.
 | Roteiro consolidado v2 e contrato API-JORNADA | Citados pelo kit, não fornecidos                                    | Validar cenário e falas da personagem        |
 | Reportagem de 2035                            | Implementada EN/PT em `/2035`, com ficção explícita                 | Revisão editorial de Lucas                   |
 | Fontes das afirmações e custos                | 05/06 com links diretos e auditoria em docs/FONTES-05-06.md         | Completar fontes das demais rotas editoriais |
-| Vídeo do processo                             | Não fornecido                                                       | /bastidores#video                            |
+| Vídeos do processo                            | 9 relatos + 14 registros de galeria integrados em `/bastidores`     | Falta o relato de encerramento de 06/12      |
 | URLs/créditos das referências                 | Não fornecidos                                                      | Documentar atribuição da pesquisa visual     |
 | Domínio e hospedagem                          | Não definidos                                                       | Metadados, SEO, fallback SPA e publicação    |
 
@@ -417,3 +417,25 @@ A reserva da seção 04 foi substituída pelo filme de marca autorizado por Luca
 Player nativo sem autoplay, preload=none, mantendo 16:9 e largura adaptada à altura. CTA para #como-funciona e créditos em nova guia. Configuração filmePactum em src/landing/midia.ts. Detalhes de origem e reprodução dos derivados em docs/TRAILER.md e docs/filme/midia.json. Esta entrada substitui o estado histórico de vídeo pendente registrado acima.
 
 Validação desta integração: npm run check aprovado (tipos, lint, 9 testes unitários e build); 88 cenários E2E aprovados, incluindo reprodução, ausência de autoplay/download antecipado, legendas EN/PT, troca de idioma sem reiniciar o vídeo e falha real de mídia. Revisão visual em 1440×900, 1280×800 e 390×844, EN/PT com e sem redução de movimento, sem problemas impeditivos; axe sem violações sérias ou críticas na seção.
+
+## Behind the case integrado — 05/12/2026
+
+`/bastidores` agora apresenta os 23 registros fornecidos em `VideosLP/`: 9 relatos
+em trilha cronológica e 14 fotos/clipes em galeria. Catálogos EN/PT, datas,
+descrições e resumos dos relatos foram preparados com inspeção visual e
+transcrição local. Os originais permanecem intactos; a página usa derivados
+otimizados e só baixa o MP4 após abrir a janela de reprodução. Legendas PT
+automáticas estão identificadas como tais. O encerramento de 06/12 aguarda
+gravação, conforme informado por Lucas.
+
+Janela nativa com contexto ao lado, empilhamento móvel, controle de foco, pausa
+ao fechar/trocar e mensagem de falha. Links legados `#fontes` e `#video`
+preservados. Tipos, lint, 9 testes unitários e build aprovados; os 16 novos
+cenários de navegador passaram nas quatro larguras, com axe EN/PT na página e
+na janela sem violações sérias/críticas. Duas rodadas de revisão visual
+1440/390, com/sem redução, mais janela em 320 px, sem pendências impeditivas.
+Mapeamento e reprodução em [bastidores/IMPLEMENTACAO.md](bastidores/IMPLEMENTACAO.md).
+
+Suíte geral após a integração: **104 cenários E2E aprovados**, além de
+`npm run check`. O build mantém o aviso já existente do chunk principal acima
+de 500 kB; a rota de bastidores continua em chunk próprio carregado sob demanda.

@@ -83,8 +83,9 @@ tests/                  testes de rotas e navegador
 ```
 
 Rotas: `/`, `/business-model`, `/demo` (aceita `?evento=E06`), `/2035`, `/bastidores` e fallback
-de página não encontrada. A demo e os bastidores apresentam reservas
-explícitas enquanto aguardam seus materiais. Não existe replay simulado.
+de página não encontrada. A demo apresenta uma reserva explícita enquanto aguarda
+integração. `/bastidores` reúne a trilha de relatos e a galeria da construção em
+2026, com reprodução em janela e conteúdo EN/PT. Não existe replay simulado.
 
 ## Próximas etapas
 

@@ -10,6 +10,11 @@ O layout dá prioridade à mídia: título curto, vídeo na largura do container
 legenda discreta com link secundário. Não há coluna de apoio, descrição sobre
 a capa, marca repetida ou tarja de CTA. A reserva mostra apenas ícone e status.
 
+Em telas a partir de 768 px, o container conserva o teto de 1200 px e reduz
+apenas quando necessário para a altura disponível (`100svh - 260px`, em 16:9).
+A folga acomoda cabeçalho fixo, título e legenda. No celular em retrato, a
+largura continua acompanhando as margens existentes.
+
 Para integrar o material, coloque os arquivos em `public/landing/trailer/` e
 preencha `src/landing/midia.ts`:
 

@@ -64,6 +64,25 @@
 .faixa a:hover {
   text-decoration: underline;
 }
+.faixa .faixa-destaque {
+  gap: 12px;
+  min-height: 44px;
+  margin-block: 4px;
+  padding: 8px 14px;
+  border: 1px solid var(--p-accent);
+  border-radius: 8px;
+  background: var(--p-accent);
+  color: var(--p-brand-graphite);
+  font-weight: 500;
+}
+.faixa .faixa-destaque:hover {
+  background: white;
+  border-color: white;
+  text-decoration: none;
+}
+.faixa .faixa-destaque:focus-visible {
+  outline-color: white;
+}
 .hero {
   isolation: isolate;
   margin: 0 16px;

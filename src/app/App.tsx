@@ -68,7 +68,10 @@ function Aplicacao() {
       <div className="faixa">
         <Container className="faixa-conteudo">
           <span>{textos.faixa.aviso}</span>
-          <LinkDestino to={textos.faixa.link.href}>{textos.faixa.link.rotulo}</LinkDestino>
+          <LinkDestino className="faixa-destaque" to={textos.faixa.link.href}>
+            {textos.faixa.link.rotulo}
+            <span aria-hidden="true">↗</span>
+          </LinkDestino>
         </Container>
       </div>
       <Cabecalho />

@@ -2,6 +2,12 @@
 .secao.trailer-secao[data-narrativa] {
   padding-block: 56px;
 }
+/* Conserva o tamanho máximo; só reduz quando a altura útil da janela exige. */
+@media (min-width: 768px) {
+  .trailer-secao > .container-pactum {
+    max-width: min(1200px, calc(max(240px, 100svh - 260px) * 16 / 9));
+  }
+}
 .trailer-abertura .secao-cabecalho {
   display: flex;
   align-items: center;

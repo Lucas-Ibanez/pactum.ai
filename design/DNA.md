@@ -367,6 +367,13 @@ legendas EN/PT. Após integração, player nativo com controles e sem autoplay.
 Entrada discreta pelos primitivos existentes; sem loop adicional, com redução
 de movimento e sem mudança de proporção ao carregar a mídia.
 
+Em 05/12/2026, Lucas pediu redução mínima do trailer para acomodá-lo na tela.
+Acima de 768 px, a largura mantém o teto de 1200 px, limitada também pela altura
+estável da janela menos 260 px para cabeçalho, título e legenda, preservando 16:9.
+Em telas altas e celulares em retrato, não há redução desnecessária. Na faixa
+superior, “Behind the case”/“Bastidores” ganha fundo lilás, texto grafite e seta,
+sem loop ou alteração do aviso de ficção.
+
 No diagrama de IA desktop, as duas legendas inferiores ficam abaixo da grade,
 com folga própria, alinhadas ao centro da cláusula e dos campos respectivamente.
 Não apoiar texto sobre o filete horizontal.

@@ -409,3 +409,11 @@ Os 80 cenários E2E foram validados (79 na execução completa e o cenário de
 rotas/axe em desktop após esperar o fim da entrada do cabeçalho, em vez de
 medir contraste durante o fade). A asserção de contraste permanece ativa.
 Nenhuma cronologia ou cifra do estudo financeiro foi modificada.
+
+## Filme de marca integrado — 05/12/2026
+
+A reserva da seção 04 foi substituída pelo filme de marca autorizado por Lucas, com narração-guia inglesa e imagens ilustrativas, sem capturas do MVP. Novo título The future needs a pact. / O futuro precisa de um pacto.; menu Our vision / Nossa visão. O original foi movido para design/filme/original/ e o MP4 web, pôster e VTT EN/PT para public/landing/filme-pactum/.
+
+Player nativo sem autoplay, preload=none, mantendo 16:9 e largura adaptada à altura. CTA para #como-funciona e créditos em nova guia. Configuração filmePactum em src/landing/midia.ts. Detalhes de origem e reprodução dos derivados em docs/TRAILER.md e docs/filme/midia.json. Esta entrada substitui o estado histórico de vídeo pendente registrado acima.
+
+Validação desta integração: npm run check aprovado (tipos, lint, 9 testes unitários e build); 88 cenários E2E aprovados, incluindo reprodução, ausência de autoplay/download antecipado, legendas EN/PT, troca de idioma sem reiniciar o vídeo e falha real de mídia. Revisão visual em 1440×900, 1280×800 e 390×844, EN/PT com e sem redução de movimento, sem problemas impeditivos; axe sem violações sérias ou críticas na seção.

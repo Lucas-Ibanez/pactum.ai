@@ -1,37 +1,27 @@
-# Trailer do caso Horizonte
+# Filme de marca da Pactum — seção 04
 
-A seção 04 substitui “Para quem”. A âncora `#para-quem` foi mantida para preservar
-os links existentes; o menu passa a exibir “Trailer” em ambos os idiomas.
+O filme fornecido por Lucas em 05/12/2026 substitui a antiga reserva do trailer da demo. Título: The future needs a pact. / O futuro precisa de um pacto. Menu: Our vision / Nossa visão. A âncora #para-quem e o componente Trailer.tsx foram mantidos para preservar links existentes.
 
-O vídeo final ainda não foi fornecido. A reserva é explícita, sem reprodução
-simulada, duração inventada ou requisição de arquivos inexistentes.
+## Mídias
 
-O layout dá prioridade à mídia: título curto, vídeo na largura do container e
-legenda discreta com link secundário. Não há coluna de apoio, descrição sobre
-a capa, marca repetida ou tarja de CTA. A reserva mostra apenas ícone e status.
+- Original intacto: design/filme/original/Pactum-43s-FullHD-VOZ-GUIA.mp4 (59,34 MB).
+- Web: public/landing/filme-pactum/pactum-43s.mp4 (33,75 MB), H.264/AAC, 1920×1080, 30 fps, ~43 s, BT.709 e faststart.
+- Pôster: pactum-poster.webp, quadro real do segundo 1 em 1920×1080 (~50 KB).
+- Legendas: pactum.en.vtt e pactum.pt-BR.vtt, 12 cues cada, copiadas da exportação correspondente. O SHA-256 do original recebido é idêntico ao master do kit novo; não são legendas de outro corte.
+- Créditos públicos: creditos.txt. Registro de origem preservado em docs/filme/CREDITOS-ORIGINAIS.txt. Hashes e metadados em docs/filme/midia.json.
 
-Em telas a partir de 768 px, o container conserva o teto de 1200 px e reduz
-apenas quando necessário para a altura disponível (`100svh - 260px`, em 16:9).
-A folga acomoda cabeçalho fixo, título e legenda. No celular em retrato, a
-largura continua acompanhando as margens existentes.
+A versão mantém a voz-guia sintética inglesa Microsoft Zira Desktop; não é uma locução humana contratada. Música Valley Sunset de Alejandro Magaña (A. M.), via Mixkit; imagens Mixkit e equipamentos NASA Ames, sem endosso. Fontes/licenças estão nos créditos; a publicação é do filme composto, não dos brutos de stock.
 
-Para integrar o material, coloque os arquivos em `public/landing/trailer/` e
-preencha `src/landing/midia.ts`:
+## Player e leitura
 
-```ts
-fontes: [
-  { src: "/landing/trailer/horizonte.webm", type: "video/webm" },
-  { src: "/landing/trailer/horizonte.mp4", type: "video/mp4" },
-],
-poster: "/landing/trailer/horizonte.webp",
-legendas: [
-  { src: "/landing/trailer/horizonte.en.vtt", idioma: "en" },
-  { src: "/landing/trailer/horizonte.pt-BR.vtt", idioma: "pt-BR" },
-],
-```
+Configuração filmePactum em src/landing/midia.ts. Controles nativos, playsInline, preload=none e sem autoplay. Legendas EN/PT opcionais, sem texto queimado adicional. O pôster é carregado para apresentar a seção sem buscar o MP4 antecipadamente. A troca de idioma não remonta nem reinicia o player.
 
-O player nativo usa controles, reprodução inline e `preload="none"`, sem
-autoplay. A moldura reserva a proporção 16:9 antes do carregamento. Forneça
-legendas que incluam falas e sons relevantes. Um erro de carregamento apresenta
-um aviso e mantém o acesso ao caso. As mensagens e rótulos são localizados pelos
-catálogos EN/PT; não há provedor de vídeo externo obrigatório.
+A largura permanece limitada à altura útil da janela em desktop, preservando o ajuste solicitado por Lucas. CTA Conheça nossa proposta / Discover our approach leva à âncora #como-funciona na mesma guia. Créditos abrem em nova guia. Se a mídia falhar, um aviso acessível substitui o player e mantém esse CTA.
+
+## Reproduzir os derivados
+
+O script scripts/preparar-filme.mjs usa FFmpeg/FFprobe já disponíveis no PATH, ou definidos por FFMPEG_BIN e FFPROBE_BIN, e o Playwright do projeto para exportar o pôster WebP. Nenhuma API ou serviço de vídeo externo é necessário para servir o site.
+
+Execute node scripts/preparar-filme.mjs. A opção --sem-transcodificar reutiliza o MP4 web existente e regenera apenas pôster e metadados. Não sobrescrever o original para otimizar o arquivo servido. A versão original e a do kit na área de trabalho permanecem preservadas.
+
+Para atualizar a voz ou montagem no futuro, substituir o master por tarefa própria e regenerar vídeo web/pôster, verificando também o alinhamento dos VTT.

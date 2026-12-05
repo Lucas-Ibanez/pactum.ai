@@ -1,13 +1,13 @@
 /* oxlint-disable jsx-a11y/media-has-caption -- As faixas configuradas abaixo são renderizadas como tracks pelo mapa. */
 import { useState } from "react";
 import { useTextos } from "@/idioma/Idioma";
-import { trailerHorizonte } from "@/landing/midia";
+import { filmePactum } from "@/landing/midia";
 import { Container, LinkDestino, Revelar, Secao } from "@/landing/ui";
 
 export default function Trailer() {
   const t = useTextos().trailer;
   const [falhou, setFalhou] = useState(false);
-  const disponivel = trailerHorizonte.fontes.length > 0 && !falhou;
+  const disponivel = filmePactum.fontes.length > 0 && !falhou;
 
   return (
     <Secao
@@ -37,14 +37,14 @@ export default function Trailer() {
                 controls
                 playsInline
                 preload="none"
-                poster={trailerHorizonte.poster}
+                poster={filmePactum.poster}
                 aria-label={t.player}
                 onError={() => setFalhou(true)}
               >
-                {trailerHorizonte.fontes.map((fonte) => (
+                {filmePactum.fontes.map((fonte) => (
                   <source key={fonte.src} src={fonte.src} type={fonte.type} />
                 ))}
-                {trailerHorizonte.legendas.map((legenda) => (
+                {filmePactum.legendas.map((legenda) => (
                   <track
                     key={legenda.idioma}
                     kind="captions"
@@ -80,10 +80,15 @@ export default function Trailer() {
             )}
           </div>
           <figcaption className="trailer-rodape">
-            <p>{t.nota}</p>
+            <div className="trailer-metadados">
+              <p>{t.nota}</p>
+              <LinkDestino className="trailer-creditos" to={t.creditos.href} target="_blank">
+                {t.creditos.rotulo}
+              </LinkDestino>
+            </div>
             <LinkDestino className="trailer-link" to={t.cta.href}>
               {t.cta.rotulo}
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">→</span>
             </LinkDestino>
           </figcaption>
         </figure>

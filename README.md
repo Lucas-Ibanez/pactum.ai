@@ -154,9 +154,11 @@ com abas acessíveis por teclado e uma ilustração por etapa, sem autoplay ou
 captura de scroll. O diagrama da IA liga a cláusula aos campos propostos;
 os detalhes e limites continuam disponíveis em EN/PT e com redução de movimento.
 
-A seção 04 está preparada para o trailer do Caso Horizonte em uma moldura
-16:9, com reserva explícita enquanto o vídeo não for fornecido. Fontes, pôster
-e legendas são configurados em `src/landing/midia.ts`; instruções em
+A seção 04 apresenta o filme de marca da Pactum, “The future needs a pact.”:
+43 s, Full HD, narração-guia em inglês e legendas opcionais EN/PT-BR. O player
+16:9 usa controles nativos, sem autoplay ou download antecipado do MP4.
+Original em `design/filme/original/`; versão web, pôster e créditos em
+`public/landing/filme-pactum/`. Configuração em `src/landing/midia.ts`; instruções em
 [docs/TRAILER.md](docs/TRAILER.md).
 
 ## Modelo de negócio e estudo de mercado

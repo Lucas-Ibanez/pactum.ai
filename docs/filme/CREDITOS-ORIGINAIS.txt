@@ -1,0 +1,20 @@
+PACTUM — PRIMEIRA VERSÃO COMPLETA COM VOZ-GUIA SINTÉTICA
+
+Master: Pactum-43s-FullHD-VOZ-GUIA.mp4
+Prévia: Pactum-43s-PREVIA-GUIA.mp4
+Poster: Pactum-poster.png
+Legendas opcionais: Pactum-en.vtt e Pactum-pt-BR.vtt
+Reprodução com legendas: seguir OPERACAO.md do projeto para abrir servidor local.
+
+Illustrative footage: Mixkit.
+Computing footage: NASA Ames Research Center, ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb.
+Music: Valley Sunset — Alejandro Magaña (A. M.), via Mixkit.
+Voice: Microsoft Zira Desktop, English SYNTHETIC GUIDE; not commissioned human narration.
+SFX: original procedural effects supplied with this kit.
+IBM Plex fonts under supplied OFL; official Pactum logo supplied.
+
+Fictional company; footage does not imply endorsement, partnership or ownership of the depicted facilities. No depicted person or location represents Pactum staff, clients or assets. No guaranteed environmental result is claimed. NASA material is illustrative, not an endorsement.
+
+Private production/review export. Do not redistribute isolated stock sources, register music as own Content ID, or use the supplied Mixkit music for TV, radio, games or as a standalone music release. Source records: ../06-licencas/01-FONTES-E-DIREITOS.md and aquisicoes.json.
+
+PENDÊNCIA: audição humana de voz/música/mix e aprovação artística. A sessão verificou sinais, sincronismo, reprodução contínua e quadros visuais; não realizou escuta subjetiva. Não houve contratação de serviços, nova síntese de voz, publicação, deploy ou integração à landing.

@@ -45,7 +45,7 @@ export const textos = {
     marca: "Pactum",
     menu: [
       { rotulo: "How it works", href: "#como-funciona" },
-      { rotulo: "Trailer", href: "#para-quem" },
+      { rotulo: "Our vision", href: "#para-quem" },
       { rotulo: "Pricing", href: "#preco" },
       { rotulo: "Why 2035", href: "#por-que-2035" },
       { rotulo: "News", href: "/2035" },
@@ -228,13 +228,14 @@ export const textos = {
     ],
   },
   trailer: {
-    titulo: "Inside the Horizonte case.",
-    pendente: "Trailer in preparation",
-    nota: "Fictional case · synthetic data",
-    player: "Campus Horizonte demo trailer",
-    indisponivel: "The trailer is temporarily unavailable. You can still explore the case.",
+    titulo: "The future needs a pact.",
+    pendente: "Pactum’s brand film is being prepared",
+    nota: "Brand film · 43 s · English narration",
+    player: "Pactum brand film: responsible growth, commitments and accountability",
+    indisponivel: "The film is temporarily unavailable. You can still discover how Pactum works.",
     legendas: { en: "English", ptBR: "Português (Brasil)" },
-    cta: { rotulo: "Explore the case", href: "/demo" },
+    cta: { rotulo: "Discover our approach", href: "#como-funciona" },
+    creditos: { rotulo: "Film credits", href: "/landing/filme-pactum/creditos.txt" },
   },
   preco: {
     estudo: {

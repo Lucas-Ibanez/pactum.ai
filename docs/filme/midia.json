@@ -1,0 +1,44 @@
+{
+  "versao": "Filme de marca com voz-guia sintética em inglês",
+  "posterSegundo": 1,
+  "arquivos": [
+    {
+      "arquivo": "design/filme/original/Pactum-43s-FullHD-VOZ-GUIA.mp4",
+      "bytes": 59336985,
+      "sha256": "f639ad017540d330bdb251360184306f78f23117045f4466106046925e6ea1ef"
+    },
+    {
+      "arquivo": "public/landing/filme-pactum/pactum-43s.mp4",
+      "bytes": 33753127,
+      "sha256": "cd62af2b744cb4beca3efc65aabf7292dd927fc078d4078c40089a13d437d57d"
+    },
+    {
+      "arquivo": "public/landing/filme-pactum/pactum-poster.webp",
+      "bytes": 47696,
+      "sha256": "80f3c42477caaec4b2fc11f5dbc635a51d9d97f8e29b9ea9583e6d070a385bc1"
+    }
+  ],
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "color_space": "bt709",
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "43.008000",
+      "size": "33753127"
+    }
+  }
+}

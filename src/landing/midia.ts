@@ -1,14 +1,16 @@
 type FonteVideo = { src: string; type: string };
 type LegendaVideo = { src: string; idioma: "en" | "pt-BR" };
 
-// Preencher após receber o trailer final. Nenhum arquivo fictício é requisitado.
-// Ex.: fontes: [{ src: "/landing/trailer/horizonte.mp4", type: "video/mp4" }]
-export const trailerHorizonte: {
+// Filme de marca fornecido por Lucas. Original preservado em design/filme/original/.
+export const filmePactum: {
   fontes: readonly FonteVideo[];
   poster: string | undefined;
   legendas: readonly LegendaVideo[];
 } = {
-  fontes: [],
-  poster: undefined,
-  legendas: [],
+  fontes: [{ src: "/landing/filme-pactum/pactum-43s.mp4", type: "video/mp4" }],
+  poster: "/landing/filme-pactum/pactum-poster.webp",
+  legendas: [
+    { src: "/landing/filme-pactum/pactum.en.vtt", idioma: "en" },
+    { src: "/landing/filme-pactum/pactum.pt-BR.vtt", idioma: "pt-BR" },
+  ],
 };

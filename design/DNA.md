@@ -74,7 +74,7 @@ a duas esteiras de marcas monocromáticas: empresas e investidores do cenário
 fictício, com essa condição explícita. A ilustração não representa uma tela do
 produto nem uma medição em tempo real. Não apresentar relações como fatos reais.
 Problema e Como funciona usam cenas conectadas na mesma linguagem; a seção 04
-reserva o trailer em uma moldura de vídeo, com estado de preparação explícito.
+apresenta o filme de marca em uma moldura de vídeo, com controles nativos.
 
 ## 8. Movimento
 
@@ -373,6 +373,15 @@ estável da janela menos 260 px para cabeçalho, título e legenda, preservando 
 Em telas altas e celulares em retrato, não há redução desnecessária. Na faixa
 superior, “Behind the case”/“Bastidores” ganha fundo lilás, texto grafite e seta,
 sem loop ou alteração do aviso de ficção.
+
+Em 05/12/2026, Lucas forneceu o filme de marca de 43 s e autorizou sua
+integração. A seção 04 agora é “The future needs a pact.” / “O futuro precisa
+de um pacto.”; a navegação usa “Our vision” / “Nossa visão”. Preservar âncora,
+tamanho adaptado à altura, 16:9 e descanso visual. Substituir a reserva por
+vídeo local com pôster, narração em inglês e VTT opcionais EN/PT-BR, sem autoplay.
+Nota curta, créditos do filme em nova guia e CTA para a proposta na seção 02.
+As imagens são ilustrativas; esta é a versão com voz-guia sintética, sem
+capturas do MVP. Não apresentar instalações, pessoas ou resultados como da Pactum.
 
 No diagrama de IA desktop, as duas legendas inferiores ficam abaixo da grade,
 com folga própria, alinhadas ao centro da cláusula e dos campos respectivamente.

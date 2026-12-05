@@ -101,6 +101,22 @@
   line-height: 20px;
   color: var(--p-text-muted);
 }
+.trailer-metadados {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+.trailer-creditos {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 12px;
+  line-height: 20px;
+  color: var(--p-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .trailer-link {
   display: inline-flex;
   align-items: center;

@@ -1,0 +1,227 @@
+[
+  {
+    "start": 0.82,
+    "end": 8.96,
+    "text": "Boa noite! Ainda dia 4 do 12, sexta-feira. Agora são exatamente 10 e 3 da noite."
+  },
+  {
+    "start": 8.96,
+    "end": 15.38,
+    "text": "Um dia bem cansativo aí. Consegui pegar um metrô teoricamente vazio, então tava tudo bem."
+  },
+  {
+    "start": 15.38,
+    "end": 20.02,
+    "text": "Consegui pegar uma passagem cedo ainda, 5 e 15 aqui para o sânjus é."
+  },
+  {
+    "start": 20.02,
+    "end": 23.08,
+    "text": "O trânsito tava de boa, então consegui chegar super rápido."
+  },
+  {
+    "start": 23.08,
+    "end": 28.4,
+    "text": "E desde que eu cheguei, cheguei mais ou menos 1,6 e 50, eu tô fissurado nisso aqui."
+  },
+  {
+    "start": 28.4,
+    "end": 34.46,
+    "text": "Então agora tudo ano os últimos ajustes no font-chain do MVP, que é o Caso Horizonte."
+  },
+  {
+    "start": 34.46,
+    "end": 40.0,
+    "text": "A gente tem a Guia Calaura e tudo mais, ela vai contando um pouquinho de como isso funcionaria lá em 2035."
+  },
+  {
+    "start": 40.0,
+    "end": 46.66,
+    "text": "Dado um data center que tá sendo construído na Pensilvânia e que iniciou uns anos antes de 2035."
+  },
+  {
+    "start": 46.66,
+    "end": 51.92,
+    "text": "Tá fazendo acompanhamento ali no mês de dezembro e tudo mais. Fechamento de novembro e nisso de dezembro."
+  },
+  {
+    "start": 51.92,
+    "end": 54.36,
+    "text": "Aí isso onde vai passar o Caso Horizonte."
+  },
+  {
+    "start": 54.42,
+    "end": 59.52,
+    "text": "Então eu consegui traduzir toda essa plataforma tanto para o português, tanto para o inglês."
+  },
+  {
+    "start": 59.52,
+    "end": 63.72,
+    "text": "Já com os documentos sintéticos também todos revisados e traduzidos."
+  },
+  {
+    "start": 63.72,
+    "end": 65.64,
+    "text": "Coloquei o modo claro e escuro."
+  },
+  {
+    "start": 65.64,
+    "end": 72.36,
+    "text": "Agora eu tô implementando o modo guiado, que é onde a gente segue passo a passo do que seria essa jornada."
+  },
+  {
+    "start": 72.36,
+    "end": 75.76,
+    "text": "Guiado ali pela analista da Pactum, que é a Laura."
+  },
+  {
+    "start": 75.76,
+    "end": 82.92,
+    "text": "E a ideia é agora também colocar o modo livre, para que uma vez que esse cara ele já passou por esse..."
+  },
+  {
+    "start": 83.56,
+    "end": 87.52,
+    "text": "Por essa etapa guiada, ele abre o sete de novo e ele, teoricamente, não precisa fazer isso de novo."
+  },
+  {
+    "start": 87.52,
+    "end": 92.64,
+    "text": "A gente consegue se colocar esse modo livre, ele consegue alternar entre as fases da maneira como ele quiser."
+  },
+  {
+    "start": 92.64,
+    "end": 94.76,
+    "text": "E eu acho que isso é importante."
+  },
+  {
+    "start": 94.76,
+    "end": 100.44,
+    "text": "E também vou mudar para que no começo a página inicie com a pessoa podendo escolher."
+  },
+  {
+    "start": 100.44,
+    "end": 106.2,
+    "text": "Primeiro o idioma, segundo a quantidade no sentido de cor, se ela quer claro escuro."
+  },
+  {
+    "start": 106.2,
+    "end": 109.2,
+    "text": "E terceiro, que talvez seja o principal, é se ela quer seguir o modo guiado,"
+  },
+  {
+    "start": 109.2,
+    "end": 111.68,
+    "text": "que vai ficar como recomendado ou o modo livre."
+  },
+  {
+    "start": 111.8,
+    "end": 113.8,
+    "text": "Ela pode navegar livremente ali pela página."
+  },
+  {
+    "start": 115.08,
+    "end": 118.48,
+    "text": "Então, são esses os últimos ajustes agora."
+  },
+  {
+    "start": 118.48,
+    "end": 122.88,
+    "text": "Depois subi todos esses vídeos aqui lá para a plataforma, junto com as fotos e tudo mais."
+  },
+  {
+    "start": 122.88,
+    "end": 124.88,
+    "text": "E montar essa galeria lá."
+  },
+  {
+    "start": 126.88,
+    "end": 138.64,
+    "text": "E amanhã dá mais uma revisada no repositor, deixar eles limpos, montar o ritmo dos dois repositoros."
+  },
+  {
+    "start": 138.64,
+    "end": 140.64,
+    "text": "Deixar tudo certinho e tudo mais."
+  },
+  {
+    "start": 140.64,
+    "end": 148.64,
+    "text": "E já pensar no vídeo de IA, como eu utiliza IA ali, os pontos que eu percorri, o que eu encontrei de dificuldade e tudo mais."
+  },
+  {
+    "start": 148.64,
+    "end": 150.64,
+    "text": "E uma novidade."
+  },
+  {
+    "start": 150.64,
+    "end": 153.64,
+    "text": "Eu acho que eu consegui resolver um problema um pouquinho do consumo de Tolkien."
+  },
+  {
+    "start": 153.64,
+    "end": 162.64,
+    "text": "O que estava construindo muito, muito Tolkien, é que a gente tinha muito teste sendo rodado ali no repositor."
+  },
+  {
+    "start": 162.64,
+    "end": 166.64,
+    "text": "Então, quando eu estava construindo a parte mais de back-end, enfim."
+  },
+  {
+    "start": 166.64,
+    "end": 172.64,
+    "text": "Ele estava rodando sempre esses testes para ficar valendo se tudo ainda continuava tudo bem e tudo mais."
+  },
+  {
+    "start": 172.64,
+    "end": 177.64,
+    "text": "E acabava que esse teste estava muito, muito longo, estava consumindo muito Tolkien."
+  },
+  {
+    "start": 177.64,
+    "end": 185.64,
+    "text": "E aí, junto com o Graphify, se eu retirei esses testes que não faziam mais sentido agora, dado que a gente está mexendo só em usabilidade, em design e tudo mais."
+  },
+  {
+    "start": 185.64,
+    "end": 189.64,
+    "text": "Tirei tudo isso usando o Graphify, já está bem mais tranquilo e eu estou conseguindo usar."
+  },
+  {
+    "start": 189.64,
+    "end": 201.64,
+    "text": "Normalmente, o IA estava consumindo, sei lá, 20% da cota de 5 horas em um pronte, uma assinatura que chegou a consumir, sei lá, mais que 50%."
+  },
+  {
+    "start": 201.64,
+    "end": 205.64,
+    "text": "Porque estava implementando todos os testes e o teste chorava o limite e ele começava de novo."
+  },
+  {
+    "start": 205.64,
+    "end": 208.64,
+    "text": "Eu falei, caramba, eu vou tirar isso aqui e deu certo."
+  },
+  {
+    "start": 208.64,
+    "end": 213.64,
+    "text": "E enfim, é isso."
+  },
+  {
+    "start": 213.64,
+    "end": 215.64,
+    "text": "Amanhã eu trago mais novidades."
+  },
+  {
+    "start": 215.64,
+    "end": 227.64,
+    "text": "Vou simplesmente implementar esse modo automático manual, um automático guiado agora, fazer essa inicial de chegar com a lista, escolher as opções e iniciar o case."
+  },
+  {
+    "start": 227.64,
+    "end": 231.64,
+    "text": "É isso, para cima."
+  }
+]

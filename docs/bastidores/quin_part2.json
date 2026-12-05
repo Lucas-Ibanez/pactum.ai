@@ -1,0 +1,152 @@
+[
+  {
+    "start": 0.75,
+    "end": 6.87,
+    "text": "Boa quinta-feira, dia 3 do 12, agora são 8h57"
+  },
+  {
+    "start": 6.87,
+    "end": 12.59,
+    "text": "Eu consegui finalizar boa parte da Land Page, que vai ser a porta principal de submissão no case"
+  },
+  {
+    "start": 12.59,
+    "end": 21.59,
+    "text": "Então todas as partes ali já estão muito bem desenvolvidas, acreditam em questão de design, de utilizabilidade, principalmente de conteúdo"
+  },
+  {
+    "start": 21.59,
+    "end": 28.75,
+    "text": "Consegui finalizar a parte de reportagem, mudei um pouquinho do roda-pé da Land Page para adicionar os links do repositório da Land Page"
+  },
+  {
+    "start": 28.75,
+    "end": 35.75,
+    "text": "do repositório do MVP desse case aqui, que é essa de pequena jornada que a gente vai fazer com o caso do Horizonte, de um data center"
+  },
+  {
+    "start": 35.75,
+    "end": 44.75,
+    "text": "e deixei ele também no meu linkadim, então a ideia é que vocês tenham acesso a esse repositório para entender como que foi feito a arquitetura agêntica dentro do repositório"
+  },
+  {
+    "start": 44.75,
+    "end": 49.75,
+    "text": "essa parada de trabalhar com múltiplos agentes, com as skills, do mais como que isso foi utilizado"
+  },
+  {
+    "start": 49.75,
+    "end": 60.75,
+    "text": "Agora eu estou fazendo o seguinte, uma vez que boa parte da Land Page já está desenvolvida, falta alguns pontos ali muito não bobo, mas não essenciais agora"
+  },
+  {
+    "start": 60.75,
+    "end": 69.75,
+    "text": "o primeiro deles é ajustar um pouquinho esse brad de case, então o que está acontecendo atrás do case, que é esses vídeos aqui, as fotos que eu tirei durante essa semana"
+  },
+  {
+    "start": 69.75,
+    "end": 84.75,
+    "text": "então eu vou colocar tudo lá certinho, como mais um registro para vocês verem, eu não espero que vocês vejam todos esses vídeos, é muito mais porque eu quero desabafar e contar aquilo que eu estou fazendo, já que eu não tenho uma pessoa nesse momento para falar sobre isso"
+  },
+  {
+    "start": 85.75,
+    "end": 99.75,
+    "text": "Então bom, desenvolvei grande parte do site, agora eu estou fazendo uma coisa que eu estou pegando essas skills, eu estava trabalhando no back-end, no MVP ali que vai rodar as cenas ali"
+  },
+  {
+    "start": 99.75,
+    "end": 110.75,
+    "text": "demonstrando o que seria esse produto lá em 2035, eu estava rodando com uma arquitetura que estava utilizando o cloud e geminide, estava usando o modelo geminideon, estava subdividido em múltiplos agentes e tudo mais"
+  },
+  {
+    "start": 111.75,
+    "end": 124.75,
+    "text": "e aí eu estava usando isso, e aí o core dessa aplicação já foi desenvolvido, agora falta algumas partes de integração de A, só que isso não é essencial, então acredito eu que agora, acredito não, estou fazendo isso"
+  },
+  {
+    "start": 124.75,
+    "end": 136.75,
+    "text": "eu estou pegando as skills de modo de trabalhar como foi feito a landing page, a landing page foi toda feita pelo codex, eu gostei muito das skills que ele criou de algumas que ele puxou também para trabalhar com a landing page"
+  },
+  {
+    "start": 136.75,
+    "end": 141.75,
+    "text": "eu acho que ele pegou muito bem a essência do design da usabilidade que eu queria, trabalhando com motion e tudo mais"
+  },
+  {
+    "start": 141.75,
+    "end": 149.75,
+    "text": "então agora eu estou refatorando essa arquitetura do DCMVP e trazendo o codex para ele para trabalhar exclusivamente com design e usabilidade"
+  },
+  {
+    "start": 149.75,
+    "end": 158.75,
+    "text": "uma vez que eu conseguir terminar isso eu vou ver se eu consigo encaixar e A nesse caso de caso horizonte aqui"
+  },
+  {
+    "start": 158.75,
+    "end": 165.75,
+    "text": "e enfim, mas isso seria só um a mais, inclusive ele acabou de organizar o repositório aqui para mim, é certinho"
+  },
+  {
+    "start": 165.75,
+    "end": 170.75,
+    "text": "e aí eu já vou começar com o codex agora, melhorando a experiência do usuário e o design"
+  },
+  {
+    "start": 170.75,
+    "end": 178.75,
+    "text": "e eu acho que é isso, eu comentei quando eu estava no takeoff que, na verdade eu não lembro que eu comentei que eu já tinha recebido há pouco tempo naquela hora"
+  },
+  {
+    "start": 178.75,
+    "end": 186.75,
+    "text": "que o que existendeu até dia 6, isso é muito bom, amanhã sexta-feira dia 4, que seria oficialmente a data da entrega"
+  },
+  {
+    "start": 186.75,
+    "end": 194.75,
+    "text": "mas mudou para domingo até as 4 da tarde, então amanhã de manhã, de manhã não, no horário do almoço, mais ou menos eu vou buscar um sofá"
+  },
+  {
+    "start": 194.75,
+    "end": 200.75,
+    "text": "para colocar na nossa casa nova para onde a gente está indo se mudar agora e depois eu já vou pegar minhas malas e voltar para San José"
+  },
+  {
+    "start": 200.75,
+    "end": 205.75,
+    "text": "porque já acabou as aulas, tudo finalizado aqui o semestre, então vou voltar para casa"
+  },
+  {
+    "start": 205.75,
+    "end": 210.75,
+    "text": "ter um pouquinho da mordomia, de ficar em casa, de ter sempre comida à disposição"
+  },
+  {
+    "start": 210.75,
+    "end": 214.75,
+    "text": "meu pai e minha mãe para conversar, muitas pessoas próximas, eu acho que isso é bom"
+  },
+  {
+    "start": 214.75,
+    "end": 219.75,
+    "text": "eu estou com saudade disso, um semestre inteiro aqui, então vou voltar para lá porque a San José é pertinho"
+  },
+  {
+    "start": 219.75,
+    "end": 225.75,
+    "text": "então eu arrume as coisas, volto para San José e aí, chegando lá for time, de manhã eu também vou ter o for time nisso"
+  },
+  {
+    "start": 225.75,
+    "end": 229.75,
+    "text": "o atarde, a noite, sábado, também domingo para entregar finalmente"
+  },
+  {
+    "start": 229.75,
+    "end": 236.75,
+    "text": "e é isso, estou fazendo com muito carinho, espero que vocês realmente gostem e eu acho que é isso, vamos juntos"
+  }
+]

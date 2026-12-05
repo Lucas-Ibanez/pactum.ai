@@ -1,0 +1,157 @@
+[
+  {
+    "start": 0.78,
+    "end": 9.14,
+    "text": "Bom, dia 4 do 12, agora são 1 e 3 da tarde, então já vou para casa nova, pegar o sofá"
+  },
+  {
+    "start": 9.14,
+    "end": 11.78,
+    "text": "lá e deixar ele lá e depois voltar."
+  },
+  {
+    "start": 11.78,
+    "end": 16.62,
+    "text": "Eu também vou para São José, dos campos ainda hoje, que como eu já disse acabou as"
+  },
+  {
+    "start": 16.62,
+    "end": 18.62,
+    "text": "aulas e tudo mais."
+  },
+  {
+    "start": 18.62,
+    "end": 24.1,
+    "text": "As atualizações é que hoje de manhã eu estava rodando CODEX para mexer um pouquinho"
+  },
+  {
+    "start": 24.1,
+    "end": 30.62,
+    "text": "no fonte da parte de MVP do caso Horizonte e eu percebi cara que está consumindo"
+  },
+  {
+    "start": 30.62,
+    "end": 31.98,
+    "text": "muito, muito toque."
+  },
+  {
+    "start": 31.98,
+    "end": 38.98,
+    "text": "O projeto está já bem grande, o repositório está bem grande, já tem cerca de 230 comits,"
+  },
+  {
+    "start": 38.98,
+    "end": 44.62,
+    "text": "várias brand, então muito, muito arquivo de contexto, eu percebi que está bem poluído,"
+  },
+  {
+    "start": 44.62,
+    "end": 50.42,
+    "text": "agora vou tentar rodar um Graphify dentro do repositório com o intuito de organizar melhor"
+  },
+  {
+    "start": 50.42,
+    "end": 54.66,
+    "text": "essa memória persistente que ele tem e de alguma forma tentar economizar mais toque"
+  },
+  {
+    "start": 54.66,
+    "end": 60.38,
+    "text": "em a cada chamada que eu vou fazer no prédio de correção do front-end."
+  },
+  {
+    "start": 60.38,
+    "end": 63.94,
+    "text": "Eu espero que isso resolva."
+  },
+  {
+    "start": 63.94,
+    "end": 72.62,
+    "text": "Depois a ideia seria gravar mais um vídeozinho meio que anúncio do que da parto para colocar"
+  },
+  {
+    "start": 72.62,
+    "end": 76.82,
+    "text": "no end-of-page porque tem uma parte lá com um descanso visual de usabilidade ali porque"
+  },
+  {
+    "start": 76.82,
+    "end": 78.34,
+    "text": "já tem bastante texto."
+  },
+  {
+    "start": 78.34,
+    "end": 82.62,
+    "text": "Eu resolvi fazer uma quebra ali com um vídeo que vai ficar rodando, então vou fazer"
+  },
+  {
+    "start": 82.62,
+    "end": 85.94,
+    "text": "esse vídeo, mas eu só consigo fazer ele quando ele me ver se ele estiver mais"
+  },
+  {
+    "start": 85.94,
+    "end": 91.58,
+    "text": "bonito, que eu gravo algumas partes, faço uma edição com motion utilizando o cloud e"
+  },
+  {
+    "start": 91.58,
+    "end": 95.1,
+    "text": "eu coloco lá."
+  },
+  {
+    "start": 95.1,
+    "end": 101.1,
+    "text": "Feito isso, feito o MVP, ali já com toda a usabilidade feita, a ideia é também arrumar"
+  },
+  {
+    "start": 101.1,
+    "end": 105.46,
+    "text": "esses vídeos que eu estou gravando ali no repositório e deixar o site redondo,"
+  },
+  {
+    "start": 105.46,
+    "end": 110.62,
+    "text": "o MVP ali redondo e foco total no vídeo depois, contando um pouquinho como eu utilizei"
+  },
+  {
+    "start": 110.62,
+    "end": 113.9,
+    "text": "a inteligência artificial, quais cabinhos eu segui, quais dificuldades eu encontrei."
+  },
+  {
+    "start": 114.9,
+    "end": 122.72,
+    "text": "E é isso, agora eu vou me preparar para ir lá para casa, vou voltar rapidinho, vou"
+  },
+  {
+    "start": 122.72,
+    "end": 128.86,
+    "text": "ir para a Moema, nessa sessão de metrô de Moema, depois para Santa Cruz, até chegar"
+  },
+  {
+    "start": 128.86,
+    "end": 133.5,
+    "text": "no Tietê lá e vou pegar um ônibus, no ônibus eu vou tentar trabalhar um pouquinho"
+  },
+  {
+    "start": 133.5,
+    "end": 138.14,
+    "text": "que no meu limite de 5 horas CZ, então acho que vai ter uma margem para eu conseguir"
+  },
+  {
+    "start": 138.14,
+    "end": 139.14,
+    "text": "trabalhar bem."
+  },
+  {
+    "start": 139.9,
+    "end": 144.74,
+    "text": "E é isso, agora eu vou rodar o Graph5 e em breve trago mais notícias se se deu certo"
+  },
+  {
+    "start": 144.74,
+    "end": 147.1,
+    "text": "ou não a essa economia de toque, valeu!"
+  }
+]

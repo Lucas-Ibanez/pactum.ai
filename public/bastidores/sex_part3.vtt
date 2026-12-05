@@ -1,0 +1,236 @@
+WEBVTT
+
+NOTE Transcrição automática em português; pode conter imprecisões.
+
+1
+00:00:00.820 --> 00:00:08.960
+Boa noite! Ainda dia 4 do 12, sexta-feira.
+Agora são exatamente 10 e 3 da noite.
+
+2
+00:00:08.960 --> 00:00:15.380
+Um dia bem cansativo aí. Consegui pegar um
+metrô teoricamente vazio, então tava tudo bem.
+
+3
+00:00:15.380 --> 00:00:20.020
+Consegui pegar uma passagem cedo ainda, 5 e 15
+aqui para o sânjus é.
+
+4
+00:00:20.020 --> 00:00:23.080
+O trânsito tava de boa, então consegui chegar
+super rápido.
+
+5
+00:00:23.080 --> 00:00:28.400
+E desde que eu cheguei, cheguei mais ou menos
+1,6 e 50, eu tô fissurado nisso aqui.
+
+6
+00:00:28.400 --> 00:00:34.460
+Então agora tudo ano os últimos ajustes no
+font-chain do MVP, que é o Caso Horizonte.
+
+7
+00:00:34.460 --> 00:00:40.000
+A gente tem a Guia Calaura e tudo mais, ela
+vai contando um pouquinho de como isso
+funcionaria lá em 2035.
+
+8
+00:00:40.000 --> 00:00:46.660
+Dado um data center que tá sendo construído na
+Pensilvânia e que iniciou uns anos antes de
+2035.
+
+9
+00:00:46.660 --> 00:00:51.920
+Tá fazendo acompanhamento ali no mês de
+dezembro e tudo mais. Fechamento de novembro e
+nisso de dezembro.
+
+10
+00:00:51.920 --> 00:00:54.360
+Aí isso onde vai passar o Caso Horizonte.
+
+11
+00:00:54.420 --> 00:00:59.520
+Então eu consegui traduzir toda essa
+plataforma tanto para o português, tanto para
+o inglês.
+
+12
+00:00:59.520 --> 00:01:03.720
+Já com os documentos sintéticos também todos
+revisados e traduzidos.
+
+13
+00:01:03.720 --> 00:01:05.640
+Coloquei o modo claro e escuro.
+
+14
+00:01:05.640 --> 00:01:12.360
+Agora eu tô implementando o modo guiado, que é
+onde a gente segue passo a passo do que seria
+essa jornada.
+
+15
+00:01:12.360 --> 00:01:15.760
+Guiado ali pela analista da Pactum, que é a
+Laura.
+
+16
+00:01:15.760 --> 00:01:22.920
+E a ideia é agora também colocar o modo livre,
+para que uma vez que esse cara ele já passou
+por esse...
+
+17
+00:01:23.560 --> 00:01:27.520
+Por essa etapa guiada, ele abre o sete de novo
+e ele, teoricamente, não precisa fazer isso de
+novo.
+
+18
+00:01:27.520 --> 00:01:32.640
+A gente consegue se colocar esse modo livre,
+ele consegue alternar entre as fases da
+maneira como ele quiser.
+
+19
+00:01:32.640 --> 00:01:34.760
+E eu acho que isso é importante.
+
+20
+00:01:34.760 --> 00:01:40.440
+E também vou mudar para que no começo a página
+inicie com a pessoa podendo escolher.
+
+21
+00:01:40.440 --> 00:01:46.200
+Primeiro o idioma, segundo a quantidade no
+sentido de cor, se ela quer claro escuro.
+
+22
+00:01:46.200 --> 00:01:49.200
+E terceiro, que talvez seja o principal, é se
+ela quer seguir o modo guiado,
+
+23
+00:01:49.200 --> 00:01:51.680
+que vai ficar como recomendado ou o modo
+livre.
+
+24
+00:01:51.800 --> 00:01:53.800
+Ela pode navegar livremente ali pela página.
+
+25
+00:01:55.080 --> 00:01:58.480
+Então, são esses os últimos ajustes agora.
+
+26
+00:01:58.480 --> 00:02:02.880
+Depois subi todos esses vídeos aqui lá para a
+plataforma, junto com as fotos e tudo mais.
+
+27
+00:02:02.880 --> 00:02:04.880
+E montar essa galeria lá.
+
+28
+00:02:06.880 --> 00:02:18.640
+E amanhã dá mais uma revisada no repositor,
+deixar eles limpos, montar o ritmo dos dois
+repositoros.
+
+29
+00:02:18.640 --> 00:02:20.640
+Deixar tudo certinho e tudo mais.
+
+30
+00:02:20.640 --> 00:02:28.640
+E já pensar no vídeo de IA, como eu utiliza IA
+ali, os pontos que eu percorri, o que eu
+encontrei de dificuldade e tudo mais.
+
+31
+00:02:28.640 --> 00:02:30.640
+E uma novidade.
+
+32
+00:02:30.640 --> 00:02:33.640
+Eu acho que eu consegui resolver um problema
+um pouquinho do consumo de Tolkien.
+
+33
+00:02:33.640 --> 00:02:42.640
+O que estava construindo muito, muito Tolkien,
+é que a gente tinha muito teste sendo rodado
+ali no repositor.
+
+34
+00:02:42.640 --> 00:02:46.640
+Então, quando eu estava construindo a parte
+mais de back-end, enfim.
+
+35
+00:02:46.640 --> 00:02:52.640
+Ele estava rodando sempre esses testes para
+ficar valendo se tudo ainda continuava tudo
+bem e tudo mais.
+
+36
+00:02:52.640 --> 00:02:57.640
+E acabava que esse teste estava muito, muito
+longo, estava consumindo muito Tolkien.
+
+37
+00:02:57.640 --> 00:03:05.640
+E aí, junto com o Graphify, se eu retirei
+esses testes que não faziam mais sentido
+agora, dado que a gente está mexendo só em
+usabilidade, em design e tudo mais.
+
+38
+00:03:05.640 --> 00:03:09.640
+Tirei tudo isso usando o Graphify, já está bem
+mais tranquilo e eu estou conseguindo usar.
+
+39
+00:03:09.640 --> 00:03:21.640
+Normalmente, o IA estava consumindo, sei lá,
+20% da cota de 5 horas em um pronte, uma
+assinatura que chegou a consumir, sei lá, mais
+que 50%.
+
+40
+00:03:21.640 --> 00:03:25.640
+Porque estava implementando todos os testes e
+o teste chorava o limite e ele começava de
+novo.
+
+41
+00:03:25.640 --> 00:03:28.640
+Eu falei, caramba, eu vou tirar isso aqui e
+deu certo.
+
+42
+00:03:28.640 --> 00:03:33.640
+E enfim, é isso.
+
+43
+00:03:33.640 --> 00:03:35.640
+Amanhã eu trago mais novidades.
+
+44
+00:03:35.640 --> 00:03:47.640
+Vou simplesmente implementar esse modo
+automático manual, um automático guiado agora,
+fazer essa inicial de chegar com a lista,
+escolher as opções e iniciar o case.
+
+45
+00:03:47.640 --> 00:03:51.640
+É isso, para cima.

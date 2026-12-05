@@ -1,0 +1,150 @@
+WEBVTT
+
+NOTE Transcrição automática em português; pode conter imprecisões.
+
+1
+00:00:00.780 --> 00:00:09.140
+Bom, dia 4 do 12, agora são 1 e 3 da tarde,
+então já vou para casa nova, pegar o sofá
+
+2
+00:00:09.140 --> 00:00:11.780
+lá e deixar ele lá e depois voltar.
+
+3
+00:00:11.780 --> 00:00:16.620
+Eu também vou para São José, dos campos ainda
+hoje, que como eu já disse acabou as
+
+4
+00:00:16.620 --> 00:00:18.620
+aulas e tudo mais.
+
+5
+00:00:18.620 --> 00:00:24.100
+As atualizações é que hoje de manhã eu estava
+rodando CODEX para mexer um pouquinho
+
+6
+00:00:24.100 --> 00:00:30.620
+no fonte da parte de MVP do caso Horizonte e
+eu percebi cara que está consumindo
+
+7
+00:00:30.620 --> 00:00:31.980
+muito, muito toque.
+
+8
+00:00:31.980 --> 00:00:38.980
+O projeto está já bem grande, o repositório
+está bem grande, já tem cerca de 230 comits,
+
+9
+00:00:38.980 --> 00:00:44.620
+várias brand, então muito, muito arquivo de
+contexto, eu percebi que está bem poluído,
+
+10
+00:00:44.620 --> 00:00:50.420
+agora vou tentar rodar um Graphify dentro do
+repositório com o intuito de organizar melhor
+
+11
+00:00:50.420 --> 00:00:54.660
+essa memória persistente que ele tem e de
+alguma forma tentar economizar mais toque
+
+12
+00:00:54.660 --> 00:01:00.380
+em a cada chamada que eu vou fazer no prédio
+de correção do front-end.
+
+13
+00:01:00.380 --> 00:01:03.940
+Eu espero que isso resolva.
+
+14
+00:01:03.940 --> 00:01:12.620
+Depois a ideia seria gravar mais um vídeozinho
+meio que anúncio do que da parto para colocar
+
+15
+00:01:12.620 --> 00:01:16.820
+no end-of-page porque tem uma parte lá com um
+descanso visual de usabilidade ali porque
+
+16
+00:01:16.820 --> 00:01:18.340
+já tem bastante texto.
+
+17
+00:01:18.340 --> 00:01:22.620
+Eu resolvi fazer uma quebra ali com um vídeo
+que vai ficar rodando, então vou fazer
+
+18
+00:01:22.620 --> 00:01:25.940
+esse vídeo, mas eu só consigo fazer ele quando
+ele me ver se ele estiver mais
+
+19
+00:01:25.940 --> 00:01:31.580
+bonito, que eu gravo algumas partes, faço uma
+edição com motion utilizando o cloud e
+
+20
+00:01:31.580 --> 00:01:35.100
+eu coloco lá.
+
+21
+00:01:35.100 --> 00:01:41.100
+Feito isso, feito o MVP, ali já com toda a
+usabilidade feita, a ideia é também arrumar
+
+22
+00:01:41.100 --> 00:01:45.460
+esses vídeos que eu estou gravando ali no
+repositório e deixar o site redondo,
+
+23
+00:01:45.460 --> 00:01:50.620
+o MVP ali redondo e foco total no vídeo
+depois, contando um pouquinho como eu utilizei
+
+24
+00:01:50.620 --> 00:01:53.900
+a inteligência artificial, quais cabinhos eu
+segui, quais dificuldades eu encontrei.
+
+25
+00:01:54.900 --> 00:02:02.720
+E é isso, agora eu vou me preparar para ir lá
+para casa, vou voltar rapidinho, vou
+
+26
+00:02:02.720 --> 00:02:08.860
+ir para a Moema, nessa sessão de metrô de
+Moema, depois para Santa Cruz, até chegar
+
+27
+00:02:08.860 --> 00:02:13.500
+no Tietê lá e vou pegar um ônibus, no ônibus
+eu vou tentar trabalhar um pouquinho
+
+28
+00:02:13.500 --> 00:02:18.140
+que no meu limite de 5 horas CZ, então acho
+que vai ter uma margem para eu conseguir
+
+29
+00:02:18.140 --> 00:02:19.140
+trabalhar bem.
+
+30
+00:02:19.900 --> 00:02:24.740
+E é isso, agora eu vou rodar o Graph5 e em
+breve trago mais notícias se se deu certo
+
+31
+00:02:24.740 --> 00:02:27.100
+ou não a essa economia de toque, valeu!

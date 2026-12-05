@@ -1,0 +1,196 @@
+WEBVTT
+
+NOTE Transcrição automática em português; pode conter imprecisões.
+
+1
+00:00:00.750 --> 00:00:06.870
+Boa quinta-feira, dia 3 do 12, agora são 8h57
+
+2
+00:00:06.870 --> 00:00:12.590
+Eu consegui finalizar boa parte da Land Page,
+que vai ser a porta principal de submissão no
+case
+
+3
+00:00:12.590 --> 00:00:21.590
+Então todas as partes ali já estão muito bem
+desenvolvidas, acreditam em questão de design,
+de utilizabilidade, principalmente de conteúdo
+
+4
+00:00:21.590 --> 00:00:28.750
+Consegui finalizar a parte de reportagem,
+mudei um pouquinho do roda-pé da Land Page
+para adicionar os links do repositório da Land
+Page
+
+5
+00:00:28.750 --> 00:00:35.750
+do repositório do MVP desse case aqui, que é
+essa de pequena jornada que a gente vai fazer
+com o caso do Horizonte, de um data center
+
+6
+00:00:35.750 --> 00:00:44.750
+e deixei ele também no meu linkadim, então a
+ideia é que vocês tenham acesso a esse
+repositório para entender como que foi feito a
+arquitetura agêntica dentro do repositório
+
+7
+00:00:44.750 --> 00:00:49.750
+essa parada de trabalhar com múltiplos
+agentes, com as skills, do mais como que isso
+foi utilizado
+
+8
+00:00:49.750 --> 00:01:00.750
+Agora eu estou fazendo o seguinte, uma vez que
+boa parte da Land Page já está desenvolvida,
+falta alguns pontos ali muito não bobo, mas
+não essenciais agora
+
+9
+00:01:00.750 --> 00:01:09.750
+o primeiro deles é ajustar um pouquinho esse
+brad de case, então o que está acontecendo
+atrás do case, que é esses vídeos aqui, as
+fotos que eu tirei durante essa semana
+
+10
+00:01:09.750 --> 00:01:24.750
+então eu vou colocar tudo lá certinho, como
+mais um registro para vocês verem, eu não
+espero que vocês vejam todos esses vídeos, é
+muito mais porque eu quero desabafar e contar
+aquilo que eu estou fazendo, já que eu não
+tenho uma pessoa nesse momento para falar
+sobre isso
+
+11
+00:01:25.750 --> 00:01:39.750
+Então bom, desenvolvei grande parte do site,
+agora eu estou fazendo uma coisa que eu estou
+pegando essas skills, eu estava trabalhando no
+back-end, no MVP ali que vai rodar as cenas
+ali
+
+12
+00:01:39.750 --> 00:01:50.750
+demonstrando o que seria esse produto lá em
+2035, eu estava rodando com uma arquitetura
+que estava utilizando o cloud e geminide,
+estava usando o modelo geminideon, estava
+subdividido em múltiplos agentes e tudo mais
+
+13
+00:01:51.750 --> 00:02:04.750
+e aí eu estava usando isso, e aí o core dessa
+aplicação já foi desenvolvido, agora falta
+algumas partes de integração de A, só que isso
+não é essencial, então acredito eu que agora,
+acredito não, estou fazendo isso
+
+14
+00:02:04.750 --> 00:02:16.750
+eu estou pegando as skills de modo de
+trabalhar como foi feito a landing page, a
+landing page foi toda feita pelo codex, eu
+gostei muito das skills que ele criou de
+algumas que ele puxou também para trabalhar
+com a landing page
+
+15
+00:02:16.750 --> 00:02:21.750
+eu acho que ele pegou muito bem a essência do
+design da usabilidade que eu queria,
+trabalhando com motion e tudo mais
+
+16
+00:02:21.750 --> 00:02:29.750
+então agora eu estou refatorando essa
+arquitetura do DCMVP e trazendo o codex para
+ele para trabalhar exclusivamente com design e
+usabilidade
+
+17
+00:02:29.750 --> 00:02:38.750
+uma vez que eu conseguir terminar isso eu vou
+ver se eu consigo encaixar e A nesse caso de
+caso horizonte aqui
+
+18
+00:02:38.750 --> 00:02:45.750
+e enfim, mas isso seria só um a mais,
+inclusive ele acabou de organizar o
+repositório aqui para mim, é certinho
+
+19
+00:02:45.750 --> 00:02:50.750
+e aí eu já vou começar com o codex agora,
+melhorando a experiência do usuário e o design
+
+20
+00:02:50.750 --> 00:02:58.750
+e eu acho que é isso, eu comentei quando eu
+estava no takeoff que, na verdade eu não
+lembro que eu comentei que eu já tinha
+recebido há pouco tempo naquela hora
+
+21
+00:02:58.750 --> 00:03:06.750
+que o que existendeu até dia 6, isso é muito
+bom, amanhã sexta-feira dia 4, que seria
+oficialmente a data da entrega
+
+22
+00:03:06.750 --> 00:03:14.750
+mas mudou para domingo até as 4 da tarde,
+então amanhã de manhã, de manhã não, no
+horário do almoço, mais ou menos eu vou buscar
+um sofá
+
+23
+00:03:14.750 --> 00:03:20.750
+para colocar na nossa casa nova para onde a
+gente está indo se mudar agora e depois eu já
+vou pegar minhas malas e voltar para San José
+
+24
+00:03:20.750 --> 00:03:25.750
+porque já acabou as aulas, tudo finalizado
+aqui o semestre, então vou voltar para casa
+
+25
+00:03:25.750 --> 00:03:30.750
+ter um pouquinho da mordomia, de ficar em
+casa, de ter sempre comida à disposição
+
+26
+00:03:30.750 --> 00:03:34.750
+meu pai e minha mãe para conversar, muitas
+pessoas próximas, eu acho que isso é bom
+
+27
+00:03:34.750 --> 00:03:39.750
+eu estou com saudade disso, um semestre
+inteiro aqui, então vou voltar para lá porque
+a San José é pertinho
+
+28
+00:03:39.750 --> 00:03:45.750
+então eu arrume as coisas, volto para San José
+e aí, chegando lá for time, de manhã eu também
+vou ter o for time nisso
+
+29
+00:03:45.750 --> 00:03:49.750
+o atarde, a noite, sábado, também domingo para
+entregar finalmente
+
+30
+00:03:49.750 --> 00:03:56.750
+e é isso, estou fazendo com muito carinho,
+espero que vocês realmente gostem e eu acho
+que é isso, vamos juntos

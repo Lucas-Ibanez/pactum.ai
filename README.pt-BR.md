@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://pactum-ai-nu.vercel.app/">Acessar a landing page ↗</a> ·
   <a href="https://pactum-three.vercel.app/">Explorar o MVP ↗</a> ·
   <a href="#agent-architecture">Arquitetura agêntica</a> ·
   <a href="#context-engineering">Engenharia de contexto</a> ·

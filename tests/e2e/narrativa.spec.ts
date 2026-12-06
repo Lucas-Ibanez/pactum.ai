@@ -17,7 +17,10 @@ test("percurso manual preserva as quatro mensagens, teclado, idioma e altura", a
     const painel = page.getByRole("tabpanel", { name: titulos[i] });
     await expect(painel).toBeVisible();
     await expect(page.getByRole("tabpanel")).toHaveCount(1);
-    await expect(painel.getByRole("link")).toHaveAttribute("href", `/demo?evento=${eventos[i]}`);
+    await expect(painel.getByRole("link")).toHaveAttribute(
+      "href",
+      `https://pactum-three.vercel.app/?v=2.0&evento=${eventos[i]}`,
+    );
     await expect(painel.getByRole("link")).toHaveAttribute("target", "_blank");
     expect(await palco.evaluate((el) => el.getBoundingClientRect().height)).toBe(altura);
     if (i < 3) await page.keyboard.press("ArrowRight");

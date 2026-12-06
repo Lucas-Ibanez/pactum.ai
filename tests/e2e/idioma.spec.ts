@@ -2,10 +2,12 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { textos as en } from "../../src/textos/landing.en";
 import { textos as pt } from "../../src/textos/landing.pt-BR";
+import { simularMvp } from "./apoio/mvp";
 
 test("inglês inicia ativo; bandeiras trocam toda a página sem alterar a navegação", async ({
   page,
 }) => {
+  await simularMvp(page.context());
   await page.goto("/");
   const ingles = page.getByRole("button", { name: "English", exact: true });
   const portugues = page.getByRole("button", { name: "Português (Brasil)", exact: true });
@@ -54,7 +56,7 @@ test("inglês inicia ativo; bandeiras trocam toda a página sem alterar a navega
   const novaGuia = page.waitForEvent("popup");
   await evento.click();
   const caso = await novaGuia;
-  await expect(caso).toHaveURL(/\/demo\?evento=E00$/);
+  await expect(caso).toHaveURL("https://pactum-three.vercel.app/?v=2.0&evento=E00");
   await expect(caso.locator("html")).toHaveAttribute("lang", "en");
   await expect(caso.locator("h1")).toHaveText("Campus Horizonte case");
   expect(await caso.evaluate(() => window.opener)).toBeNull();

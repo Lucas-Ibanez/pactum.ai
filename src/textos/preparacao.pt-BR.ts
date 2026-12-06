@@ -14,7 +14,8 @@ export const preparacao = {
   demo: {
     titulo: "Caso Campus Horizonte",
     descricao:
-      "A demo ainda não foi integrada a este repositório. Este endereço está reservado para o replay do caso, incluindo os links para eventos específicos.",
+      "Explore o MVP da Pactum, com dados sintéticos do cenário fictício de 2035. O caso é aberto em uma nova guia.",
+    abrir: "Abrir o caso Horizonte",
   },
   noticia: {
     titulo: "Notícia de 2035",

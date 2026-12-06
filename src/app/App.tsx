@@ -6,6 +6,7 @@ import PaginaLanding from "@/landing/PaginaLanding";
 import Cabecalho from "@/landing/Cabecalho";
 import { Container, Botao, Secao } from "@/landing/ui";
 import { IconeSocial } from "@/landing/ui/IconeSocial";
+import { casoHorizonte, eventoCasoHorizonte } from "./destinos";
 
 const PaginaNegocio = lazy(() => import("@/negocio/PaginaNegocio"));
 const PaginaReportagem = lazy(() => import("@/reportagem/PaginaReportagem"));
@@ -13,13 +14,28 @@ const PaginaBastidores = lazy(() => import("@/bastidores/PaginaBastidores"));
 
 function PaginaReservada({ pagina }: { pagina: "demo" | "naoEncontrada" }) {
   const preparacao = usePreparacao();
+  const { search } = useLocation();
+  const evento = new URLSearchParams(search).get("evento");
   const t = preparacao[pagina];
   return (
     <Secao aria-labelledby="pagina-titulo">
       <Container>
         <h1 id="pagina-titulo">{t.titulo}</h1>
         <p className="lead">{t.descricao}</p>
-        <Botao href="/">{preparacao.voltar}</Botao>
+        <div className="flex flex-wrap gap-3">
+          {pagina === "demo" && (
+            <Botao
+              href={evento ? eventoCasoHorizonte(evento) : casoHorizonte.inicio}
+              target="_blank"
+            >
+              {preparacao.demo.abrir}
+              <span aria-hidden="true">↗</span>
+            </Botao>
+          )}
+          <Botao href="/" variante={pagina === "demo" ? "secundario" : "principal"}>
+            {preparacao.voltar}
+          </Botao>
+        </div>
       </Container>
     </Secao>
   );

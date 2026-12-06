@@ -1,7 +1,7 @@
 # Estado do projeto
 
 Atualizado em 05/12/2026. A landing, o estudo de negócio, a reportagem fictícia
-e os bastidores estão implementados. A integração da demo segue externa.
+e os bastidores estão implementados. O MVP externo está conectado aos botões da landing.
 
 ## Resolvido
 
@@ -33,17 +33,17 @@ e os bastidores estão implementados. A integração da demo segue externa.
 
 ## Materiais e decisões externos ao ambiente
 
-| Item                                          | Situação real                                                       | Quando necessário                            |
-| --------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------- |
-| Revisão visual por Lucas                      | Implementação autorizada; revisão do resultado pendente             | Próxima revisão de design                    |
-| Copy comercial                                | EN/PT; seções 05/06 fundamentadas com fontes e hipóteses explícitas | Revisão editorial antes da publicação        |
-| Motor, dados e testes da demo                 | Ausentes neste repositório                                          | Integração em /demo e capturas reais         |
-| Roteiro consolidado v2 e contrato API-JORNADA | Citados pelo kit, não fornecidos                                    | Validar cenário e falas da personagem        |
-| Reportagem de 2035                            | Implementada EN/PT em `/2035`, com ficção explícita                 | Revisão editorial de Lucas                   |
-| Fontes das afirmações e custos                | 05/06 com links diretos e auditoria em docs/FONTES-05-06.md         | Completar fontes das demais rotas editoriais |
-| Vídeos do processo                            | 9 relatos + 14 registros de galeria integrados em `/bastidores`     | Falta o relato de encerramento de 06/12      |
-| URLs/créditos das referências                 | Não fornecidos                                                      | Documentar atribuição da pesquisa visual     |
-| Domínio e hospedagem                          | Não definidos                                                       | Metadados, SEO, fallback SPA e publicação    |
+| Item                                          | Situação real                                                         | Quando necessário                            |
+| --------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------- |
+| Revisão visual por Lucas                      | Implementação autorizada; revisão do resultado pendente               | Próxima revisão de design                    |
+| Copy comercial                                | EN/PT; seções 05/06 fundamentadas com fontes e hipóteses explícitas   | Revisão editorial antes da publicação        |
+| Motor, dados e testes da demo                 | Mantidos no repositório próprio; MVP publicado com acessos na landing | Evolução independente do MVP                 |
+| Roteiro consolidado v2 e contrato API-JORNADA | Citados pelo kit, não fornecidos                                      | Validar cenário e falas da personagem        |
+| Reportagem de 2035                            | Implementada EN/PT em `/2035`, com ficção explícita                   | Revisão editorial de Lucas                   |
+| Fontes das afirmações e custos                | 05/06 com links diretos e auditoria em docs/FONTES-05-06.md           | Completar fontes das demais rotas editoriais |
+| Vídeos do processo                            | 9 relatos + 14 registros de galeria integrados em `/bastidores`       | Falta o relato de encerramento de 06/12      |
+| URLs/créditos das referências                 | Não fornecidos                                                        | Documentar atribuição da pesquisa visual     |
+| Domínio e hospedagem                          | Não definidos                                                         | Metadados, SEO, fallback SPA e publicação    |
 
 Estes itens não impedem trabalhar localmente; não foram substituídos por conteúdo
 inventado. Preencher quando os respectivos materiais estiverem disponíveis.
@@ -74,12 +74,34 @@ cenas estáticas. Nenhuma mídia GIF/vídeo ou biblioteca nova foi adicionada.
 A copy comercial e suas descrições acessíveis têm catálogos EN/PT-BR.
 As ilustrações são SVGs nativos do projeto.
 
-## Integração futura da demo
+## Acesso ao MVP externo
 
-A rota `/demo` deve entregar o replay real sem perder a query `evento`. Substituir
-a tela de reserva em `src/app/App.tsx`, preferencialmente com importação lazy do
-aplicativo de replay. Receber `src/dominio/`, `src/replay/`, `dados/` e seus testes
-como unidade; não recriar o motor a partir dos cartões da landing.
+O MVP está publicado em `https://pactum-three.vercel.app/`. Os acessos do
+cabeçalho (incluindo menu móvel), hero, quatro passos, preço e fechamento abrem
+nova aba. O contrato verificado em 05/12/2026 exige `v=2.0` nos links específicos:
+`?v=2.0&evento=E00` (também E01, E05, E14) e `?v=2.0&tela=conta` para custos.
+Destinos centralizados em `src/app/destinos.ts`, consumidos pelos catálogos EN/PT.
+
+O MVP apresenta preferências na primeira visita e depois abre a etapa solicitada.
+Os cinco destinos específicos foram verificados ao vivo, inclusive após “Get
+started”, sem avisos de versão/evento inválido. `/demo?evento=...` é um acesso
+legado com botão para abrir o MVP na etapa indicada, sem redirecionamento
+automático que interrompa a página. O idioma e a posição da landing permanecem
+na guia original. O motor continua no repositório próprio; não é importado aqui.
+Os links de código-fonte no rodapé continuam apontando aos repositórios GitHub.
+
+Os testes dos acessos verificam cada CTA em EN/PT, incluindo a versão do menu
+móvel, a nova aba sem `window.opener` e a preservação da origem. A resposta do
+deploy externo é simulada apenas no E2E da landing para evitar dependência de
+rede; o contrato real foi verificado separadamente no MVP publicado. A revisão
+visual do acesso legado cobriu 1440/390 EN/PT com e sem redução de movimento,
+sem overflow ou violações sérias/críticas do axe; botões com 12 px de intervalo
+e retorno secundário. Capturas em `design/capturas/mvp-acesso/`.
+
+Validação final desta integração: tipos, lint, 9 testes unitários, build e
+formatação aprovados; **112 cenários E2E aprovados** nas quatro larguras,
+incluindo os oito novos cenários de acesso ao MVP. Auditoria técnica sem
+bloqueios e revisão visual concluída em duas rodadas.
 
 ## Publicação
 

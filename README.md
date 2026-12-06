@@ -83,8 +83,11 @@ tests/                  testes de rotas e navegador
 ```
 
 Rotas: `/`, `/business-model`, `/demo` (aceita `?evento=E06`), `/2035`, `/bastidores` e fallback
-de página não encontrada. A demo apresenta uma reserva explícita enquanto aguarda
-integração. `/bastidores` reúne a trilha de relatos e a galeria da construção em
+de página não encontrada. Os botões do Caso Horizonte abrem o
+[MVP publicado](https://pactum-three.vercel.app/) em nova aba, incluindo os acessos
+às etapas e aos custos. `/demo` mantém um botão de acesso para URLs legadas,
+preservando o evento solicitado. Destinos em `src/app/destinos.ts`.
+`/bastidores` reúne a trilha de relatos e a galeria da construção em
 2026, com reprodução em janela e conteúdo EN/PT. Não existe replay simulado.
 
 ## Próximas etapas
@@ -94,7 +97,7 @@ Revisar o resultado visual e integrar os materiais externos. A direção está n
 [o estado da preparação](docs/PREPARACAO.md) e [os prompts atualizados](PROMPTS.md).
 
 O build atual usa `noindex,nofollow`: ainda é uma versão de desenvolvimento. Antes da publicação, integrar
-a demo, completar o editorial e suas fontes, definir URL pública e metadados,
+completar o editorial e suas fontes, definir URL pública da landing e metadados,
 decidir pré-renderização do conteúdo para SEO e configurar fallback de SPA no
 host (URLs diretas devem servir `index.html`; assets ausentes devem retornar 404).
 Nenhum deploy foi configurado ou realizado.

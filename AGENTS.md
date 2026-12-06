@@ -4,7 +4,7 @@
 
 **O que é:** página pública da Pactum ambientada em 2035. É a porta de entrada do case; a demo é o centro.
 
-**Rotas:** `/` landing · `/business-model` estudo de mercado EN/PT · `/2035` reportagem fictícia completa EN/PT · `/demo` integração futura do replay · `/bastidores` making-of de 2026 com trilha e galeria EN/PT. O motor da demo não está neste repositório. A demo tem tela de reserva explícita.
+**Rotas:** `/` landing · `/business-model` estudo de mercado EN/PT · `/2035` reportagem fictícia completa EN/PT · `/demo` acesso legado ao MVP externo · `/bastidores` making-of de 2026 com trilha e galeria EN/PT. O motor da demo não está neste repositório. O MVP publicado está em `https://pactum-three.vercel.app/`.
 
 **Pastas:**
 
@@ -32,6 +32,7 @@ O título da aba do navegador é apenas `Pactum` em todas as rotas e nos dois id
 **Exceção autorizada:** os acessos ao Modelo de Negócio na Hero e seção 05 usam `target="_self"`: navegam na mesma guia e preservam o idioma. `LinkDestino` respeita o `target` explícito e não anuncia nova guia nesses botões.
 O link “Back to Pactum” do estudo e a logo do header também retornam à landing na mesma guia, preservando o idioma.
 O botão “Behind the case” da faixa superior também usa `target="_self"`, preservando o idioma ao abrir `/bastidores`.
+Todos os acessos ao MVP abrem **nova aba**, com `noopener noreferrer` e descrição acessível, via `LinkDestino`. Destinos centralizados em `src/app/destinos.ts`: início na raiz; etapas com `?v=2.0&evento=E00` (também E01/E05/E14); custos com `?v=2.0&tela=conta`. A rota legada `/demo?evento=...` oferece botão para o MVP preservando o evento. Links de código-fonte no rodapé continuam no GitHub.
 
 **Stack:** Node 24, npm 11, React, TypeScript estrito, Vite, Tailwind CSS 4, React Router e Motion. Versões exatas em package.json e lockfile; instalar com npm ci. Fontes locais. Nenhuma API, segredo ou serviço externo obrigatório.
 

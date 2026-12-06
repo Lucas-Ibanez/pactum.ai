@@ -1,3 +1,4 @@
+import { casoHorizonte, eventoCasoHorizonte } from "@/app/destinos";
 // Fonte única dos textos da landing. RASCUNHO para revisão de Lucas.
 // Agentes de código não reescrevem este arquivo; mudanças de texto são decisão de Lucas.
 // Números: cenário fictício, US$ constantes de 2026 (roteiro consolidado v2, §11 e §18).
@@ -81,14 +82,14 @@ export const textos = {
       { rotulo: "Por que 2035", href: "#por-que-2035" },
       { rotulo: "Notícia", href: "/2035" },
     ],
-    cta: { rotulo: "Ver o caso Horizonte", href: "/demo" },
+    cta: { rotulo: "Ver o caso Horizonte", href: casoHorizonte.inicio },
   },
 
   hero: {
     titulo: "Compromissos em operação.",
     subtitulo:
       "A Pactum acompanha os acordos entre campi de data center e suas comunidades: transforma cada cláusula em regra verificável, reúne a evidência e mostra quem pode agir.",
-    ctaPrincipal: { rotulo: "Explorar o caso Campus Horizonte", href: "/demo" },
+    ctaPrincipal: { rotulo: "Explorar o caso Campus Horizonte", href: casoHorizonte.inicio },
     ctaSecundario: { rotulo: "Modelo de negócio", href: "/business-model" },
     nota: "Demonstração com dados sintéticos · cerca de 4 min",
     rotuloCaso: "Campus Horizonte · fechamento de novembro de 2035",
@@ -227,25 +228,25 @@ export const textos = {
         titulo: "Especificar",
         texto:
           "Cada cláusula vira uma regra executável, com fonte, período e unidade, aprovada pelas partes.",
-        link: { rotulo: "Ver no caso", href: "/demo?evento=E00" },
+        link: { rotulo: "Ver no caso", href: eventoCasoHorizonte("E00") },
       },
       {
         n: "02",
         titulo: "Acompanhar",
         texto: 'A evidência chega de cada fonte. Um dado que falta não vira "dentro da regra".',
-        link: { rotulo: "Ver no caso", href: "/demo?evento=E01" },
+        link: { rotulo: "Ver no caso", href: eventoCasoHorizonte("E01") },
       },
       {
         n: "03",
         titulo: "Encaminhar",
         texto: "Quem pode agir, em que prazo, e como contestar. O achado é revisado, não apagado.",
-        link: { rotulo: "Ver no caso", href: "/demo?evento=E05" },
+        link: { rotulo: "Ver no caso", href: eventoCasoHorizonte("E05") },
       },
       {
         n: "04",
         titulo: "Preservar",
         texto: "Quando o ativo muda de dono, obrigações e pendências continuam visíveis.",
-        link: { rotulo: "Ver no caso", href: "/demo?evento=E14" },
+        link: { rotulo: "Ver no caso", href: eventoCasoHorizonte("E14") },
       },
     ],
   },
@@ -429,7 +430,7 @@ export const textos = {
     nota: "Valores do cenário, em US$ constantes de 2026.",
     link: {
       rotulo: "Ver os custos no caso",
-      href: "/demo",
+      href: casoHorizonte.custos,
     },
   },
 
@@ -522,7 +523,7 @@ export const textos = {
       "A tese depende de acesso autorizado aos dados, testes parcialmente reutilizáveis e aceitação pelas partes. Nenhuma fonte demonstra que contratar a Pactum será obrigatório ou que essas condições estarão dadas em 2035.",
     fontes: {
       rotulo: "Fontes e hipóteses do case",
-      href: "/bastidores#fontes",
+      href: "/business-model#negocio-memoria",
     },
   },
 
@@ -557,7 +558,7 @@ export const textos = {
       alt: "Retrato ilustrado de Laura Narume, analista da Pactum (personagem fictícia)",
     },
     titulo: "Veja um fechamento de mês do começo ao fim.",
-    cta: { rotulo: "Explorar o caso Campus Horizonte", href: "/demo" },
+    cta: { rotulo: "Explorar o caso Campus Horizonte", href: casoHorizonte.inicio },
   },
 
   rodape: {

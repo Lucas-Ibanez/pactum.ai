@@ -1,3 +1,4 @@
+import { casoHorizonte, eventoCasoHorizonte } from "@/app/destinos";
 import { textos as pt } from "./landing.pt-BR";
 import type { ConteudoLanding } from "./tipos";
 
@@ -50,13 +51,13 @@ export const textos = {
       { rotulo: "Why 2035", href: "#por-que-2035" },
       { rotulo: "News", href: "/2035" },
     ],
-    cta: { rotulo: "View the Horizonte case", href: "/demo" },
+    cta: { rotulo: "View the Horizonte case", href: casoHorizonte.inicio },
   },
   hero: {
     titulo: "Commitments in operation.",
     subtitulo:
       "Pactum monitors agreements between data center campuses and their communities: turning each clause into a verifiable rule, gathering evidence and showing who can act.",
-    ctaPrincipal: { rotulo: "Explore the Campus Horizonte case", href: "/demo" },
+    ctaPrincipal: { rotulo: "Explore the Campus Horizonte case", href: casoHorizonte.inicio },
     ctaSecundario: { rotulo: "Business model", href: "/business-model" },
     nota: "Demo with synthetic data · about 4 min",
     rotuloCaso: "Campus Horizonte · November 2035 close",
@@ -193,27 +194,27 @@ export const textos = {
         titulo: "Specify",
         texto:
           "Each clause becomes an executable rule, with a source, period and unit, approved by the parties.",
-        link: { rotulo: "See it in the case", href: "/demo?evento=E00" },
+        link: { rotulo: "See it in the case", href: eventoCasoHorizonte("E00") },
       },
       {
         n: "02",
         titulo: "Monitor",
         texto: 'Evidence arrives from each source. Missing data never becomes "within the limit".',
-        link: { rotulo: "See it in the case", href: "/demo?evento=E01" },
+        link: { rotulo: "See it in the case", href: eventoCasoHorizonte("E01") },
       },
       {
         n: "03",
         titulo: "Route",
         texto:
           "Who can act, by when, and how to challenge a finding. Findings are reviewed, not erased.",
-        link: { rotulo: "See it in the case", href: "/demo?evento=E05" },
+        link: { rotulo: "See it in the case", href: eventoCasoHorizonte("E05") },
       },
       {
         n: "04",
         titulo: "Preserve",
         texto:
           "When an asset changes hands, its obligations and outstanding issues remain visible.",
-        link: { rotulo: "See it in the case", href: "/demo?evento=E14" },
+        link: { rotulo: "See it in the case", href: eventoCasoHorizonte("E14") },
       },
     ],
   },
@@ -394,7 +395,7 @@ export const textos = {
     nota: "Scenario values, in constant 2026 US dollars.",
     link: {
       rotulo: "See costs in the case",
-      href: "/demo",
+      href: casoHorizonte.custos,
     },
   },
 
@@ -487,7 +488,7 @@ export const textos = {
       "The thesis depends on authorized data access, partially reusable tests and acceptance by the parties. No source establishes that hiring Pactum will be mandatory or that these conditions will be in place by 2035.",
     fontes: {
       rotulo: "Case sources and assumptions",
-      href: "/bastidores#fontes",
+      href: "/business-model#negocio-memoria",
     },
   },
 
@@ -523,7 +524,7 @@ export const textos = {
       alt: "Illustrated portrait of Laura Narume, Pactum analyst (fictional character)",
     },
     titulo: "See a month-end close from start to finish.",
-    cta: { rotulo: "Explore the Campus Horizonte case", href: "/demo" },
+    cta: { rotulo: "Explore the Campus Horizonte case", href: casoHorizonte.inicio },
   },
   rodape: {
     assinatura: "Clarity to monitor. Evidence to act.",

@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { simularMvp } from "./apoio/mvp";
 
 test("as nove seções são legíveis de imediato com redução de movimento", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -43,6 +44,7 @@ test("ativar redução de movimento revela também o conteúdo ainda fora da tel
 });
 
 test("menu, âncora e evento do caso preservam a navegação", async ({ page }) => {
+  await simularMvp(page.context());
   await page.goto("/");
   const menu = page.getByRole("button", { name: "Main navigation" });
   if (await menu.isVisible()) {
@@ -65,7 +67,7 @@ test("menu, âncora e evento do caso preservam a navegação", async ({ page }) 
   const novaGuia = page.waitForEvent("popup");
   await page.locator("#passo-01-link").click();
   const caso = await novaGuia;
-  await expect(caso).toHaveURL(/\/demo\?evento=E00$/);
+  await expect(caso).toHaveURL("https://pactum-three.vercel.app/?v=2.0&evento=E00");
   await expect(caso.getByRole("heading", { level: 1 })).toHaveText("Campus Horizonte case");
   await expect(page).toHaveURL(/\/#preco$/);
   await caso.close();

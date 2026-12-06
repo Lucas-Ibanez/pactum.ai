@@ -274,5 +274,17 @@
     "width": 720,
     "height": 405,
     "original": "VideosLP/Sábado_05_12/sab_part1.mp4"
+  },
+  {
+    "id": "dom_part1",
+    "date": "2026-12-06",
+    "kind": "video",
+    "journey": true,
+    "src": "/bastidores/dom_part1.mp4",
+    "poster": "/bastidores/dom_part1.webp",
+    "duration": 247,
+    "width": 720,
+    "height": 405,
+    "original": "VideosLP/Domingo_06_12/dom_videofinal.mp4"
   }
 ]

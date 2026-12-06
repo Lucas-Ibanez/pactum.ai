@@ -13,7 +13,7 @@ test("bastidores reúne todos os arquivos, separa relatos e galeria e preserva i
   });
   await page.goto("/bastidores");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(en.titulo);
-  await expect(page.locator("#trilha .bts-registro")).toHaveCount(9);
+  await expect(page.locator("#trilha .bts-registro")).toHaveCount(10);
   await expect(page.locator("#galeria .bts-registro")).toHaveCount(14);
   await expect(page.locator("#trilha .bts-registro").first()).toHaveAccessibleName(
     new RegExp(`Watch: ${en.itens.quart_part1.titulo}`),
@@ -98,6 +98,52 @@ test("janela reproduz ao clicar, navega entre partes, fecha com Escape e restaur
   await page.mouse.click(2, 2);
   await expect(modal).not.toBeVisible();
   await expect(foto).toBeFocused();
+});
+
+test("domingo encerra a trilha com vídeo, contexto EN/PT e legendas", async ({ page }) => {
+  await page.goto("/bastidores");
+  await expect(page.locator(".bts-proximo")).toHaveCount(0);
+  const ultimo = page.locator("#trilha .bts-registro").last();
+  for (const [idioma, t] of [
+    ["en", en],
+    ["pt-BR", pt],
+  ] as const) {
+    await page.locator(`[data-idioma="${idioma}"]`).click();
+    await expect(page.locator(".bts-dia").last().locator("time")).toHaveAttribute(
+      "datetime",
+      "2026-12-06",
+    );
+    await expect(ultimo).toContainText(t.itens.dom_part1.titulo);
+    await ultimo.click();
+    const modal = page.getByRole("dialog");
+    const player = modal.locator("video");
+    await expect(modal).toContainText(t.itens.dom_part1.resumo);
+    await expect(modal.locator("time")).toHaveAttribute("datetime", "2026-12-06");
+    await expect(player).toHaveAttribute("src", "/bastidores/dom_part1.mp4");
+    await expect
+      .poll(() => player.evaluate((v: HTMLVideoElement) => v.currentTime))
+      .toBeGreaterThan(0.1);
+    await expect
+      .poll(() => player.evaluate((v: HTMLVideoElement) => v.duration))
+      .toBeGreaterThan(240);
+    await expect(modal.getByRole("button", { name: t.seguinte })).toBeDisabled();
+    await player.locator("track").evaluate((track: HTMLTrackElement) => {
+      track.track.mode = "hidden";
+    });
+    await expect
+      .poll(() =>
+        player
+          .locator("track")
+          .evaluate((track: HTMLTrackElement) => track.track.cues?.length ?? 0),
+      )
+      .toBeGreaterThan(0);
+    await modal.getByRole("button", { name: t.anterior }).click();
+    await expect(player).toHaveAttribute("src", "/bastidores/sab_part1.mp4");
+    await modal.getByRole("button", { name: t.seguinte }).click();
+    await expect(player).toHaveAttribute("src", "/bastidores/dom_part1.mp4");
+    await page.keyboard.press("Escape");
+    await expect(ultimo).toBeFocused();
+  }
 });
 
 test("bastidores e janela têm acessibilidade EN/PT, inclusive com movimento reduzido", async ({

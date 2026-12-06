@@ -27,7 +27,7 @@ docs e testes do upload por CLI; o output publicado é somente `dist` também na
 integração Git. Não substituir o output por `.` ou `public`.
 
 Prefira a integração Git para o primeiro deploy. A saída atual tem cerca de
-146 MB, majoritariamente vídeos carregados somente após interação. O limite
+161 MB, majoritariamente vídeos carregados somente após interação. O limite
 de upload de fontes **pela CLI** no Hobby é 100 MB; portanto, esse caminho
 exigiria reduzir/externalizar as mídias ou usar um plano que comporte o upload.
 Essa restrição específica é documentada para a CLI, não para a importação Git.

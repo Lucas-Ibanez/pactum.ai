@@ -1,5 +1,10 @@
 # Revisão de release — 05/12/2026
 
+Registro histórico da limpeza de 05/12: tamanhos e resultados abaixo pertencem
+àquela revisão. A atualização de domingo está documentada em
+[bastidores/IMPLEMENTACAO.md](bastidores/IMPLEMENTACAO.md); o estado atual fica
+em [PREPARACAO.md](PREPARACAO.md).
+
 Preparação solicitada por Lucas para deploy da landing e avaliação pela Norte
 Ventures. O conteúdo funcional, o MVP externo e a arquitetura agêntica foram
 preservados. Não foi realizado deploy, push ou alteração em contas externas.
@@ -73,6 +78,7 @@ O bundle principal continua com aviso de tamanho acima de 500 kB (cerca de
 172 kB gzip); as páginas editoriais são carregadas sob demanda e os MP4 só
 após interação. É uma ressalva de desempenho, sem falha de build.
 
-O registro de 06/12 depende de gravação. Aprovação editorial/visual final de
+Atualização de 06/12: o relato final foi integrado à trilha com mídia web,
+miniatura, legendas e contexto EN/PT. Aprovação editorial/visual final de
 Lucas, certificação, pentest, revisão do código do MVP e segurança da conta
 Vercel não foram presumidos. Escopo detalhado em [SECURITY.md](../SECURITY.md).

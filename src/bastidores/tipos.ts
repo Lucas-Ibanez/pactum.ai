@@ -12,8 +12,6 @@ export type ConteudoBastidores = {
   trilhaDescricao: string;
   galeria: string;
   galeriaDescricao: string;
-  proximo: string;
-  proximoDescricao: string;
   gravado: string;
   fotografado: string;
   resumo: string;

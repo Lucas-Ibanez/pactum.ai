@@ -505,7 +505,7 @@ Página `/bastidores` implementada a pedido de Lucas com os materiais de
 e copy de diário mantêm a marca com uma expressão mais leve. A trilha clara
 organiza somente relatos `partN` em ordem cronológica; a galeria em superfície
 neutra reúne os demais registros, com filtros de fotos/vídeos. Nenhum relato
-foi inventado para dias sem vídeo; 06/12 está identificado como ainda a gravar.
+foi inventado para dias sem vídeo; 06/12 encerra a trilha com o relato final integrado.
 
 Janela de mídia centralizada com vídeo/foto à esquerda e contexto à direita,
 empilhados no celular. Mídia inteira com `object-fit: contain` dentro da janela;

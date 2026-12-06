@@ -42,7 +42,7 @@ context boundaries and executable checks.
 | `/`                                                    | The venture thesis, operating model and economic assumptions  |
 | `/business-model`                                      | Full analysis, scenarios, calculations and source limitations |
 | `/2035`                                                | A fictional founding story, explicitly not published by Folha |
-| `/bastidores`                                          | Nine diary videos and fourteen gallery entries from the build |
+| `/bastidores`                                          | Ten diary videos and fourteen gallery entries from the build  |
 | [Campus Horizonte ↗](https://pactum-three.vercel.app/) | The proposed service explained through a synthetic case       |
 
 <a id="ai-toolkit"></a>
@@ -220,7 +220,7 @@ AI contributed throughout the build, with different checks for different outputs
 | Build diary                       | Transcribed Portuguese recordings locally and used them to contextualize entries   | [Transcripts](docs/bastidores), automatic-caption labels and original video playback                              |
 | Release preparation               | Reviewed dependencies, public artifacts, headers, routes and documentation         | [Release report](docs/REVISAO-RELEASE.md), [security scope](SECURITY.md), [CI workflow](.github/workflows/ci.yml) |
 
-**Latest documented local release:** 9 unit tests and **120 browser scenarios**
+**Latest documented local release:** 9 unit tests and **124 browser scenarios**
 passed across 390, 768, 1280 and 1440 px. Coverage includes EN/PT navigation,
 media, captions, keyboard/focus, accessibility, reduced motion and CSP behavior.
 These are repository checks, not a security certification or a measurement of

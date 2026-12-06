@@ -43,7 +43,7 @@ limites de contexto e verificações executáveis.
 | `/`                                                    | A tese, o modelo de operação e as hipóteses econômicas                     |
 | `/business-model`                                      | Análise completa, cenários, cálculos e limites das fontes                  |
 | `/2035`                                                | Uma história de fundação fictícia, explicitamente não publicada pela Folha |
-| `/bastidores`                                          | Nove relatos em vídeo e quatorze registros de galeria da construção        |
+| `/bastidores`                                          | Dez relatos em vídeo e quatorze registros de galeria da construção         |
 | [Campus Horizonte ↗](https://pactum-three.vercel.app/) | O serviço proposto explicado por um caso com dados sintéticos              |
 
 <a id="ai-toolkit"></a>
@@ -221,7 +221,7 @@ A IA contribuiu em várias frentes, com verificações próprias para cada saíd
 | Diário da construção                  | Transcrição local dos relatos em português e contextualização dos registros              | [Transcrições](docs/bastidores), identificação das legendas automáticas e reprodução do original             |
 | Preparação do release                 | Revisão de dependências, artefatos públicos, headers, rotas e documentação               | [Relatório](docs/REVISAO-RELEASE.md), [escopo de segurança](SECURITY.md), [CI](.github/workflows/ci.yml)     |
 
-**Último release local documentado:** 9 testes unitários e **120 cenários de
+**Último release local documentado:** 9 testes unitários e **124 cenários de
 navegador** aprovados em 390, 768, 1280 e 1440 px. A cobertura inclui EN/PT,
 mídia, legendas, teclado/foco, acessibilidade, redução de movimento e CSP.
 São verificações do repositório, sem equivalência a certificação de segurança

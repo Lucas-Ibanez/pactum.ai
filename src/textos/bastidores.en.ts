@@ -6,7 +6,7 @@ export const bastidores: ConteudoBastidores = {
   chamada: "One week, plenty of ideas, and another coffee.",
   introducao:
     "Between classes, travel and code, Pactum started taking shape. These are the daily updates, small wins and little breaks that were part of building the case.",
-  periodo: "28 Nov — 05 Dec 2026",
+  periodo: "28 Nov — 06 Dec 2026",
   assinatura: "Made by Lucas, with coffee.",
   voltar: "Back to Pactum",
   trilha: "The journey, day by day",
@@ -15,8 +15,6 @@ export const bastidores: ConteudoBastidores = {
   galeria: "Between commits",
   galeriaDescricao:
     "The rest of the week: coffee, bus rides, late nights and small moments that never made it into the plan.",
-  proximo: "One last update to come",
-  proximoDescricao: "Sunday, 6 December: the closing diary entry is still to be recorded.",
   gravado: "Recorded on",
   fotografado: "Captured on",
   resumo: "In this entry",
@@ -47,8 +45,16 @@ export const bastidores: ConteudoBastidores = {
     "2026-12-03": "Ideas, adjustments and coffee",
     "2026-12-04": "Building on the road",
     "2026-12-05": "The final Saturday stretch",
+    "2026-12-06": "A Sunday to wrap up the journey",
   },
   itens: {
+    dom_part1: {
+      titulo: "One last update. And a request for a cap.",
+      descricao:
+        "Sunday, 2:37 pm: the sites are live, the presentation video is ready and it is time to submit.",
+      resumo:
+        "Lucas wraps up the week with the landing page and MVP published and his presentation video finished. He reflects on the freedom of the 2035 brief, what he learned and the joy of building between trips and college deadlines. He thanks the team for the opportunity and ends with a lighthearted request: a Norte Compass cap.",
+    },
     sex_part3: {
       titulo: "Back home, with the demo in two languages",
       descricao: "Friday, 10:03 pm: the refinements continue after the trip.",

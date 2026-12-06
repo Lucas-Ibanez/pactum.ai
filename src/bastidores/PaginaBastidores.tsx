@@ -347,31 +347,6 @@ export default function PaginaBastidores() {
                 </div>
               </li>
             ))}
-            <li className="bts-dia bts-proximo">
-              <div className="bts-data">
-                <time dateTime="2026-12-06">
-                  <strong>
-                    {new Intl.DateTimeFormat(idioma, {
-                      day: "2-digit",
-                      month: "short",
-                      timeZone: "UTC",
-                    }).format(new Date("2026-12-06T12:00:00Z"))}
-                  </strong>
-                  <span>
-                    {new Intl.DateTimeFormat(idioma, { weekday: "long", timeZone: "UTC" }).format(
-                      new Date("2026-12-06T12:00:00Z"),
-                    )}
-                  </span>
-                </time>
-              </div>
-              <div className="bts-proximo-nota">
-                <span aria-hidden="true">↳</span>
-                <div>
-                  <h3>{t.proximo}</h3>
-                  <p>{t.proximoDescricao}</p>
-                </div>
-              </div>
-            </li>
           </ol>
         </Container>
       </section>

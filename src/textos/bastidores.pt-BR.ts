@@ -6,7 +6,7 @@ export const bastidores: ConteudoBastidores = {
   chamada: "Uma semana, muitas ideias e mais um café.",
   introducao:
     "Entre aulas, viagens e código, a Pactum foi ganhando forma. Aqui ficam os relatos, os pequenos avanços e os intervalos que também fizeram parte dessa imersão.",
-  periodo: "28 nov — 05 dez 2026",
+  periodo: "28 nov — 06 dez 2026",
   assinatura: "Feito por Lucas, com café.",
   voltar: "Voltar à Pactum",
   trilha: "A jornada, dia a dia",
@@ -15,8 +15,6 @@ export const bastidores: ConteudoBastidores = {
   galeria: "Entre um commit e outro",
   galeriaDescricao:
     "O que também entrou na semana: cafés, estrada, madrugadas e pequenos momentos fora do roteiro.",
-  proximo: "O último relato ainda vem aí",
-  proximoDescricao: "Domingo, 06/12: o encerramento da jornada ainda será gravado.",
   gravado: "Gravado em",
   fotografado: "Registrado em",
   resumo: "Neste registro",
@@ -47,8 +45,16 @@ export const bastidores: ConteudoBastidores = {
     "2026-12-03": "Ideias, ajustes e café",
     "2026-12-04": "Construindo até na estrada",
     "2026-12-05": "O sábado da reta final",
+    "2026-12-06": "Um domingo para fechar a jornada",
   },
   itens: {
+    dom_part1: {
+      titulo: "Um último relato. E um pedido de boné.",
+      descricao:
+        "Domingo, 14h37: os sites no ar, o vídeo de apresentação pronto e a hora de enviar.",
+      resumo:
+        "Lucas encerra a semana com a landing e o MVP publicados e o vídeo de apresentação finalizado. Reflete sobre a liberdade do tema de 2035, os aprendizados e a diversão de construir entre viagens e entregas da faculdade. Agradece a oportunidade e termina com um pedido bem-humorado: um boné da Norte Compass.",
+    },
     sex_part3: {
       titulo: "Em casa, com a demo nos dois idiomas",
       descricao: "Sexta, 22h03: depois da viagem, os ajustes continuam.",

@@ -1,4 +1,4 @@
-# Estado atual — 05/12/2026
+# Estado atual — 06/12/2026
 
 Aplicação estática preparada para avaliação e deploy na Vercel. O MVP permanece
 externo em `https://pactum-three.vercel.app/`; o site não exige segredos ou APIs.
@@ -15,6 +15,10 @@ externo em `https://pactum-three.vercel.app/`; o site não exige segredos ou API
 - Arquitetura agêntica preservada e instruções antigas de integração atualizadas.
 - Originais e ferramentas temporárias arquivados fora do workspace; dados
   publicados, licenças, créditos, estudos e testes preservados.
+- Diário de construção completo até domingo (06/12): dez relatos na trilha e
+  quatorze registros na galeria. `dom_part1` substitui o aviso de gravação pendente.
+  O original `dom_videofinal.mp4` está arquivado externamente junto aos demais.
+- Landing publicada informada por Lucas: `https://pactum-ai-nu.vercel.app/`.
 
 ## Validação
 
@@ -22,10 +26,13 @@ externo em `https://pactum-three.vercel.app/`; o site não exige segredos ou API
 de liberação. O preview local aplica a mesma política de headers da Vercel.
 O relatório da limpeza e seus limites estão em [REVISAO-RELEASE.md](REVISAO-RELEASE.md).
 
+Em 06/12, após integrar o encerramento: `release:check` aprovado (nove testes
+unitários, zero vulnerabilidades conhecidas), 124 cenários Playwright aprovados
+e revisão visual EN/PT em 1440/390, com e sem redução, sem bloqueios.
+
 ## Fora do alcance local
 
-- O registro final de 06/12 depende de gravação de Lucas.
-- Publicar o projeto, definir domínio e permitir acesso aos avaliadores nas
+- Manter os deploys sincronizados e permitir acesso aos avaliadores nas
   configurações da conta Vercel. Ver [DEPLOY.md](DEPLOY.md).
 - Aprovação editorial e visual final de Lucas. Não foi presumida nesta limpeza.
 - O histórico Git mantém as mídias já versionadas; limpeza da árvore ativa não

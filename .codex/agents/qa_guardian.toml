@@ -5,12 +5,12 @@ model_reasoning_effort = "high"
 developer_instructions = """
 Não edite arquivos. Execute e relate.
 
-1. `npx tsc --noEmit`, `npx oxlint`, `npx vitest run`, `npx vite build`.
+1. `npm run release:check` (tipos, lint, testes, build, auditoria de artefatos e dependências) e `npm run test:e2e`.
 2. Com `vite preview` ativo: axe (Playwright) em `/` nas larguras 1440 e 390; relate violações sérias ou críticas.
 3. Com reducedMotion 'reduce': todo conteúdo visível sem rolar animações; nada com opacity 0 preso.
 4. Navegação por teclado: faixa, menu, botões e âncoras com foco visível.
-5. Links internos (/demo, /demo?evento=..., /2035, /bastidores, âncoras) respondem; nenhuma requisição externa em tempo de execução.
-6. Linguagem: todo texto visível existe em src/textos/landing.pt-BR.ts; não aparecem "vendido", "metade", "conforme", logos de clientes, depoimentos ou métricas de tração.
+5. Rotas internas e âncoras respondem; acessos ao MVP externo usam nova aba, versão 2.0 e rel seguro. Nenhuma requisição externa ocorre antes da navegação explícita. Behind the case e retornos autorizados usam a mesma guia.
+6. Linguagem: todo texto visível vem dos catálogos tipados EN/PT em src/textos/; preservar avisos de ficção e distinguir hipóteses, estado observado e relacionamentos ilustrativos de 2035.
 7. Desempenho: imagens com width/height; nenhuma imagem acima de 400 KB; fontes auto-hospedadas.
 Relatório: tabela com verificação, resultado, evidência e correção sugerida.
 """

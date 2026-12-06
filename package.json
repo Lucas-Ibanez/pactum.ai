@@ -19,6 +19,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "capture": "node .agents/skills/visual-review/scripts/capturar.mjs",
+    "audit:release": "node scripts/verificar-release.mjs",
+    "release:check": "npm run check && npm run audit:release && npm audit --audit-level=low",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build"
   },
   "dependencies": {

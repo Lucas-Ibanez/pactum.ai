@@ -1,13 +1,10 @@
 # Referências visuais
 
-Vídeos fornecidos para estudo de composição, ritmo e movimento:
+`quadros/` mantém nove amostras extraídas dos três vídeos de estudo fornecidos
+por Lucas: tipografia/superfícies, hierarquia escura e cartões claros. Esses
+quadros sustentam a análise em `../DNA.md` e o papel `style_analyst`.
 
-1. `01-social-media.mp4`: tipografia dominante e alternância de superfícies.
-2. `02-incident-management.mp4`: composição escura e hierarquia de produto.
-3. `03-finance.mp4`: cartões claros e fragmentos de interface.
-
-Os vídeos são referências de estudo, fora do bundle do site. Não há URLs ou
-créditos de origem no material recebido; atribuição depende dessa informação.
-
-`quadros/` contém amostras de 20%, 50% e 80% da duração, extraídas com Chromium.
-Elas apoiam a proposta em `../DNA.md`, mas não comprovam durações ou easing.
+Os vídeos originais foram arquivados fora do repositório. As referências não
+são servidas pelo site nem enviadas no deploy. Não há crédito/URL de origem no
+material recebido; não redistribuir as referências como ativos comerciais.
+As imagens estáticas não comprovam durações ou easing das animações.

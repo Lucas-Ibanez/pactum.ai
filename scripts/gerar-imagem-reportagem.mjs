@@ -1,11 +1,11 @@
 import { chromium } from "@playwright/test";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
 
-// Exporta a composição inteira, sem recorte ou retoque. O original fica em design/.
-const original = new URL(
-  "../design/reportagem/original/imagem_reportagem_2035.jpg",
-  import.meta.url,
-);
+// Exporta a composição inteira a partir de um original externo ao repositório.
+if (!process.argv[2])
+  throw new Error("Uso: node scripts/gerar-imagem-reportagem.mjs <original.jpg>");
+const original = resolve(process.argv[2]);
 const destino = new URL("../public/reportagem/", import.meta.url);
 const dados = await readFile(original);
 await mkdir(destino, { recursive: true });

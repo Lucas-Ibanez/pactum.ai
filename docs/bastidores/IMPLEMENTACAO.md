@@ -1,7 +1,15 @@
 # Behind the case — 05/12/2026
 
+**Nota de release:** os originais descritos abaixo foram arquivados fora do
+repositório na limpeza de 05/12. Os caminhos `VideosLP/...` no manifesto são
+identificadores históricos de origem, não dependências de execução. Os 23
+derivados e legendas publicados permanecem em `public/bastidores/`. O script
+Python agora recebe a pasta externa como primeiro argumento. Os JSON desta
+pasta continuam como apoio à reprodução das legendas automáticas.
+
 `/bastidores` substitui a reserva anterior por um diário de construção real de 2026. A faixa global continua identificando a Pactum como empresa fictícia.
-O áudio e os registros pessoais são de Lucas, fornecidos em `VideosLP/`.
+O áudio e os registros pessoais são de Lucas, originalmente fornecidos em
+`VideosLP/` e hoje arquivados externamente.
 
 ## Organização e contexto
 
@@ -46,9 +54,9 @@ permanece como encerramento a gravar.
 
 ## Arquivos e reprodução
 
-- Originais em `VideosLP/`, preservados sem mover, renomear ou sobrescrever.
+- Originais de `VideosLP/` preservados em arquivo local **fora** do repositório.
 - Derivados em `public/bastidores/`: 14 MP4 H.264/AAC, faststart, dimensões de
-  até 720×1280, 23 WebP e 14 VTT. Os MP4 somam 109.545.547 bytes (originais:
+  até 720×1280, 23 WebP e 14 VTT. Os MP4 somam 109.545.547 bytes (originais arquivados:
   245.616.810 bytes). Os VTT dos clipes sem fala reconhecida têm só cabeçalho.
 - `src/bastidores/midia.json` relaciona origem, data, dimensões, duração e URLs.
 - `src/textos/bastidores.*.ts` contém toda a copy; `useBastidores()` consome o
@@ -73,8 +81,8 @@ Ferramentas usadas somente na preparação, sem nova dependência de produção:
 
 ```powershell
 python -m pip install --target .tools/media imageio-ffmpeg av Pillow faster-whisper
-python scripts/preparar-bastidores.py
-python scripts/preparar-bastidores.py --transcrever
+python scripts/preparar-bastidores.py <pasta-externa-VideosLP>
+python scripts/preparar-bastidores.py <pasta-externa-VideosLP> --transcrever
 node scripts/preparar-legendas-bastidores.mjs
 ```
 

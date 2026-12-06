@@ -12,3 +12,13 @@ design/capturas/
 Thumbs.db
 
 .tools/
+.vercel/
+.venv/
+__pycache__/
+*.pyc
+# Entradas de preparação vivem fora do repositório; só derivados web são versionados.
+VideosLP/
+pactum-landing-kit/
+design/filme/original/
+design/reportagem/original/
+design/referencias/*.mp4

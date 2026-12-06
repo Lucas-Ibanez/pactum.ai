@@ -3,15 +3,18 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
+import { isAbsolute, resolve } from "node:path";
 
 const raiz = new URL("../", import.meta.url);
-const original = "design/filme/original/Pactum-43s-FullHD-VOZ-GUIA.mp4";
+if (!process.argv[2] || process.argv[2].startsWith("--"))
+  throw new Error("Uso: node scripts/preparar-filme.mjs <original.mp4> [--sem-transcodificar]");
+const original = resolve(process.argv[2]);
 const video = "public/landing/filme-pactum/pactum-43s.mp4";
 const poster = "public/landing/filme-pactum/pactum-poster.webp";
 const quadro = "design/capturas/filme-integracao/poster.png";
 const ffmpeg = process.env.FFMPEG_BIN ?? "ffmpeg";
 const ffprobe = process.env.FFPROBE_BIN ?? "ffprobe";
-const absoluto = (p) => fileURLToPath(new URL(p, raiz));
+const absoluto = (p) => (isAbsolute(p) ? p : fileURLToPath(new URL(p, raiz)));
 
 function executar(programa, args) {
   const r = spawnSync(programa, args, { encoding: "utf8", windowsHide: true });
@@ -95,7 +98,7 @@ const arquivos = [];
 for (const p of [original, video, poster]) {
   const data = await readFile(absoluto(p));
   arquivos.push({
-    arquivo: p,
+    arquivo: p === original ? "original externo (não distribuído)" : p,
     bytes: data.length,
     sha256: createHash("sha256").update(data).digest("hex"),
   });

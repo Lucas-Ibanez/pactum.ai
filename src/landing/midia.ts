@@ -1,7 +1,7 @@
 type FonteVideo = { src: string; type: string };
 type LegendaVideo = { src: string; idioma: "en" | "pt-BR" };
 
-// Filme de marca fornecido por Lucas. Original preservado em design/filme/original/.
+// Filme de marca fornecido por Lucas. Master arquivado fora do repositório.
 export const filmePactum: {
   fontes: readonly FonteVideo[];
   poster: string | undefined;

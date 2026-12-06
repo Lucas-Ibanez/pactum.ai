@@ -14,9 +14,9 @@ description: Procedimento para construir ou alterar UMA seção da landing da Pa
 ## Estrutura obrigatória
 
 ```tsx
-import { textos } from "@/textos/landing.pt-BR";
+import { useTextos } from "@/idioma/Idioma";
 export default function Problema() {
-  const t = textos.problema;
+  const t = useTextos().problema;
   return (
     <Secao id="problema" data-secao="problema" aria-labelledby="problema-titulo" tom="claro">
       <Container>
@@ -32,7 +32,7 @@ export default function Problema() {
 - `data-secao` igual ao id: o script de captura depende disso.
 - Larguras a conferir: 390, 768, 1280, 1440. Sem rolagem horizontal.
 - Botões que navegam são `<a>` (via `Botao` com `href`), não `<button>`.
-- Links para a demo: `/demo`, ou `/demo?evento=E06` para um ponto específico.
+- Links do MVP vêm dos catálogos EN/PT, com destinos centralizados em `src/app/destinos.ts`; abrem nova aba. Etapas exigem `?v=2.0&evento=...`. Não usar `/demo` em novos CTAs.
 
 ## Proibido
 

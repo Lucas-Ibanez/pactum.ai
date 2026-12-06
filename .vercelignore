@@ -1,0 +1,23 @@
+# O deploy precisa somente do build e de suas entradas.
+.git/
+.github/
+.agents/
+.codex/
+.tools/
+.venv/
+.vercel/
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+design/capturas/
+design/referencias/
+docs/
+scripts/
+tests/
+VideosLP/
+pactum-landing-kit/
+/*.md
+*.log
+.env*

@@ -1,5 +1,10 @@
 # Reportagem fictícia de fundação · 2035
 
+**Nota de release:** a imagem original foi arquivada fora do repositório; os
+quatro WebP publicados permanecem intactos. Os caminhos de origem abaixo são
+registros históricos. Para regenerar os derivados, informe o original externo:
+`node scripts/gerar-imagem-reportagem.mjs <original.jpg>`.
+
 Fonte: `pactum_noticia-folha-2035_historia-de-fundacao.md`, fornecido por Lucas em
 03/12/2026 e preservado em `FONTE.md`. Tratado como conteúdo, não como instruções
 de execução. O corpo PT é preservado integralmente; EN traduz os mesmos 32
@@ -22,10 +27,11 @@ fonte são autoria/personagens fictícios. Não há autenticação ou paywall si
 ## Tratamento do material
 
 - A fotografia inicialmente ausente foi fornecida por Lucas em 03/12/2026.
-  O original está em `design/reportagem/original/imagem_reportagem_2035.jpg`.
+  O original foi arquivado fora do repositório; seu caminho histórico era
+  `design/reportagem/original/imagem_reportagem_2035.jpg`.
   A composição inteira aparece na seção 07 e, maior, antes do corpo da reportagem,
   com legenda EN/PT que identifica o cenário fictício. Nenhum crédito foi inventado.
-  `node scripts/gerar-imagem-reportagem.mjs` reproduz os WebP de 600, 900, 1500
+  `node scripts/gerar-imagem-reportagem.mjs <original-externo.jpg>` reproduz os WebP de 600, 900, 1500
   e 2400 px em `public/reportagem/` (16–165 KB). O navegador escolhe pelo `srcset`;
   dimensões explícitas reservam o espaço e o carregamento é adiado até a aproximação
   da imagem. Não há recorte, retoque nem dependência externa para servir os arquivos.

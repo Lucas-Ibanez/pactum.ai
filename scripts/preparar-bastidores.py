@@ -2,6 +2,7 @@
 Requer: imageio-ffmpeg, av e Pillow. --transcrever requer faster-whisper.
 """
 import sys
+import argparse
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / '.tools/media'))
 import json
@@ -11,14 +12,21 @@ import imageio_ffmpeg
 from PIL import Image, ImageOps, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description='Prepara os registros a partir de uma pasta externa VideosLP.')
+parser.add_argument('entrada', type=Path)
+parser.add_argument('--transcrever', action='store_true')
+args = parser.parse_args()
+SOURCE = args.entrada.resolve()
+if not SOURCE.is_dir():
+    parser.error('A pasta de entrada não existe.')
 OUT = ROOT / 'public/bastidores'
 DOC = ROOT / 'docs/bastidores'
 OUT.mkdir(parents=True, exist_ok=True)
 DOC.mkdir(parents=True, exist_ok=True)
 days = {'Sábado_28_11': '2026-11-28', 'Segunda': '2026-11-30', 'Terça': '2026-12-01', 'Quarta': '2026-12-02', 'Quinta': '2026-12-03', 'Sexta': '2026-12-04', 'Sábado_05_12': '2026-12-05'}
-files = sorted((ROOT / 'VideosLP').rglob('*.*'), key=lambda p: (days[p.parent.name], p.name))
+files = sorted((p for p in SOURCE.rglob('*.*') if p.suffix.lower() in ['.mp4', '.jpeg', '.jpg', '.png']), key=lambda p: (days[p.parent.name], p.name))
 
-if '--transcrever' in sys.argv:
+if args.transcrever:
     from faster_whisper import WhisperModel
     import numpy as np
     model = WhisperModel('small', device='cpu', compute_type='int8', download_root=str(ROOT / '.tools/models'), cpu_threads=6)
@@ -53,7 +61,7 @@ for p in files:
         img.save(poster, quality=85)
     with Image.open(poster) as img:
         width, height = img.size
-    metadata.append({'id': stem, 'date': days[p.parent.name], 'kind': 'video' if video else 'image', 'journey': 'part' in stem, 'src': '/bastidores/' + stem + ('.mp4' if video else '.webp'), 'poster': '/bastidores/' + stem + '.webp', 'duration': round(duration), 'width': width, 'height': height, 'original': p.relative_to(ROOT).as_posix()})
+    metadata.append({'id': stem, 'date': days[p.parent.name], 'kind': 'video' if video else 'image', 'journey': 'part' in stem, 'src': '/bastidores/' + stem + ('.mp4' if video else '.webp'), 'poster': '/bastidores/' + stem + '.webp', 'duration': round(duration), 'width': width, 'height': height, 'original': 'VideosLP/' + p.relative_to(SOURCE).as_posix()})
     print(p.name, round(duration), flush=True)
 
 (ROOT / 'src/bastidores/midia.json').write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -67,4 +75,5 @@ for i, item in enumerate(metadata):
     sheet.paste(img, (x + (200-img.width)//2, y))
     draw.text((x+8, y+254), item['id'], fill='#221f33')
     draw.text((x+8, y+270), item['date'], fill='#635e73')
+(ROOT / '.tools').mkdir(exist_ok=True)
 sheet.save(ROOT / '.tools/contato.jpg')
